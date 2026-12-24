@@ -14,6 +14,13 @@
       "competencies": [
         "metrum"
       ]
+    },
+    {
+      "path": "metrum/umbauen-und-brechen/",
+      "title": "Den Takt umbauen und brechen",
+      "competencies": [
+        "metrum"
+      ]
     }
   ]
 }

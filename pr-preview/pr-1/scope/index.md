@@ -17,6 +17,11 @@ Silben sind betont oder unbetont. Ein Versfuß ist eine kleine Gruppe davon: Jam
 Daktylus (X x x), Anapäst (x x X). Das Versmaß ist der Versfuß, der sich im Vers wiederholt. Der letzte Versfuß
 darf unvollständig sein, oder eine unbetonte Silbe steht über. Die Betonung richtet sich nach dem natürlichen Sprechen.
 
+### Den Takt umbauen und brechen
+
+Ein Gedanke lässt sich in verschiedene Versmaße bringen, wenn man Wörter umstellt oder tauscht. Weicht ein Vers
+vom Muster der Strophe ab, etwa weil er kürzer ist, fällt er auf. Die Wirkung erklärt man mit dem Wortsinn zusammen.
+
 ## Gehört nicht dazu
 
 - Vers, Strophe, Reim, Vergleich und Metapher (nur wiederholt)
