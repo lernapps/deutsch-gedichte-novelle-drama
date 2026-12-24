@@ -146,33 +146,21 @@ blocks:
             weitere: "Insgesamt liegen {n} Aussagen noch falsch."
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "d-sprache": "sprache",
-                    "d-akte": "akte",
-                    "d-orte": "orte",
-                    "d-handlung": "handlung",
-                    "d-zeit": "zeit",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                d-akte2: akte
+                d-sprache2: sprache
+                d-handlung: handlung
+                d-orte2: orte
+                d-zeit2: zeit
           rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "d-sprache": "akte",
-                    "d-akte": "akte",
-                    "d-orte": "orte",
-                    "d-handlung": "handlung",
-                    "d-zeit": "zeit",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                d-akte2: handlung
+                d-sprache2: sprache
+                d-handlung: handlung
+                d-orte2: orte
+                d-zeit2: zeit
       - type: single-choice
         id: katastrophe-wozu
         text: Das Stück endet damit, dass Emilia durch die Hand ihres Vaters stirbt. Welche Funktion hat dieses Ende?
@@ -183,9 +171,9 @@ blocks:
           - text: "Es zeigt, dass der Prinz am Ende bekommt, was er wollte, und dafür sogar gelobt wird."
             correct: false
             info: "Der Prinz verliert Emilia. Das Stück stellt ihn bloß."
-          - text: "Es zeigt, dass wahre Liebe jedes Hindernis besiegt."
+          - text: "Es zeigt, dass Emilia und ihr Vater sich nie verstanden haben."
             correct: false
-            info: "Hier siegt nichts davon."
+            info: "Vater und Tochter sind sich am Ende einig. Gerade das macht es so schlimm."
           - text: "Es zeigt, dass Väter über ihre Töchter entscheiden sollen."
             correct: false
             info: "Das Ende wird als Unglück gezeigt, nicht als Vorbild."
@@ -201,10 +189,7 @@ blocks:
               text: "Du beschreibst den Konflikt zwischen Macht des Hofes und Tugend.",
               source: /drama/emilia-galotti/#einstieg,
             }
-          - {
-              text: "Du verwechselst das retardierende Moment nicht mit dem Höhepunkt.",
-              source: /drama/fuenf-akte/#regel,
-            }
+          - { text: "Du belegst ein Merkmal mit einer Stelle aus der Handlung.", source: /drama/emilia-galotti/#regel }
           - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
         solution: |
           „Emilia Galotti“ ist ein geschlossenes Drama, weil eine einheitliche Handlung in fünf Aufzügen an wenigen

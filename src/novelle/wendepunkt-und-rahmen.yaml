@@ -120,7 +120,37 @@ blocks:
               },
             ]
       - type: text
-        text: Jetzt Theodor Storms „Der Schimmelreiter“. Er hat einen Rahmen. Baue beide Treppen.
+        text: Jetzt Theodor Storms „Der Schimmelreiter“. Er hat einen Rahmen. Sortiere zuerst Zitate, dann baue beide Treppen.
+      - type: vue-component
+        id: rahmen-oder-binnen
+        component: Sortieren
+        props:
+          runden: { data: sortieren-rahmen }
+          anzahl: 6
+          texte:
+            karte: Rahmen oder Binnenhandlung?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Dieser Satz war knifflig
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                ritt: rahmen
+                jagte: binnen
+                augen: rahmen
+                deich: binnen
+                ruft: binnen
+                elke: binnen
+          rejected:
+            - seed: 1
+              answer:
+                ritt: binnen
+                jagte: binnen
+                augen: rahmen
+                deich: binnen
+                ruft: binnen
+                elke: binnen
       - type: vue-component
         id: treppe-rahmen
         component: Handlungstreppe
@@ -164,48 +194,6 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "folge": ["b1", "b2", "b3", "b4"] } }]
           rejected: [{ seed: 1, answer: { "folge": ["b2", "b1", "b3", "b4"] } }]
-      - type: vue-component
-        id: rahmen-oder-binnen
-        component: Sortieren
-        props:
-          runden: { data: sortieren-rahmen }
-          anzahl: 6
-          texte:
-            karte: Rahmen oder Binnenhandlung?
-            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
-            unbeantwortet: Ordne jeden Satz zu.
-            grenzfall: Gut gelöst. Dieser Satz war knifflig
-        examples:
-          accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "ritt": "rahmen",
-                    "hauke": "binnen",
-                    "schimmel": "binnen",
-                    "wirt": "rahmen",
-                    "deich": "binnen",
-                    "elke": "binnen",
-                  },
-              },
-            ]
-          rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "ritt": "binnen",
-                    "hauke": "binnen",
-                    "schimmel": "binnen",
-                    "wirt": "rahmen",
-                    "deich": "binnen",
-                    "elke": "binnen",
-                  },
-              },
-            ]
       - type: single-choice
         id: wende-keller
         text: Warum ist die Schlittenfahrt der Wendepunkt in „Kleider machen Leute“?

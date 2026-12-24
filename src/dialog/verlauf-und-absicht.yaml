@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: single-choice
         id: absicht-einstieg
-        text: "Jemand sagt zu dir: „Du bist doch die Einzige, der ich das zutraue.“ Kurz danach soll du etwas für die Person tun. Was will der Satz?"
+        text: "Jemand sagt zu dir: „Du bist doch die Einzige, der ich das zutraue.“ Kurz danach sollst du etwas für die Person tun. Was will der Satz?"
         options:
           - text: Er soll dich dazu bringen, ja zu sagen.
             correct: true
@@ -117,6 +117,32 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "folge": ["g1", "g2", "g3", "g4", "g5"] } }]
           rejected: [{ seed: 1, answer: { "folge": ["g2", "g1", "g3", "g4", "g5"] } }]
+      - type: matching
+        id: leitfragen
+        text: Ordne jeder Leitfrage die passende Stelle zu.
+        pairs:
+          - { left: Wer eröffnet das Thema?, right: "„Ich komme von des Prinzen Durchlaucht.“" }
+          - { left: Wo entsteht der Konflikt?, right: "„Ich kann heute nicht abreisen.“" }
+          - { left: Wie endet es?, right: "„Graf, ich fodere Genugthuung.“" }
+        distractors: ["„Was ist zu seinem Befehle?“"]
+        explanation: "Die Frage nach dem Befehl ist nur eine Rückfrage."
+      - type: single-choice
+        id: wendung
+        text: "Wo wendet sich das Gespräch, sodass es nicht mehr höflich weitergehen kann?"
+        options:
+          - text: "Bei „Ich kann heute nicht abreisen“."
+            correct: false
+            info: "Hier entsteht der Konflikt, der Ton bleibt noch höflich."
+          - text: "Bei „Sie sind … ein ganzer Affe!“."
+            correct: true
+            info: "Mit der Beleidigung ist die Höflichkeit vorbei. Danach folgt nur noch die Forderung."
+          - text: "Bei „Graf, ich fodere Genugthuung.“"
+            correct: false
+            info: "Das ist das Ergebnis. Gewendet hat sich das Gespräch schon vorher."
+          - text: "Bei „Ich bin stolz, der Ueberbringer …“."
+            correct: false
+            info: "So beginnt Marinelli. Da ist noch nichts gewendet."
+        explanation: "Die lauteste Stelle ist nicht immer die Wende. Frag, ab wann es kein Zurück gibt."
       - type: vue-component
         id: absicht-marinelli
         component: Figurenkarte
@@ -138,8 +164,12 @@ blocks:
             falschEigenschaft: "„{wort}“ passt hier nicht. {grund}"
             unbeantwortet: Wähle zuerst eine Absicht.
         examples:
-          accepted: [{ seed: 1, answer: "überzeugen" }]
-          rejected: [{ seed: 1, answer: "versöhnen" }]
+          accepted:
+            - seed: 1
+              answer: sticheln
+          rejected:
+            - seed: 1
+              answer: gratulieren
       - type: vue-component
         id: absicht-appiani
         component: Figurenkarte
@@ -149,8 +179,12 @@ blocks:
           auswahl: appiani
           texte: *karte
         examples:
-          accepted: [{ seed: 1, answer: "zur Sache drängen" }]
-          rejected: [{ seed: 1, answer: "versöhnen" }]
+          accepted:
+            - seed: 1
+              answer: verbergen
+          rejected:
+            - seed: 1
+              answer: sich beschweren
       - type: single-choice
         id: verbergen
         text: Marinelli tut, als sei der Auftrag eine Ehre. Was verbirgt er?

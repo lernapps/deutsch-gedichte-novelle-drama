@@ -30,3 +30,9 @@
     text: "Marinelli kommt und sagt, dass Appiani nach Massa reisen soll.",
   }
 - { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Die Szene handelt von einer Reise." }
+- {
+    id: fehl-ehre,
+    passt: false,
+    fehler: ohne-grundlage,
+    text: "Marinelli will Appiani aus echter Freundschaft zu einer Ehre verhelfen.",
+  }

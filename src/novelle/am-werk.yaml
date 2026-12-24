@@ -123,6 +123,44 @@ blocks:
             correct: false
             info: "Hier steigert sich nichts."
         explanation: Der Einschub markiert den Wechsel des Erzählers.
+      - type: vue-component
+        id: zitate-merkmale
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: novelle
+          anzahl: 5
+          texte:
+            aufgabe: "Welches Merkmal der {a} zeigt jede Stelle? Ordne zu."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Stellen
+            feld: "{ziel}, {n} Stellen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Stellen."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich, was an der Stelle geschieht oder wer dort spricht."
+            falschGattung: "{karte}"
+            unbeantwortet: Lege zuerst jede Stelle auf ein Feld.
+            weitere: "Insgesamt liegen {n} Stellen noch falsch."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                n-lang: umfang
+                n-mantel: aufbau
+                n-erzaehler: rahmen
+                n-prinz: begebenheit
+                n-doppel: wendepunkt
+          rejected:
+            - seed: 1
+              answer:
+                n-lang: begebenheit
+                n-mantel: aufbau
+                n-erzaehler: rahmen
+                n-prinz: begebenheit
+                n-doppel: wendepunkt
       - type: open-task
         id: novelle-begruenden
         task: |

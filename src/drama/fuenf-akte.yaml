@@ -58,16 +58,44 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: exposition-wozu
+        text: Wozu braucht ein Drama die Exposition?
+        options:
+          - text: Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird.
+            correct: true
+            info: "Ohne Vorwissen über Figuren und Lage kann man den Konflikt nicht einordnen."
+          - text: "Damit das Publikum schon am Anfang genau weiß, wie das ganze Stück ausgehen wird."
+            correct: false
+            info: "Vom Ende ist am Anfang noch nichts bekannt."
+          - text: "Damit die größte Spannung gleich zu Beginn erreicht wird."
+            correct: false
+            info: "Die Spannung steigt erst danach."
+          - text: "Damit sich die Handlung vor dem Ende noch einmal verzögert."
+            correct: false
+            info: "Das tut das retardierende Moment, nicht die Exposition."
+        explanation: Die Exposition legt den Grund für alles, was folgt.
       - type: matching
         id: teile-zuordnen
-        text: Ordne jeder Szene eines Ritterstücks den Teil des Dramas zu.
+        text: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander.
         pairs:
-          - { left: "Man erfährt, dass zwei Familien seit Jahren streiten.", right: Exposition }
-          - { left: "Die Söhne planen heimlich ein Treffen, die Gefahr wächst.", right: Steigende Handlung }
-          - { left: "Ein Kampf bricht aus, und nichts kann mehr rückgängig gemacht werden.", right: Höhepunkt }
-          - { left: "Ein Bote bringt ein Friedensangebot, kurz scheint alles gut.", right: Retardierendes Moment }
-          - { left: "Das Angebot kommt zu spät, beide Söhne sterben.", right: Katastrophe }
-        explanation: Die Teile folgen aufeinander. Das retardierende Moment liegt in der fallenden Handlung.
+          - {
+              left: "Ein Brief verspricht Rettung: Die Liebenden könnten doch noch fliehen.",
+              right: Retardierendes Moment,
+            }
+          - { left: "Auf dem Marktplatz tötet der Sohn einen Vetter seiner Geliebten.", right: Höhepunkt }
+          - { left: "Zwei Diener reden über den alten Streit ihrer Herren.", right: Exposition }
+          - { left: "Der Brief kommt nicht an, beide sterben.", right: Katastrophe }
+          - {
+              left: "Ein Sohn und die Tochter des Feindes verlieben sich und treffen sich heimlich.",
+              right: Steigende Handlung,
+            }
+          - {
+              left: "Der Sohn wird verbannt, die Eltern wollen die Tochter anders verheiraten.",
+              right: Fallende Handlung,
+            }
+        distractors: [Rahmenhandlung]
+        explanation: "Die Teile folgen aufeinander. Das retardierende Moment liegt in der fallenden Handlung."
       - type: text
         text: Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
       - type: vue-component
@@ -102,45 +130,34 @@ blocks:
             falschRetard: "„{abschnitt}“ ist nicht das retardierende Moment. Frag dich: Gibt diese Szene noch einmal Hoffnung auf einen anderen Ausgang?"
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "zonen":
-                      {
-                        "e": "einleitung",
-                        "s1": "spannungsaufbau",
-                        "h": "hoehepunkt",
-                        "f1": "fallend",
-                        "f2": "fallend",
-                        "z": "schluss",
-                      },
-                    "folge": ["s1"],
-                    "retardierend": "f2",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                zonen:
+                  e: einleitung
+                  s1: spannungsaufbau
+                  s2: spannungsaufbau
+                  h: hoehepunkt
+                  f1: fallend
+                  f2: fallend
+                  z: schluss
+                folge:
+                  - s1
+                  - s2
+                retardierend: f2
           rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "zonen":
-                      {
-                        "e": "einleitung",
-                        "s1": "schluss",
-                        "h": "hoehepunkt",
-                        "f1": "fallend",
-                        "f2": "fallend",
-                        "z": "schluss",
-                      },
-                    "folge": [],
-                    "retardierend": "f2",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                zonen:
+                  e: einleitung
+                  s1: spannungsaufbau
+                  s2: schluss
+                  h: hoehepunkt
+                  f1: fallend
+                  f2: fallend
+                  z: schluss
+                folge:
+                  - s1
+                retardierend: f2
       - type: single-choice
         id: retard-oder-hoehepunkt
         text: "Kurz vor dem Ende erfährt die Figur: Es gäbe noch einen Ausweg. Sie greift nicht danach. Was ist das?"
@@ -158,20 +175,3 @@ blocks:
             correct: false
             info: "Die kommt erst danach."
         explanation: Verzögert es, ohne die Richtung zu ändern, ist es das retardierende Moment.
-      - type: single-choice
-        id: exposition-wozu
-        text: Wozu braucht ein Drama die Exposition?
-        options:
-          - text: Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird.
-            correct: true
-            info: "Ohne Vorwissen über Figuren und Lage kann man den Konflikt nicht einordnen."
-          - text: "Damit das Publikum schon am Anfang genau weiß, wie das ganze Stück ausgehen wird."
-            correct: false
-            info: "Vom Ende ist am Anfang noch nichts bekannt."
-          - text: "Damit die größte Spannung gleich zu Beginn erreicht wird."
-            correct: false
-            info: "Die Spannung steigt erst danach."
-          - text: "Damit sich die Handlung vor dem Ende noch einmal verzögert."
-            correct: false
-            info: "Das tut das retardierende Moment, nicht die Exposition."
-        explanation: Die Exposition legt den Grund für alles, was folgt.

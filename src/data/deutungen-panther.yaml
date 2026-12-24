@@ -41,3 +41,9 @@
 - { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Das Gedicht handelt von den Augen eines Tieres." }
 - { id: blick-e, stufe: 2, zitat: "so müd geworden, daß er nichts mehr hält", zeilen: [2] }
 - { id: vorhang-e, stufe: 2, zitat: "Dann geht ein Bild hinein", zeilen: [10] }
+- {
+    id: fehl-wut,
+    passt: false,
+    fehler: ohne-grundlage,
+    text: "Der Panther ist wütend auf die Menschen, die ihn anstarren.",
+  }

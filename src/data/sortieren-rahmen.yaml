@@ -1,46 +1,58 @@
-# Sätze aus dem „Schimmelreiter“-Inhalt: Rahmen oder Binnenhandlung?
-- id: rahmen
-  auftrag: "Storms „Schimmelreiter“ hat einen Rahmen und eine Geschichte im Inneren. Was gehört wozu?"
-  faecher:
-    - { id: rahmen, name: Rahmen }
-    - { id: binnen, name: Binnenhandlung }
-  karten:
-    - {
-        id: heft,
-        fach: rahmen,
-        text: Als Kind liest jemand die Geschichte in einem Zeitschriftenheft.,
-        hinweis: "Wird hier erzählt, wie man an die Geschichte kam?",
-      }
-    - {
-        id: ritt,
-        fach: rahmen,
-        text: Ein Reisender sieht im Sturm einen Reiter auf einem Schimmel.,
-        hinweis: "Wann begegnet ihm der Reiter: in der alten Geschichte oder auf seiner Reise?",
-      }
-    - {
-        id: wirt,
-        fach: rahmen,
-        text: Im Wirtshaus beginnt ein Schulmeister zu erzählen.,
-        hinweis: "Ist das schon die Geschichte von Hauke oder der Anlass dafür?",
-      }
-    - {
-        id: ende,
-        fach: rahmen,
-        text: Am Morgen reist der Gast weiter.,
-        hinweis: "Wer reist hier, eine Figur aus der alten Geschichte?",
-      }
-    - { id: hauke, fach: binnen, text: Hauke Haien lernt als Junge den Deichbau., hinweis: "Wer handelt hier?" }
-    - {
-        id: elke,
-        fach: binnen,
-        text: Er wird Deichgraf und heiratet Elke.,
-        hinweis: "Passiert das auf der Reise oder in der erzählten Geschichte?",
-      }
-    - { id: deich, fach: binnen, text: Ein neuer Deich wird gebaut., hinweis: "Steht hier Hauke im Mittelpunkt?" }
-    - {
-        id: schimmel,
-        fach: binnen,
-        text: Hauke reitet auf seinem Schimmel in die Flut.,
-        hinweis: "Ist das derselbe Augenblick wie der Ritt des Reisenden?",
-        grenzfall: "Der Schimmelreiter taucht im Rahmen als Erscheinung auf, Haukes Ritt in die Flut aber gehört zur erzählten Geschichte.",
-      }
+# Wörtliche Zitate aus Storms „Der Schimmelreiter“ (de.wikisource.org): Rahmen oder Binnenhandlung?
+- {
+    "id": "rahmen",
+    "auftrag": "Storms „Schimmelreiter“ hat einen Rahmen und eine Geschichte im Inneren. Aus welcher Ebene stammt das Zitat?",
+    "faecher": [{ "id": "rahmen", "name": "Rahmen" }, { "id": "binnen", "name": "Binnenhandlung" }],
+    "karten":
+      [
+        {
+          "id": "heft",
+          "fach": "rahmen",
+          "text": "„… mich mit dem Lesen eines in blaue Pappe eingebundenen Zeitschriftenheftes beschäftigte“",
+          "hinweis": "Wer liest hier, und was liest er?",
+        },
+        {
+          "id": "ritt",
+          "fach": "rahmen",
+          "text": "„… als ich bei starkem Unwetter auf einem nordfriesischen Deich entlang ritt.“",
+          "hinweis": "Wer spricht hier von „ich“?",
+        },
+        {
+          "id": "augen",
+          "fach": "rahmen",
+          "text": "„… im Vorbeifliegen sahen mich zwei brennende Augen aus einem bleichen Antlitz an.“",
+          "hinweis": "Wer wird hier angesehen: ein Erzähler oder die Figur seiner Geschichte?",
+          "grenzfall": "Den Reiter sieht der Reisende im Rahmen. Haukes eigene Geschichte erzählt erst der Schulmeister.",
+        },
+        {
+          "id": "schulm",
+          "fach": "rahmen",
+          "text": "„Unser Schulmeister“, sagte er, „wird von uns hier Ihnen das am besten erzählen können“",
+          "hinweis": "Wird hier schon erzählt oder erst jemand zum Erzählen bestimmt?",
+        },
+        {
+          "id": "jagte",
+          "fach": "binnen",
+          "text": "„Der Deichgraf Hauke Haien jagte auf seinem Schimmel dem Deiche zu.“",
+          "hinweis": "Wird hier von jemandem in der dritten Person erzählt?",
+        },
+        {
+          "id": "elke",
+          "fach": "binnen",
+          "text": "„Elke tanzte an diesem Abend nicht mehr“",
+          "hinweis": "Gehört dieser Abend zur Reise des Erzählers?",
+        },
+        {
+          "id": "ruft",
+          "fach": "binnen",
+          "text": "„Dank, daß Du einguckst, Elke!“",
+          "hinweis": "Wer redet hier mit wem, in welcher Geschichte?",
+        },
+        {
+          "id": "deich",
+          "fach": "binnen",
+          "text": "„… er hielt am alten Deich, der Schimmel hatte mit den Vorderhufen schon darauf gestanden.“",
+          "hinweis": "Erlebt das der Erzähler selbst oder die Figur der alten Geschichte?",
+        },
+      ],
+  }

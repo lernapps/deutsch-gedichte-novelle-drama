@@ -6,6 +6,20 @@
     "absichten":
       [
         {
+          "id": "m-gewiss",
+          "text": "„Und Emilia bleibt Ihnen ja wohl gewiß.“",
+          "passend": ["sticheln"],
+          "falsch": ["trösten", "gratulieren", "sich entschuldigen"],
+          "grund": "Frag dich: Was deutet „ja wohl“ an?",
+        },
+        {
+          "id": "m-nun",
+          "text": "„Nun? und dann?“",
+          "passend": ["verbergen", "sich ahnungslos stellen"],
+          "falsch": ["gratulieren", "drohen", "sich entschuldigen"],
+          "grund": "Frag dich: Weiß Marinelli wirklich noch nichts von dieser Hochzeit?",
+        },
+        {
           "id": "m-gnade",
           "text": "„Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“",
           "passend": ["überzeugen", "schmeicheln"],
@@ -34,6 +48,13 @@
     "rolle": "haupt",
     "absichten":
       [
+        {
+          "id": "a-claudia",
+          "text": "„Nichts, gnädige Frau, gar nichts.“ (kurz darauf, zu Emilias Mutter)",
+          "passend": ["verbergen", "beruhigen"],
+          "falsch": ["drohen", "sich beschweren", "um Hilfe bitten"],
+          "grund": "Frag dich: Ist wirklich nichts passiert?",
+        },
         {
           "id": "a-vorrede",
           "text": "„Ohne weitere Vorrede; wenn ich bitten darf.“",

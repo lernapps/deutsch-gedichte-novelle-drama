@@ -61,6 +61,40 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: [{ quote: "in mir verkennen will" }, { quote: "der Befehl des Herrn" }] }]
           rejected: [{ seed: 1, answer: [{ quote: "Nun, mein Herr" }] }]
+      - type: single-choice
+        id: redeanteil
+        text: "Am Anfang (bis Zeile 6) redet Marinelli lang, Appiani kurz. Was zeigt das am ehesten?"
+        options:
+          - text: "Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache."
+            correct: true
+            info: "„Ohne weitere Vorrede“ bestätigt es."
+          - text: "Appiani ist eingeschüchtert und traut sich nicht, viel zu sagen."
+            correct: false
+            info: "Seine Sätze sind knapp, aber bestimmt: „wenn ich bitten darf“."
+          - text: "Marinelli ist der Freund, dem Appiani gern zuhört."
+            correct: false
+            info: "Appiani sagt, er habe sich diese Freundschaft nie träumen lassen, und drängt."
+          - text: "Appiani interessiert sich nicht für den Prinzen."
+            correct: false
+            info: "Er fragt sofort, was zu seinem Befehle sei."
+        explanation: "Der Redeanteil allein sagt wenig. Erst mit dem Ton wird er ein Beleg."
+      - type: single-choice
+        id: themenwechsel
+        text: "Marinelli beruft sich auf den „Befehl des Herrn“. Appiani greift die Worte auf: „Der Befehl des Herrn? – des Herrn?“ Was geschieht mit dem Thema?"
+        options:
+          - text: "Appiani übernimmt das Gespräch: Jetzt geht es um seine Freiheit."
+            correct: true
+            info: "Er macht aus dem Befehl die Frage, wem er überhaupt gehorchen muss."
+          - text: "Marinelli behält die Führung, Appiani stimmt ihm zu."
+            correct: false
+            info: "Die Nachfrage ist keine Zustimmung. Danach folgt Widerspruch."
+          - text: "Das Gespräch springt zu etwas ganz anderem."
+            correct: false
+            info: "Appiani bleibt beim Wort „Herr“, deutet es aber anders."
+          - text: "Appiani fragt, weil er das Wort nicht verstanden hat."
+            correct: false
+            info: "Er wiederholt es spöttisch und erklärt dann selbst seine Haltung."
+        explanation: "Wer ein Wort des anderen aufgreift und umdeutet, übernimmt das Thema."
       - type: vue-component
         id: konstellation
         component: Figurenkonstellation
@@ -186,43 +220,31 @@ blocks:
             unnoetig: "Keine Zeile widerspricht. Musst du dann etwas ändern?"
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "bruch-b": 1,
-                    "h-macht": 4,
-                    "bruch-e": 2,
-                    "bruch-d1": 3,
-                    "ton-b": 1,
-                    "fehl-eng": 0,
-                    "ton-d1": 3,
-                    "ton-e": 2,
-                    "paar:ton-d1": "ton-e",
-                    "paar:bruch-d1": "bruch-e",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                fehl-ehre: 0
+                bruch-e: 2
+                h-macht: 4
+                bruch-d1: 3
+                ton-d1: 3
+                ton-b: 1
+                ton-e: 2
+                bruch-b: 1
+                paar:ton-d1: ton-e
+                paar:bruch-d1: bruch-e
           rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "bruch-b": 2,
-                    "h-macht": 4,
-                    "bruch-e": 2,
-                    "bruch-d1": 3,
-                    "ton-b": 1,
-                    "fehl-eng": 0,
-                    "ton-d1": 3,
-                    "ton-e": 2,
-                    "paar:ton-d1": "ton-e",
-                    "paar:bruch-d1": "bruch-e",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                fehl-ehre: 1
+                bruch-e: 2
+                h-macht: 4
+                bruch-d1: 3
+                ton-d1: 3
+                ton-b: 1
+                ton-e: 2
+                bruch-b: 1
+                paar:ton-d1: ton-e
+                paar:bruch-d1: bruch-e
       - type: open-task
         id: beziehung-beschreiben
         task: |

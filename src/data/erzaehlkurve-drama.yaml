@@ -20,6 +20,13 @@
           "grund": "Der Verdacht wächst.",
         },
         {
+          "id": "s2",
+          "zone": "spannungsaufbau",
+          "rang": 2,
+          "text": "Jule fragt, was los ist, und Mara weicht ihr aus.",
+          "grund": "Das Schweigen macht den Verdacht größer.",
+        },
+        {
           "id": "h",
           "zone": "hoehepunkt",
           "rang": 1,
@@ -38,7 +45,7 @@
           "zone": "fallend",
           "rang": 2,
           "retardierend": true,
-          "text": "Jule will mit Mara reden, und für einen Moment scheint sich alles aufzuklären.",
+          "text": "Jule bittet Mara um ein Gespräch, und Mara sagt zu.",
           "grund": "Eine letzte Hoffnung zögert das Ende hinaus.",
         },
         {
@@ -80,7 +87,7 @@
           "id": "f1",
           "zone": "fallend",
           "rang": 1,
-          "text": "Die Gräfin Orsina deckt Emilias Vater Odoardo auf, dass der Prinz dahintersteckt, und gibt ihm einen Dolch.",
+          "text": "Die Gräfin Orsina verrät Emilias Vater Odoardo, dass der Prinz dahintersteckt, und gibt ihm einen Dolch.",
           "grund": "Die Wahrheit kommt ans Licht und treibt auf das Ende zu.",
         },
         {
@@ -88,7 +95,7 @@
           "zone": "fallend",
           "rang": 2,
           "retardierend": true,
-          "text": "Odoardo will Emilia ins Kloster bringen, und der Prinz scheint einverstanden: Für einen Moment gibt es einen Ausweg.",
+          "text": "Odoardo will Emilia ins Kloster bringen, und der Prinz stimmt zunächst zu.",
           "grund": "Eine letzte Hoffnung zögert das Ende hinaus.",
         },
         {

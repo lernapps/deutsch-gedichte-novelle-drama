@@ -17,3 +17,9 @@
     - { beleg: kaefig-e, urteil: nichts, grund: "Frag dich: Sagt dieser Vers etwas über Besucher oder Freude?" }
     - { beleg: wille-e, urteil: widerspricht, grund: "Frag dich: Passt ein betäubter Wille zu Fröhlichkeit?" }
     - { beleg: vorhang-e, urteil: nichts, grund: "Frag dich: Wer wird hier beschrieben, der Tanzende oder sein Auge?" }
+- id: wild
+  text: Der Panther bewegt sich wild und unberechenbar, wie in der Freiheit.
+  belege:
+    - { beleg: takt-b, urteil: widerspricht, grund: "Frag dich: Klingt ein gleichmäßiger Takt unberechenbar?" }
+    - { beleg: kraft-e, urteil: widerspricht, grund: "Frag dich: Wie bewegt man sich „um eine Mitte“?" }
+    - { beleg: kaefig-b, urteil: nichts, grund: "Frag dich: Sagt das Wort „Stäbe“ etwas darüber, wie er sich bewegt?" }

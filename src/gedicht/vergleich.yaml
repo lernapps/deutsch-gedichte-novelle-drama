@@ -230,35 +230,23 @@ blocks:
             grenzfall: Gut gelöst. Diese Aussagen waren knifflig
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    stille: beide,
-                    allein: wolfenstein,
-                    stadt: beide,
-                    liebe: storm,
-                    form: beide,
-                    vergleiche: wolfenstein,
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                sprung: wolfenstein
+                stadt: beide
+                nebel: storm
+                stille: beide
+                enge: wolfenstein
+                kehrt: storm
           rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    stille: wolfenstein,
-                    allein: wolfenstein,
-                    stadt: beide,
-                    liebe: storm,
-                    form: beide,
-                    vergleiche: wolfenstein,
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                sprung: beide
+                stadt: beide
+                nebel: storm
+                stille: beide
+                enge: wolfenstein
+                kehrt: storm
       - type: open-task
         id: vergleichssatz
         task: |

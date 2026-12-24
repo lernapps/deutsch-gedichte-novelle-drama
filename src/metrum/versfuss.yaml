@@ -56,10 +56,10 @@ blocks:
         caption: Die vier Versfüße. Die betonten Silben sind groß geschrieben, „|“ trennt die Versfüße.
         header: [Versfuß, Echter Vers]
         rows:
-          - ["**Jambus** x\u00a0X", "der MOND | ist AUF | ge-GAN | gen (Claudius)"]
-          - ["**Trochäus** X\u00a0x", "FREU-de, | SCHÖ-ner | GÖT-ter | FUN-ken (Schiller)"]
-          - ["**Daktylus** X\u00a0x\u00a0x", "EH-ret die | FRAU-en! Sie | FLECH-ten und | WE-ben (Schiller)"]
-          - ["**Anapäst** x\u00a0x\u00a0X", "und es WAL | let und SIE | det und BRAU | set und ZISCHT (Schiller)"]
+          - ["**Jambus** x X", "der MOND | ist AUF | ge-GAN | gen (Claudius)"]
+          - ["**Trochäus** X x", "FREU-de, | SCHÖ-ner | GÖT-ter | FUN-ken (Schiller)"]
+          - ["**Daktylus** X x x", "EH-ret die | FRAU-en! Sie | FLECH-ten und | WE-ben (Schiller)"]
+          - ["**Anapäst** x x X", "und es WAL | let und SIE | det und BRAU | set und ZISCHT (Schiller)"]
       - type: example
         title: So gehst du vor
         blocks:
@@ -94,8 +94,18 @@ blocks:
           woerter: { data: woerter }
           texte: { data: versmass-texte }
         examples:
-          accepted: [{ seed: 1, answer: { marken: [X, x] } }]
-          rejected: [{ seed: 1, answer: { marken: [x, X] } }]
+          accepted:
+            - seed: 1
+              answer:
+                marken:
+                  - X
+                  - x
+          rejected:
+            - seed: 1
+              answer:
+                marken:
+                  - x
+                  - X
       - type: single-choice
         id: fuss-muster
         text: "Ein Vers hat das Muster X x x X x x X x x X. Welcher Versfuß ist das?"

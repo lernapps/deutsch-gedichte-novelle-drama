@@ -156,6 +156,29 @@ export const BAUPLAENE: readonly Bauplan[] = [
   {
     fuss: "jambus",
     plaetze: [
+      fest("Und"),
+      p(["*Kat-zen", "*Kin-der", "*Tan-ten"]),
+      p(["*schla-fen *gern.", "*la-chen *laut.", "*war-ten *lang."]),
+    ],
+  },
+  {
+    fuss: "trochaeus",
+    plaetze: [
+      p(["*Mor-gens", "*A-bends", "*Sonn-tags"]),
+      p(["*ru-hen", "*war-ten"]),
+      p(["*al-le *Nach-barn.", "*vie-le *Kin-der."]),
+    ],
+  },
+  {
+    fuss: "anapaest",
+    plaetze: [
+      p(["Auf dem *Dach", "Auf dem *Baum", "Auf dem *Zaun"]),
+      p(["an dem *Haus.", "bei dem *Turm.", "an dem *Teich."]),
+    ],
+  },
+  {
+    fuss: "jambus",
+    plaetze: [
       fest("Wir"),
       p(["*sin-gen", "*ba-den", "*ru-hen", "*war-ten"]),
       p(["*gern am *See.", "*heut im *Park.", "*oft zu *Haus."]),
@@ -201,7 +224,7 @@ export const FAMILIEN: readonly Familie[] = [
       jambus: "Die *Kat-ze *läuft im *Gar-ten.",
       trochaeus: "*Kat-zen *lau-fen *gern im *Gar-ten.",
       daktylus: "*Lus-ti-ge *Kat-zen im *Gar-ten.",
-      anapaest: "Und die *Kat-ze spa-*ziert in den *Park.",
+      anapaest: "Und die *Kat-ze spa-*ziert in den *Gar-ten.",
     },
   },
   {

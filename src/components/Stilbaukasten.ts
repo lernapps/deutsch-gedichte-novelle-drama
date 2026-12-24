@@ -43,6 +43,14 @@ export const ANAPHERN: readonly AnapherPlan[] = [
 ];
 
 export const ALLITERATIONEN: readonly string[] = [
+  "[G]raue [G]änse [g]leiten [g]egen [G]ewitter.",
+  "[H]elle [H]äuser [h]ocken [h]inter [H]ecken.",
+  "[T]ief im [T]al [t]räumt ein [T]eich.",
+  "[N]eun [n]asse [N]etze [n]ahe der [N]ordsee.",
+  "[B]lasse [B]lüten [b]eben [b]eim [B]ach.",
+  "[R]ote [R]osen [r]anken [r]ings ums [R]athaus.",
+  "[F]ahle [F]elder [f]rieren [f]ern vom [F]luss.",
+  "[Z]ehn [z]ahme [Z]iegen [z]iehen [z]um [Z]aun.",
   "[M]ilde [M]orgenluft [m]acht [m]üde [M]änner [m]unter.",
   "[K]leine [K]atzen [k]ratzen [k]eine [K]issen.",
   "[W]ilde [W]ellen [w]iegen [w]eiße [W]racks.",
@@ -58,6 +66,12 @@ export const ALLITERATIONEN_QUATSCH: readonly string[] = [
 ];
 
 export const KLIMAXE: readonly string[] = [
+  "Er [bat], [flehte] und [schrie] um Hilfe.",
+  "Diese Worte [kränken], [verletzen] und [zerreißen] mich.",
+  "Aus einem [Tropfen] wurde ein [Bach] und bald ein [Strom] von Tränen.",
+  "Sie [ging], [lief] und [rannte] um ihr Leben.",
+  "Verloren hat er [Geld], [Haus] und am Ende die [Familie].",
+  "Ein [Flüstern] wurde zum [Rufen], das Rufen zum [Aufschrei].",
   "Erst [tropfte] es, dann [goss] es, am Ende [stand die Straße unter Wasser].",
   "Sie war [müde], dann [erschöpft], schließlich [völlig am Ende].",
   "Zuerst war es nur ein [Kratzer], bald ein [Riss], zuletzt [brach die ganze Mauer].",
@@ -66,11 +80,19 @@ export const KLIMAXE: readonly string[] = [
   "Zuerst ein leises [Knistern], dann [prasselnde Flammen], zuletzt [stand das Haus in Feuer].",
 ];
 export const KLIMAXE_QUATSCH: readonly string[] = [
+  "Die Schnecke [kroch], [lief], [raste] über den Teller.",
   "Erst [quietschte] der Toaster, dann [fauchte] er, am Ende [brüllte er wie ein Löwe].",
   "Die Gurke war zuerst [beleidigt], bald [empört], schließlich [außer sich vor Wut].",
 ];
 
 export const ANTITHESEN: readonly string[] = [
+  "Manche [bauen] auf, was andere [einreißen].",
+  "[Lang] ist der Weg, [kurz] ist die Rast.",
+  "Er kam als [Freund] und ging als [Feind].",
+  "Was mich [hält], das [lässt] dich los.",
+  "Morgens voller [Mut], voller [Zweifel] am Abend.",
+  "Seine Worte klingen [süß], doch [bitter] sind die Taten.",
+  "[Arm] an Geld, doch [reich] an Freunden.",
   "Der Tag war [laut], die Nacht blieb [stumm].",
   "Außen [lachte] er, innen [weinte] er.",
   "Gestern noch [reich], heute [bettelarm].",
@@ -85,6 +107,13 @@ export const ANTITHESEN_QUATSCH: readonly string[] = [
 ];
 
 export const FRAGEN: readonly string[] = [
+  "Kann man so etwas einfach hinnehmen[?]",
+  "Wem sollte das noch nützen[?]",
+  "Sind wir denn aus Stein[?]",
+  "Wo bliebe da die Gerechtigkeit[?]",
+  "Muss erst alles brennen, bevor jemand kommt[?]",
+  "Wann, wenn nicht jetzt[?]",
+  "Glaubt das wirklich noch jemand[?]",
   "Wer würde da nicht lachen[?]",
   "Soll das etwa gerecht sein[?]",
   "Haben wir nicht lange genug gewartet[?]",

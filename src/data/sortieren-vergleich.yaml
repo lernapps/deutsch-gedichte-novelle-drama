@@ -47,3 +47,15 @@
         hinweis: "Sprich die Versenden beider Gedichte.",
         grenzfall: "Beide reimen. Gleiche Form-Merkmale allein machen die Aussagen noch nicht gleich.",
       }
+    - {
+        id: sprung,
+        fach: wolfenstein,
+        text: "Sätze laufen über das Versende hinaus, etwa „drängend fassen / Häuser“.",
+        hinweis: "Lies laut: Wo endet ein Satz mitten im Vers oder läuft weiter?",
+      }
+    - {
+        id: kehrt,
+        fach: storm,
+        text: "Ein ganzer Vers kehrt am Schluss noch einmal wieder.",
+        hinweis: "Vergleiche die letzten Strophen beider Gedichte.",
+      }

@@ -25,3 +25,28 @@
     text: "Jemand beschreibt eine Stadt am Meer und eine Gans, die fliegt.",
   }
 - { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Das Gedicht handelt von einer Wandergans." }
+- {
+    id: wieder-b,
+    kette: wieder,
+    stufe: 1,
+    text: "Der Vers „Du graue Stadt am Meer“ steht in der letzten Strophe zweimal.",
+  }
+- { id: wieder-e, kette: wieder, stufe: 2, zitat: "Du graue Stadt am Meer", zeilen: [12, 15] }
+- {
+    id: wieder-d1,
+    kette: wieder,
+    stufe: 3,
+    text: "Das Ich kommt von der Stadt nicht los und ruft sie immer wieder an.",
+  }
+- {
+    id: h-bindung,
+    stufe: 4,
+    ketten: [herz, wieder],
+    text: "Das lyrische Ich ist mit seiner Stadt fest verbunden, so grau sie auch ist.",
+  }
+- {
+    id: fehl-fort,
+    passt: false,
+    fehler: ohne-grundlage,
+    text: "Das lyrische Ich will fort, weil ihm die Stadt zu grau ist.",
+  }

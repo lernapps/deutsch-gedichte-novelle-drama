@@ -51,3 +51,41 @@
         hinweis: "Liegt da wirklich etwas?",
         grenzfall: "Die Rose liegt wirklich da und bedeutet zugleich die Erinnerung: ein Symbol.",
       }
+    - { id: foto, fach: symbol, text: "Er zerreißt das Foto.", hinweis: "Hält er wirklich etwas in der Hand?" }
+    - {
+        id: schluessel,
+        fach: symbol,
+        text: "Sie gibt den Schlüssel zurück.",
+        hinweis: "Gibt es den Schlüssel in der Szene?",
+      }
+    - { id: kranz, fach: symbol, text: "Vor der Tür hängt ein welker Kranz.", hinweis: "Hängt dort wirklich etwas?" }
+    - {
+        id: licht,
+        fach: symbol,
+        text: "Als der Streit endet, geht er ans Fenster und zieht die Vorhänge auf.",
+        hinweis: "Zieht er wirklich Vorhänge auf?",
+      }
+    - {
+        id: stein,
+        fach: metapher,
+        text: "Als sie den Brief las, fiel ihr ein großer Stein vom Herzen.",
+        hinweis: "Liegt wirklich ein Stein herum?",
+      }
+    - {
+        id: faden,
+        fach: metapher,
+        text: "Mitten in seiner langen Rede vor der Klasse verlor er plötzlich den Faden.",
+        hinweis: "Hatte er wirklich einen Faden in der Hand?",
+      }
+    - {
+        id: welle,
+        fach: metapher,
+        text: "Nach dem Konzert rollte eine Welle von Begeisterung durch den ganzen Saal.",
+        hinweis: "Ist dort Wasser?",
+      }
+    - {
+        id: eis,
+        fach: metapher,
+        text: "Erst beim gemeinsamen Kochen am Abend brach zwischen den beiden das Eis.",
+        hinweis: "Lag in der Küche wirklich Eis?",
+      }

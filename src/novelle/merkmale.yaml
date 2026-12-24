@@ -47,14 +47,22 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Jede Novelle hat einen Rahmen“ stimmt nicht. Und ein Wendepunkt allein macht noch keine Novelle: Den haben
-              auch Kurzgeschichten.
+              Ein einzelnes Merkmal reicht selten. Prüfe immer mehrere, bevor du eine Gattung nennst.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: text
         text: Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
+      - type: matching
+        id: begriffe
+        text: Ordne jedem Begriff die Erklärung zu.
+        pairs:
+          - { left: Wendepunkt, right: "Die Stelle, an der die Lage kippt." }
+          - { left: Dingsymbol, right: "Ein Gegenstand, der das Ganze zusammenhält." }
+          - { left: Rahmen, right: Die äußere Erzählung um eine innere. }
+        distractors: [Das offene Ende ohne Auflösung.]
+        explanation: Das offene Ende ist typisch für die Kurzgeschichte.
       - type: vue-component
         id: merkmale-sortieren
         component: Steckbrief
@@ -78,75 +86,54 @@ blocks:
             weitere: "Insgesamt liegen {n} Karten noch falsch."
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "k-lesen": "kurzgeschichte",
-                    "k-dingsymbol": "novelle",
-                    "k-wende": "beide",
-                    "k-figuren": "beide",
-                    "k-rahmen": "novelle",
-                    "k-alltag": "kurzgeschichte",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                k-bus: kurzgeschichte
+                k-tuer: kurzgeschichte
+                k-offen: kurzgeschichte
+                k-rahmen: novelle
+                k-figuren: beide
+                k-spuelen: kurzgeschichte
           rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    "k-lesen": "novelle",
-                    "k-dingsymbol": "novelle",
-                    "k-wende": "beide",
-                    "k-figuren": "beide",
-                    "k-rahmen": "novelle",
-                    "k-alltag": "kurzgeschichte",
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                k-bus: novelle
+                k-tuer: kurzgeschichte
+                k-offen: kurzgeschichte
+                k-rahmen: novelle
+                k-figuren: beide
+                k-spuelen: kurzgeschichte
       - type: single-choice
         id: wendepunkt-beide
         text: "Lea sagt: „Die Geschichte hat einen Wendepunkt, also ist sie eine Novelle.“ Was stimmt?"
         options:
-          - text: "Stimmt, denn an einem Wendepunkt erkennt man jede Novelle sicher."
+          - text: "Der Schluss ist richtig, denn der Wendepunkt ist ihr Hauptmerkmal."
             correct: false
-            info: "Auch Kurzgeschichten haben oft einen Wendepunkt."
-          - text: Das reicht nicht. Beide haben oft einen Wendepunkt. Man braucht weitere Merkmale.
+            info: "Ein Merkmal, das zwei Gattungen teilen, entscheidet nicht."
+          - text: "Der Schluss ist voreilig, ein Wendepunkt kommt auch anderswo vor."
             correct: true
-            info: "Frag nach dem unerhörten Ereignis, dem Aufbau und dem Umfang."
-          - text: "Falsch, denn ein Wendepunkt kommt nur in Kurzgeschichten vor."
+            info: "Auch Kurzgeschichten haben oft einen. Frag nach Begebenheit, Aufbau und Umfang."
+          - text: "Der Schluss ist falsch, denn Wendepunkte gibt es im Drama."
             correct: false
-            info: "Ein Wendepunkt ist sogar typisch für die Novelle."
-          - text: "Falsch, denn allein die Länge entscheidet, was eine Novelle ist."
+            info: "Dass das Drama auch eine Wende kennt, schließt die Novelle nicht aus."
+          - text: "Der Schluss ist richtig, wenn die Wende am Ende kommt."
             correct: false
-            info: "Die Länge ist ein Merkmal, aber nicht das einzige."
-        explanation: Beide haben oft einen Wendepunkt. Erst mehrere Merkmale zusammen entscheiden.
+            info: "Wo die Wende liegt, macht noch keine Gattung."
+        explanation: "Erst mehrere Merkmale zusammen entscheiden."
       - type: single-choice
         id: rahmen-pflicht
-        text: "Eine Novelle beginnt sofort mit der Handlung, niemand erzählt sie weiter. Ist sie darum keine Novelle?"
+        text: "Eine Geschichte erzählt ein unerhörtes Ereignis mit klarem Wendepunkt. Niemand rahmt sie ein. Was folgt daraus?"
         options:
-          - text: "Doch, denn erst der Rahmen macht aus einer Geschichte eine Novelle."
-            correct: false
-            info: "Der Rahmen ist häufig, aber nicht vorgeschrieben."
-          - text: Nein, viele Novellen haben einen Rahmen, nicht alle.
+          - text: "Sie kann trotzdem eine Novelle sein."
             correct: true
-            info: "Kellers „Kleider machen Leute“ erzählt sofort vom Schneider."
-          - text: "Doch, denn ohne Rahmen ist es immer eine Kurzgeschichte."
+            info: "Viele Novellen haben einen Rahmen, nicht alle. Kellers Schneider-Geschichte hat keinen."
+          - text: "Sie ist eher eine Kurzgeschichte, weil der Rahmen fehlt."
             correct: false
-            info: "Eine Kurzgeschichte braucht mehr als den fehlenden Rahmen: Sie ist kurz und offen."
-          - text: "Nein, sie heißt dann aber Binnenhandlung statt Novelle."
+            info: "Kurzgeschichten erkennt man an Kürze und offenem Ende, nicht am fehlenden Rahmen."
+          - text: "Ihr fehlt ein Teil, sie ist eine unfertige Novelle."
             correct: false
-            info: "Eine Binnenhandlung gibt es nur innerhalb eines Rahmens."
-        explanation: Der Rahmen ist typisch, aber kein Muss.
-      - type: matching
-        id: begriffe
-        text: Ordne jedem Begriff die Erklärung zu.
-        pairs:
-          - { left: Wendepunkt, right: "Die Stelle, an der die Lage kippt." }
-          - { left: Dingsymbol, right: "Ein Gegenstand, der das Ganze zusammenhält." }
-          - { left: Rahmen, right: Die äußere Erzählung um eine innere. }
-        distractors: [Das offene Ende ohne Auflösung.]
-        explanation: Das offene Ende ist typisch für die Kurzgeschichte.
+            info: "Der Rahmen ist eine Möglichkeit, keine Vorschrift."
+          - text: "Sie ist die Binnenhandlung einer anderen Novelle."
+            correct: false
+            info: "Eine Binnenhandlung gibt es nur, wenn ein Rahmen da ist."
+        explanation: "Der Rahmen ist häufig, aber kein Muss."

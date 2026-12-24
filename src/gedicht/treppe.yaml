@@ -59,6 +59,33 @@ blocks:
     blocks:
       - type: text
         text: Erst eine Kette, dann zwei. Tippe einen Baustein an, dann die Stufe.
+      - type: matching
+        id: stufen-zuordnen
+        text: "Sätze zu einem anderen Gedicht über den Herbst: Ordne jeden seiner Stufe zu."
+        pairs:
+          - { left: "Jeder Vers endet mit einem dunklen Vokal.", right: Beobachtung }
+          - { left: "„Und Blatt um Blatt sinkt nieder“ (V. 4)", right: Beleg }
+          - { left: "Das Sinken der Blätter zeigt, dass etwas zu Ende geht.", right: Deutung }
+          - { left: "Das Gedicht nimmt Abschied vom Sommer.", right: Hypothese }
+        distractors: [Inhaltsangabe]
+        explanation: "Sehen oder hören, zitieren, deuten, dann das Ganze erklären."
+      - type: single-choice
+        id: form-inhalt
+        text: "Die ersten beiden Strophen haben gleichmäßige Jamben und Kreuzreim. Zu welcher Hypothese passt diese Form?"
+        options:
+          - text: "Der Panther kreist immer gleich, ohne einen Ausweg."
+            correct: true
+            info: "Gleichmaß und Wiederkehr der Reime passen zum ewig gleichen Gang."
+          - text: "Der Panther springt wild und unberechenbar umher."
+            correct: false
+            info: "Wildes Springen passt nicht zu einem Takt, der sich nie ändert."
+          - text: "Der Panther träumt entspannt von seiner früheren Freiheit."
+            correct: false
+            info: "Von früher steht nichts da, und das Gleichmaß klingt nach Wiederholung, nicht nach Traum."
+          - text: "Der Panther bricht am Ende aus seinem Käfig aus."
+            correct: false
+            info: "Die Form bleibt bis zum letzten Vers streng, und am Ende erlischt etwas."
+        explanation: "Eine Form stützt eine Hypothese, wenn beide dasselbe zeigen. Gleichmaß kann Gleichförmigkeit tragen."
       - type: vue-component
         id: eine-kette
         component: Deutungstreppe
@@ -122,8 +149,22 @@ blocks:
             widerspruch: "{zeile} passt nicht zur Hypothese. Darfst du sie dann so lassen?"
             unnoetig: "Kein Vers widerspricht. Musst du dann etwas ändern?"
         examples:
-          accepted: [{ seed: 1, answer: { kraft-d1: 3, h-kraft: 4, fehl-zoo: 0, kraft-b: 1, kraft-e: 2 } }]
-          rejected: [{ seed: 1, answer: { kraft-d1: 1, h-kraft: 4, fehl-zoo: 0, kraft-b: 1, kraft-e: 2 } }]
+          accepted:
+            - seed: 1
+              answer:
+                h-kraft: 4
+                kraft-d1: 3
+                fehl-eng: 0
+                kraft-e: 2
+                kraft-b: 1
+          rejected:
+            - seed: 1
+              answer:
+                h-kraft: 1
+                kraft-d1: 3
+                fehl-eng: 0
+                kraft-e: 2
+                kraft-b: 1
       - type: vue-component
         id: zwei-ketten
         component: Deutungstreppe
@@ -137,43 +178,33 @@ blocks:
           texte: *treppe
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    kraft-e: 2,
-                    fehl-zoo: 0,
-                    kraft-b: 1,
-                    kraft-d1: 3,
-                    kaefig-b: 1,
-                    kaefig-e: 2,
-                    kaefig-d1: 3,
-                    h-gefangen: 4,
-                    "paar:kaefig-d1": kaefig-e,
-                    "paar:kraft-d1": kraft-e,
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                fehl-eng: 0
+                kraft-e: 2
+                h-gefangen: 4
+                kraft-b: 1
+                kraft-d1: 3
+                fehl-zoo: 0
+                kaefig-b: 1
+                kaefig-e: 2
+                kaefig-d1: 3
+                paar:kaefig-d1: kaefig-e
+                paar:kraft-d1: kraft-e
           rejected:
-            [
-              {
-                seed: 1,
-                answer:
-                  {
-                    kraft-e: 1,
-                    fehl-zoo: 0,
-                    kraft-b: 1,
-                    kraft-d1: 3,
-                    kaefig-b: 1,
-                    kaefig-e: 2,
-                    kaefig-d1: 3,
-                    h-gefangen: 4,
-                    "paar:kaefig-d1": kaefig-e,
-                    "paar:kraft-d1": kraft-e,
-                  },
-              },
-            ]
+            - seed: 1
+              answer:
+                fehl-eng: 1
+                kraft-e: 2
+                h-gefangen: 4
+                kraft-b: 1
+                kraft-d1: 3
+                fehl-zoo: 0
+                kaefig-b: 1
+                kaefig-e: 2
+                kaefig-d1: 3
+                paar:kaefig-d1: kaefig-e
+                paar:kraft-d1: kraft-e
       - type: text
         text: Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
       - type: vue-component
@@ -207,20 +238,23 @@ blocks:
                   { urteile: { wille-e: widerspricht, blick-e: widerspricht, kraft-e: stuetzt }, entscheidung: halten },
               },
             ]
-      - type: single-choice
-        id: form-inhalt
-        text: Der letzte Vers des Gedichts ist kürzer als die anderen. Welche Deutung stützt sich auf diese Beobachtung?
-        options:
-          - text: "Das Bild erlischt im Tier, so plötzlich wie der Vers endet (V. 12)."
-            correct: true
-            info: "Die Form (kurzer Vers) und der Inhalt („hört auf zu sein“) sagen dasselbe."
-          - text: "Der Panther läuft schneller, weil der Vers kurz ist."
-            correct: false
-            info: "Vom Laufen steht dort nichts."
-          - text: "Der Vers ist kürzer, weil dem Dichter kein Wort mehr einfiel."
-            correct: false
-            info: "Das erklärt nichts am Gedicht."
-          - text: "Der Vers ist kurz und darum besonders schön."
-            correct: false
-            info: "Ein Urteil, keine Deutung."
-        explanation: Eine gute Deutung verbindet die Form mit dem, was dort steht.
+      - type: open-task
+        id: eigene-kette
+        task: |
+          Schreib zur zweiten Strophe von „Der Panther“ eine eigene Kette: eine Beobachtung an Form, Klang oder Bild,
+          den Beleg mit Vers und deine Deutung.
+        points:
+          - {
+              text: "Die Beobachtung benennt etwas, das man im Gedicht sieht oder hört.",
+              source: /gedicht/treppe/#regel,
+            }
+          - { text: "Der Beleg ist ein wörtliches Zitat mit Versnummer.", source: /gedicht/treppe/#regel }
+          - {
+              text: "Die Deutung sagt, was die Beobachtung bedeutet, und erzählt nicht nach.",
+              source: /gedicht/treppe/#regel,
+            }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          **Beobachtung:** In der zweiten Strophe häufen sich Wörter für weiche, kreisende Bewegung.
+          **Beleg:** „Der weiche Gang geschmeidig starker Schritte“ (V. 5) und „im allerkleinsten Kreise“ (V. 6).
+          **Deutung:** Der Panther hat noch Kraft, aber sie findet nur Platz zum Kreisen, weil der Käfig so eng ist.

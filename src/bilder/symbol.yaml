@@ -19,7 +19,7 @@ blocks:
             info: "Das Tor ist wirklich da und bedeutet zugleich: Hier kommt sie nicht weiter."
           - text: "Für die Müdigkeit, die sie am Abend spürt"
             correct: false
-            info: "Ein verschlossenes Tor sagt nichts über das Wetter."
+            info: "Von Müdigkeit steht nichts da. Auffällig ist, dass sie lange vor dem Tor steht."
           - text: "Für das Haus dahinter, in dem sie wohnt"
             correct: false
             info: "Manchmal ja. Hier bleibt sie aber lange davor stehen, das macht es bedeutsam."
@@ -66,21 +66,42 @@ blocks:
             grenzfall: Gut gelöst. Diese Sätze waren knifflig
         examples:
           accepted:
-            [
-              {
-                seed: 1,
-                answer: { tor: symbol, ring: symbol, blume: symbol, tuer: metapher, mauer: metapher, kerze: symbol },
-              },
-            ]
+            - seed: 1
+              answer:
+                mauer: metapher
+                ring: symbol
+                tuer: metapher
+                tor: symbol
+                meer: metapher
+                foto: symbol
           rejected:
-            [
-              {
-                seed: 1,
-                answer: { tor: metapher, ring: symbol, blume: symbol, tuer: metapher, mauer: metapher, kerze: symbol },
-              },
-            ]
+            - seed: 1
+              answer:
+                mauer: symbol
+                ring: symbol
+                tuer: metapher
+                tor: symbol
+                meer: metapher
+                foto: symbol
       - type: text
         text: Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel leuchten in der Bucht. *Gesell* ist ein Gefährte.
+      - type: single-choice
+        id: segel-ding
+        text: "Lies das Gedicht unten. Welches Ding könnte hier ein Symbol sein, das für mehr steht als sich selbst?"
+        options:
+          - text: "die beiden Segel"
+            correct: true
+            info: "Sie stehen im Titel, sind wirklich da und verhalten sich wie Menschen."
+          - text: "die tiefblaue Bucht"
+            correct: false
+            info: "Sie ist der Ort. Ihr wird nichts Menschliches zugeschrieben."
+          - text: "die Winde"
+            correct: false
+            info: "Sie bewegen die Segel, um sie geht es aber nicht."
+          - text: "die blaue Farbe"
+            correct: false
+            info: "Eine Farbe ist hier kein Ding, das etwas begehrt oder verlangt."
+        explanation: "Ein Symbol fällt auf: Es steht an wichtiger Stelle und bekommt mehr Bedeutung, als ein Ding sonst hat."
       - type: vue-component
         id: segel-markieren
         component: MarkingExercise
@@ -136,6 +157,18 @@ blocks:
             correct: false
             info: "Es sind zwei, und sie tun dasselbe."
         explanation: Die Deutung stützt sich auf zwei Stellen. „Empfinden“ und „Gesell“ sprechen von Menschen.
+      - type: open-task
+        id: segel-erklaeren
+        task: "Erkläre in drei Sätzen, wofür die beiden Segel stehen. Belege mit zwei Versen."
+        points:
+          - { text: "Du sagst, dass die Segel im Gedicht wirklich da sind.", source: /bilder/symbol/#regel }
+          - { text: "Du sagst, wofür sie außerdem stehen.", source: /bilder/symbol/#regel }
+          - { text: "Zwei Verse sind wörtlich zitiert und passen zu deiner Deutung.", source: /bilder/symbol/#regel }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          Die Segel fahren wirklich auf der Bucht. Sie stehen außerdem für zwei Menschen, die sich aufeinander
+          einstimmen, weil das eine „begehrt“ und „verlangt“, was auch das andere tut: „Begehrt eins zu hasten“ und
+          „Verlangt eins zu rasten“. Das Wort „Gesell“ zeigt, dass sie zusammengehören.
       - type: open-task
         id: eigenes-symbol
         task: |

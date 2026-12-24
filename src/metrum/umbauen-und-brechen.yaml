@@ -74,6 +74,23 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { wahl: 3 } }]
           rejected: [{ seed: 1, answer: { wahl: 0 } }]
+      - type: single-choice
+        id: umbau-schritt
+        text: "„Die Katze läuft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?"
+        options:
+          - text: "Katzen laufen gern im Garten."
+            correct: true
+            info: "KAT-zen LAU-fen GERN im GAR-ten."
+          - text: "Die Katze läuft durch den Garten."
+            correct: false
+            info: "„Die“ bleibt unbetont."
+          - text: "Am Abend läuft die Katze im Garten."
+            correct: false
+            info: "„Am“ ist unbetont."
+          - text: "Und wieder läuft die Katze im Garten."
+            correct: false
+            info: "„Und“ ist unbetont."
+        explanation: "Ohne die unbetonte erste Silbe beginnt der Vers mit X."
       - type: text
         text: |
           Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig eines Zoos.
@@ -105,21 +122,21 @@ blocks:
         explanation: Teile den Vers in Gruppen. Wiederholt sich x X, ist es ein Jambus.
       - type: single-choice
         id: panther-bruch
-        text: Zähle in jedem Vers der Strophe die Silben. Welcher Vers fällt aus dem Muster?
+        text: "Zähle genau: Wie viele Silben hat der vierte Vers der Strophe?"
         options:
-          - text: Der erste Vers
-            correct: false
-            info: "Elf Silben, wie der dritte."
-          - text: Der zweite Vers
-            correct: false
-            info: "Zehn Silben: Er endet betont und passt ins Muster."
-          - text: Der dritte Vers
-            correct: false
-            info: "Elf Silben, wie der erste."
-          - text: Der vierte Vers
+          - text: "acht"
             correct: true
-            info: "Nur acht Silben. Die anderen haben zehn oder elf. Ein ganzer Versfuß fehlt."
-        explanation: Die ersten drei Verse haben elf, zehn und elf Silben. Der vierte hat acht.
+            info: "Die anderen Verse haben zehn oder elf."
+          - text: "neun"
+            correct: false
+            info: "Zähle jede Silbe mit den Fingern."
+          - text: "zehn"
+            correct: false
+            info: "So lang ist der zweite Vers."
+          - text: "elf"
+            correct: false
+            info: "So lang sind Vers eins und drei."
+        explanation: "Ein kürzerer Vers bricht das Muster."
       - type: single-choice
         id: panther-wirkung
         text: Was trägt der kurze letzte Vers zum Sinn der Strophe bei?
