@@ -87,21 +87,21 @@ blocks:
         text: Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel leuchten in der Bucht. *Gesell* ist ein Gefährte.
       - type: single-choice
         id: segel-ding
-        text: "Lies das Gedicht unten. Welches Ding könnte hier ein Symbol sein, das für mehr steht als sich selbst?"
+        text: "Lies das Gedicht unten. Woran merkt man, dass die Segel mehr sein könnten als Stoff am Mast?"
         options:
-          - text: "die beiden Segel"
+          - text: "Ihnen werden Wünsche und Gefühle zugeschrieben."
             correct: true
-            info: "Sie stehen im Titel, sind wirklich da und verhalten sich wie Menschen."
-          - text: "die tiefblaue Bucht"
+            info: "„Begehrt“, „verlangt“, „Empfinden“: So spricht man von Menschen."
+          - text: "Sie werden vor einer blauen Bucht gesehen."
             correct: false
-            info: "Sie ist der Ort. Ihr wird nichts Menschliches zugeschrieben."
-          - text: "die Winde"
+            info: "Ein Hintergrund allein gibt einem Ding keine weitere Bedeutung."
+          - text: "Sie werden vom Wind gefüllt und gewölbt."
             correct: false
-            info: "Sie bewegen die Segel, um sie geht es aber nicht."
-          - text: "die blaue Farbe"
+            info: "Das tut jedes Segel. Das ist noch nichts Besonderes."
+          - text: "Sie kommen in jeder Strophe vor."
             correct: false
-            info: "Eine Farbe ist hier kein Ding, das etwas begehrt oder verlangt."
-        explanation: "Ein Symbol fällt auf: Es steht an wichtiger Stelle und bekommt mehr Bedeutung, als ein Ding sonst hat."
+            info: "Wie oft etwas vorkommt, sagt noch nicht, wofür es steht."
+        explanation: "Fällt ein Ding so auf, prüfe, ob es für mehr steht."
       - type: vue-component
         id: segel-markieren
         component: MarkingExercise
@@ -113,9 +113,6 @@ blocks:
               category: Beleg
               passages: ["Begehrt eins zu hasten", "Verlangt eins zu rasten"]
               share: 0.5
-            - task: "Markiere das Wort, das das zweite Segel zum Gefährten des ersten macht."
-              category: Beleg
-              passages: [Gesell]
             - task: "Markiere das Nomen, das von Gefühlen spricht."
               category: Beleg
               passages: [Empfinden]

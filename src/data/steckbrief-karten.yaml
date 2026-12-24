@@ -119,7 +119,7 @@
   }
 - {
     "id": "d-sprache",
-    "text": "Appiani sagt: „So thut es mir leid, daß ich die Ehre … verbitten muß.“",
+    "text": "Appiani sagt: ‚So thut es mir leid, daß ich die Ehre … verbitten muß.‘",
     "zeigt": [{ "gattung": "drama", "merkmal": "sprache", "grund": "„Verbitten“: gehobene Sprache." }],
   }
 - {
@@ -146,7 +146,7 @@
 - {
     "id": "k-tuer",
     "art": "merkmal",
-    "text": "Der erste Satz lautet: „Schon wieder“, sagte sie und knallte die Tür.",
+    "text": "Der erste Satz lautet: ‚Schon wieder‘, sagte sie und knallte die Tür.",
     "unterschied": "Wie erfährt man, worum es geht?",
     "zeigt": [{ "gattung": "kurzgeschichte", "merkmal": "anfang", "grund": "„Schon wieder“: mitten im Geschehen." }],
   }
@@ -159,24 +159,24 @@
   }
 - {
     "id": "n-prinz",
-    "text": "„… schien er ihnen wenigstens ein geheimnißvoller Prinz oder Grafensohn zu sein.“",
+    "text": "… schien er ihnen wenigstens ein geheimnißvoller Prinz oder Grafensohn zu sein.",
     "zeigt": [{ "gattung": "novelle", "merkmal": "begebenheit", "grund": "Ein Schneider als „Prinz“: unerhört." }],
   }
 - {
     "id": "n-doppel",
-    "text": "„es war Niemand anders als der Graf Strapinski, wie er an jenem Novembertag auf der Straße gewandert“",
+    "text": "es war Niemand anders als der Graf Strapinski, wie er an jenem Novembertag auf der Straße gewandert",
     "zeigt":
       [{ "gattung": "novelle", "merkmal": "wendepunkt", "grund": "„Niemand anders als“: Hier wird er enttarnt." }],
   }
 - {
     "id": "n-meister",
-    "text": "„Der mir aus der Arbeit gelaufen ist“",
+    "text": "Der mir aus der Arbeit gelaufen ist",
     "zeigt":
       [{ "gattung": "novelle", "merkmal": "wendepunkt", "grund": "„Aus der Arbeit gelaufen“: Jetzt kippt alles." }],
   }
 - {
     "id": "n-erzaehler",
-    "text": "„– so begann der damalige Erzähler –“",
+    "text": "– so begann der damalige Erzähler –",
     "zeigt":
       [
         {
@@ -219,6 +219,6 @@
   }
 - {
     "id": "d-sprache2",
-    "text": "Selbst im Streit fordert Marinelli förmlich: „Graf, ich fodere Genugthuung.“",
+    "text": "Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘",
     "zeigt": [{ "gattung": "drama", "merkmal": "sprache", "grund": "„Förmlich“: gehobene Sprache." }],
   }

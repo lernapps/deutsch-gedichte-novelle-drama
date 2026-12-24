@@ -132,28 +132,28 @@ blocks:
         explanation: Die Antithese macht den Unterschied sichtbar, weil beide Seiten knapp nebeneinanderstehen.
       - type: single-choice
         id: niemand-fragt
-        text: "In „Emilia Galotti“ sagt Marinelli: „Sie scherzen, Herr Graf.“ Appiani antwortet: „Mit Ihnen?“ Was bewirkt diese Frage?"
+        text: "Im Drama verachtet Graf Appiani den Höfling Marinelli. Marinelli sagt: „Sie scherzen, Herr Graf.“ Appiani: „Mit Ihnen?“ Was bewirkt diese Frage?"
         options:
           - text: "Er will wirklich wissen, mit wem Marinelli gerade scherzt."
             correct: false
-            info: "Nur die beiden sind da. Er erwartet keine Auskunft."
+            info: "Er erwartet keine Auskunft."
           - text: "Er sagt spöttisch: Mit dir würde ich niemals scherzen."
             correct: true
-            info: "Nur „Nein“ passt, das ist eine Abfuhr."
+            info: "Die Antwort ist klar „Nein“. So weist er Marinelli ab."
           - text: "Er bittet Marinelli freundlich, noch einen Witz zu erzählen."
             correct: false
             info: "Der Ton ist scharf, von Witzen keine Rede."
           - text: "Er zeigt, dass er Marinellis Worte nicht verstanden hat."
             correct: false
             info: "Er hat verstanden und weist es zurück."
-        explanation: "Sie behauptet etwas in Frageform."
+        explanation: "Die Frage sagt in Wahrheit: Mit Ihnen scherze ich nicht."
       - type: single-choice
         id: klimax-wirkung
         text: "„Erst rief er, dann schrie er, schließlich brüllte er.“ Was bewirkt die Klimax?"
         options:
           - text: "Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst."
             correct: true
-            info: "Jede Stufe ist lauter."
+            info: "Jedes Wort ist lauter als das davor."
           - text: "Sie betont die Gegensätze zwischen seinen drei Stimmungen."
             correct: false
             info: "Die Wörter sind keine Gegensätze."
@@ -162,8 +162,8 @@ blocks:
             info: "Es wird immer heftiger."
           - text: "Sie klingt feierlich, weil dreimal etwas aufgezählt wird."
             correct: false
-            info: "Ohne Bezug zum Inhalt."
-        explanation: "Figur, Stelle, Wirkung im Inhalt."
+            info: "Das passt nicht zum Inhalt."
+        explanation: "Frag, was die Figur bewirkt."
       - type: single-choice
         id: alliteration-wirkung
         text: "„Wilde Wellen wiegen weiße Wracks.“ Was kann die Alliteration hier bewirken?"

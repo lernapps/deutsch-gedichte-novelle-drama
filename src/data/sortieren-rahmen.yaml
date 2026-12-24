@@ -31,6 +31,18 @@
           "hinweis": "Wird hier schon erzählt oder erst jemand zum Erzählen bestimmt?",
         },
         {
+          "id": "ofen",
+          "fach": "rahmen",
+          "text": "„Abseits hinter dem Ofen, ein wenig gebückt, saß ein kleiner hagerer Mann“",
+          "hinweis": "Sitzt dieser Mann in der Wirtsstube oder in der alten Geschichte?",
+        },
+        {
+          "id": "sonne",
+          "fach": "binnen",
+          "text": "„Bei Sonnenaufgang bin ich wieder da!“",
+          "hinweis": "Wer sagt hier „ich“, und in welcher Geschichte?",
+        },
+        {
           "id": "jagte",
           "fach": "binnen",
           "text": "„Der Deichgraf Hauke Haien jagte auf seinem Schimmel dem Deiche zu.“",

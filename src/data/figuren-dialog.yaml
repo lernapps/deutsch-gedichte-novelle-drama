@@ -49,13 +49,6 @@
     "absichten":
       [
         {
-          "id": "a-claudia",
-          "text": "„Nichts, gnädige Frau, gar nichts.“ (kurz darauf, zu Emilias Mutter)",
-          "passend": ["verbergen", "beruhigen"],
-          "falsch": ["drohen", "sich beschweren", "um Hilfe bitten"],
-          "grund": "Frag dich: Ist wirklich nichts passiert?",
-        },
-        {
           "id": "a-vorrede",
           "text": "„Ohne weitere Vorrede; wenn ich bitten darf.“",
           "passend": ["zur Sache drängen"],

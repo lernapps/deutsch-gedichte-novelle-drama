@@ -136,21 +136,21 @@ blocks:
           accepted:
             - seed: 1
               answer:
+                sonne: binnen
                 ritt: rahmen
-                jagte: binnen
-                augen: rahmen
+                schulm: rahmen
                 deich: binnen
+                augen: rahmen
                 ruft: binnen
-                elke: binnen
           rejected:
             - seed: 1
               answer:
-                ritt: binnen
-                jagte: binnen
-                augen: rahmen
+                sonne: rahmen
+                ritt: rahmen
+                schulm: rahmen
                 deich: binnen
+                augen: rahmen
                 ruft: binnen
-                elke: binnen
       - type: vue-component
         id: treppe-rahmen
         component: Handlungstreppe

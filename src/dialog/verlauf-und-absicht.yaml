@@ -181,10 +181,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: verbergen
+              answer: zur Sache drängen
           rejected:
             - seed: 1
-              answer: sich beschweren
+              answer: drohen
       - type: single-choice
         id: verbergen
         text: Marinelli tut, als sei der Auftrag eine Ehre. Was verbirgt er?

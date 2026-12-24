@@ -58,6 +58,7 @@ blocks:
             - task: "Appiani nennt seine Hochzeit. Markiere in diesem Satz die Wörter, die zeigen, dass er Marinelli siezt."
               category: Anrede
               passages: ["Sehen Sie"]
+              share: 0.5
         examples:
           accepted: [{ seed: 1, answer: [{ quote: "in mir verkennen will" }, { quote: "der Befehl des Herrn" }] }]
           rejected: [{ seed: 1, answer: [{ quote: "Nun, mein Herr" }] }]
