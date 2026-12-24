@@ -40,8 +40,18 @@ Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit retardierendem
   `gedicht` (echte Verse, `data/verse-echt.yaml`), `umbau` (vier Fassungen). Meldungen: `data/versmass-texte.yaml`.
   Neue Wörter nur mit geprüfter Betonung (Lautschrift); Silben mit „-“, Ton mit „*“; alle Angebote eines Platzes
   gleich betont (Test). Einsilbige Nomen und Verben nur betont, Artikel und Präpositionen nur unbetont.
-- Weitere Muster (Stilfigur, Deutungstreppe, Steckbrief, Erzählkurve, Handlungstreppe, Figurenkarte, Konstellation,
-  Markierübung) kommen mit ihren Kapiteln; Kopien nennen ihre Herkunft im Dateikopf.
+- `Stilfigur` (bilder): fünf Figuren zur Wahl, Sätze aus `components/Stilbaukasten.ts`, Daten `data/stilfigur-texte.yaml`.
+- `Sortieren`: Karten in Fächer, Daten `sortieren-*.yaml` (Runden mit `hinweis`, `grenzfall`).
+- `Deutungstreppe` (K-09): `bausteine` aus `deutungen-*.yaml` (Kette, Stufe 1 bis 4, Zitat mit Zeilen der Textdatei,
+  Fehlgriffe mit Fehlertyp, hier neu „wirkung-ohne-beobachtung“). Zeilen ohne Leerzeilen zählen.
+- `Steckbrief` (K-06): `steckbriefe.yaml` (Gattungen) und `steckbrief-karten.yaml`; `gattung` wählt ein bis zwei.
+- `Erzaehlkurve`: `erzaehlkurve-*.yaml`; vierteilig (Novelle) oder fünfteilig mit Zone `fallend` und Feld
+  `retardierend` (Drama). `Handlungstreppe`: `handlungen.yaml`, ein Eintrag je Treppe (Rahmen, Binnen, Gespräch).
+- `Figurenkarte` Modus `absicht`: `figuren-dialog.yaml` (Replik, `passend`, `falsch`, `grund`).
+  `Figurenkonstellation`: `konstellation-*.yaml`.
+- `MarkingExercise` (K-16): Text aus `src/texts/`, Stellen als wörtliche, im Text eindeutige `passages`.
+- Jede Komponente hat einen Test und `examples` (angenommen und abgelehnt, für Startwert 1 berechnet). Kopierte
+  Komponenten nennen ihre Herkunft im Dateikopf. Daten, die ein Test liest, stehen als JSON-Sätze (`- {…}`).
 
 ## Figures
 
@@ -61,3 +71,4 @@ Ordner mit `chapter.yaml` und Seiten, Eintrag in `app.yaml`; `competencies` je S
 
 - Beispielverse in der Erklärung dürfen nicht im Aufgabenvorrat stehen, sonst liest man die Lösung ab.
 - Einsilbige Verben (lief, sang, sitzt) nie auf unbetonte Plätze setzen.
+- Die Katastrophe eines Dramas knapp und sachlich nennen und nach ihrer Funktion fragen; nie nachspielen lassen.
