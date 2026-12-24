@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 5 }
 ---
 
 # Plan: deutsch-gedichte-novelle-drama, first version
@@ -178,8 +178,9 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Ja, die übrigen Seiten folgen diesem Muster. (Orchestrator) Zu 1: gebaute Sätze dürfen üben, belegen aber nichts. Zu 2: Betonungen vor Veröffentlichen belegen, sonst Wort aus dem Generator nehmen.
 - [ ] Seite metrum/umbauen-und-brechen: Versmaß umbauen, Strophe aus Der Panther, offener Vers
 - [ ] Kapitel bilder: Stilfigur mit Generator, Wirkung, Symbol an Zwei Segel
 - [ ] Kapitel gedicht: Deutungstreppe am Panther, Vergleich Die Stadt und Städter

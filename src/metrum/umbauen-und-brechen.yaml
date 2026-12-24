@@ -1,0 +1,165 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Den Takt umbauen und brechen
+description: Ein Versmaß umbauen und sehen, was ein Vers bewirkt, der aus dem Takt fällt.
+competencies: [metrum]
+scope: |
+  Ein Gedanke lässt sich in verschiedene Versmaße bringen, wenn man Wörter umstellt oder tauscht. Weicht ein Vers
+  vom Muster der Strophe ab, etwa weil er kürzer ist, fällt er auf. Die Wirkung erklärt man mit dem Wortsinn zusammen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Stell die Wörter um
+    blocks:
+      - type: single-choice
+        id: anfang-betont
+        text: Sprich alle drei Sätze. Welcher beginnt mit einer betonten Silbe?
+        options:
+          - text: Am Morgen kräht der Hahn.
+            correct: false
+            info: "am MOR-gen: Der Satz beginnt mit dem kleinen Wort „am“, der Ton kommt erst danach."
+          - text: Morgens kräht der Hahn.
+            correct: true
+            info: "MOR-gens: Die erste Silbe trägt den Ton. Ein Wort weniger am Anfang, und der Takt ist ein anderer."
+          - text: Der Hahn kräht am Morgen.
+            correct: false
+            info: "der HAHN: Der Artikel ist unbetont, der Ton kommt auf der zweiten Silbe."
+        explanation: Schon ein umgestelltes oder gestrichenes Wort ändert, ob ein Vers betont oder unbetont beginnt.
+  - type: section
+    id: regel
+    title: Takt bauen und brechen
+    blocks:
+      - type: text
+        text: |
+          Ich kann einen Vers in ein anderes Versmaß umbauen und eine Abweichung vom Takt erklären.
+
+          **Umbauen:** Stell Wörter um, streich sie oder tausch sie gegen Wörter mit mehr oder weniger Silben. Dann
+          sprich den Vers und klopf mit.
+
+          - Jambus: „Der Regen klopft ans Dach.“ (x X | x X | x X)
+          - Trochäus: „Regen klopft ans alte Dach.“ (X x | X x | X x | X)
+
+          **Brechen:** Eine Strophe hat meist ein Muster: gleicher Versfuß, ähnlich viele Silben. Ein Vers, der davon
+          **abweicht**, fällt auf: Er ist zum Beispiel kürzer oder setzt den Ton anders.
+      - type: example
+        title: So gehst du vor
+        blocks:
+          - type: text
+            text: |
+              1. Versmaß der Strophe bestimmen.
+              2. Silben jedes Verses zählen.
+              3. Abweichenden Vers suchen.
+              4. Fragen: Was steht in diesem Vers? Passt die Abweichung zum Inhalt?
+
+              Beispiel: Alle Verse haben acht Silben, einer hat nur fünf. Nach ihm entsteht eine Pause. Sagt der Vers
+              etwas vom Warten oder Stocken, passt die Pause dazu.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Der Vers ist kürzer, also ist er wichtig“ reicht nicht. Sag, **was** die Abweichung an dieser Stelle zum
+              Sinn beiträgt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Vier Fassungen desselben Gedankens. Finde die im verlangten Versmaß.
+      - type: vue-component
+        id: versmass-umbau
+        component: Versmass
+        props:
+          modus: umbau
+          texte: { data: versmass-texte }
+        examples:
+          accepted: [{ seed: 1, answer: { wahl: 3 } }]
+          rejected: [{ seed: 1, answer: { wahl: 0 } }]
+      - type: text
+        text: |
+          Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig eines Zoos.
+      - type: quote
+        text: |
+          Nur manchmal schiebt der Vorhang der Pupille\
+          sich lautlos auf –. Dann geht ein Bild hinein,\
+          geht durch der Glieder angespannte Stille –\
+          und hört im Herzen auf zu sein.
+        origin: { author: Rainer Maria Rilke, work: Der Panther, year: 1907 }
+        source: Neue Gedichte, Insel-Verlag 1907, Seite 37 (Wikisource)
+        licence: gemeinfrei
+      - type: single-choice
+        id: panther-mass
+        text: Sprich den zweiten Vers „sich lautlos auf –. Dann geht ein Bild hinein“. Welches Versmaß hat er?
+        options:
+          - text: Trochäus
+            correct: false
+            info: "Sprich „sich LAUT-los AUF“: Der Vers beginnt unbetont."
+          - text: Daktylus
+            correct: false
+            info: "Zwischen zwei Tönen liegt hier nur eine unbetonte Silbe."
+          - text: Jambus
+            correct: true
+            info: "sich LAUT | los AUF | dann GEHT | ein BILD | hin-EIN: immer x X."
+          - text: Anapäst
+            correct: false
+            info: "Zwischen zwei Tönen liegt hier nur eine unbetonte Silbe."
+        explanation: Teile den Vers in Gruppen. Wiederholt sich x X, ist es ein Jambus.
+      - type: single-choice
+        id: panther-bruch
+        text: Zähle in jedem Vers der Strophe die Silben. Welcher Vers fällt aus dem Muster?
+        options:
+          - text: Der erste Vers
+            correct: false
+            info: "Elf Silben, wie der dritte."
+          - text: Der zweite Vers
+            correct: false
+            info: "Zehn Silben: Er endet betont und passt ins Muster."
+          - text: Der dritte Vers
+            correct: false
+            info: "Elf Silben, wie der erste."
+          - text: Der vierte Vers
+            correct: true
+            info: "Nur acht Silben. Die anderen haben zehn oder elf. Ein ganzer Versfuß fehlt."
+        explanation: Die ersten drei Verse haben elf, zehn und elf Silben. Der vierte hat acht.
+      - type: single-choice
+        id: panther-wirkung
+        text: Was trägt der kurze letzte Vers zum Sinn der Strophe bei?
+        options:
+          - text: Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause.
+            correct: true
+            info: "Der Vers endet, bevor du es erwartest, und er sagt, dass etwas aufhört. Takt und Sinn passen zusammen."
+          - text: Er wird schneller und zeigt, dass der Panther am Ende wild losspringt.
+            correct: false
+            info: "Von einem Sprung steht nichts da. Der Vers sagt: Das Bild „hört auf zu sein“."
+          - text: Er wechselt zum Daktylus und klingt deshalb fröhlich wie ein Tanz.
+            correct: false
+            info: "Klopf mit: „und HÖRT im HER-zen AUF zu SEIN“ bleibt ein Jambus."
+          - text: Er ist kürzer, damit sich die Strophe am Ende reimt.
+            correct: false
+            info: "Der Reim „hinein – sein“ entsteht durch die Wörter am Ende, nicht durch die Zahl der Silben."
+        explanation: Eine Abweichung erklärt man mit dem, was der Vers sagt.
+      - type: open-task
+        id: eigener-vers
+        task: |
+          Schreib zwei Verse über etwas, das du heute gesehen hast. Der erste soll ein klares Versmaß haben. Der zweite
+          soll an einer Stelle davon abweichen. Markiere x und X und sag in einem Satz, was die Abweichung bewirkt.
+        points:
+          - { text: Du hast jede Silbe mit x oder X markiert und das Versmaß benannt., source: /metrum/versfuss/#regel }
+          - {
+              text: "Die Betonung entspricht der, mit der du die Wörter normal sprichst.",
+              source: /metrum/versfuss/#regel,
+            }
+          - {
+              text: Der zweite Vers weicht an einer erkennbaren Stelle vom ersten ab.,
+              source: /metrum/umbauen-und-brechen/#regel,
+            }
+          - {
+              text: "Dein Satz sagt, was die Abweichung zum Inhalt beiträgt.",
+              source: /metrum/umbauen-und-brechen/#regel,
+            }
+        solution: |
+          Eine mögliche Lösung, beides über den Bus:
+
+          1. „Der Bus kommt jeden Morgen an.“ x X | x X | x X | x X: ein Jambus.
+          2. „Heute nicht.“ X x X: Der Vers beginnt betont und ist viel kürzer.
+
+          Wirkung: Der regelmäßige Takt passt zur Gewohnheit. Der kurze Vers bricht ab, so wie das Warten.
