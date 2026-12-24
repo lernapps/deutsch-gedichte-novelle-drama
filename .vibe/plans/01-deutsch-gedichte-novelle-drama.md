@@ -213,8 +213,8 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
@@ -242,10 +242,23 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Code abgeschlossen; in Commit: Selbsteinschätzung, Repository, Vorschau-PR mit grünen Prüfungen. Checkpoints Recherche, Plan und
+Musterseite bestätigt; „Veröffentlichen“ steht aus.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Keine Nachricht des Menschen. Eine Antwort des Orchestrators zur Musterseite (Muster bestätigt, Betonungen belegen).
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Suchbegriffe für „Finding the app“ (guess, unter „Answers“).
+- Betonungen über die DWDS-Lautschrift statt Duden belegt.
+- Texte gekürzt und mit eigenen Zeilen gezählt; im Quellenhinweis steht das dabei.
+- Die erste Fassung war an vielen Stellen zu leicht (verratene Lösungen, Sortieren nach äußeren Merkmalen); erst die
+  Didaktik-Prüfung am Ende hat das gezeigt.
+- Kopierte Komponenten: neue Datenfelder müssen auch in der Prop-Liste der Vue-Datei stehen, sonst schneidet der Build
+  sie ab (nur eine Warnung).
