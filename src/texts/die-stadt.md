@@ -1,7 +1,7 @@
 ---
 title: Die Stadt
 author: Theodor Storm (1817–1888)
-year: 1853
+year: 1852
 source: "Theodor Storm, Gedichte, 8. Auflage, Berlin: Paetel 1889, S. 9 (Wortlaut nach de.wikisource.org, dort gegen den Scan korrekturgelesen)"
 licence: gemeinfrei
 ---
