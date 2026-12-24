@@ -105,7 +105,7 @@ Endet ein Satz mit einem Gedankenstrich und spricht sofort jemand anderes weiter
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache. – „Ohne weitere Vorrede“ bestätigt es.
   - ✗ Appiani ist eingeschüchtert und traut sich nicht, viel zu sagen. – Seine Sätze sind knapp, aber bestimmt: „wenn ich bitten darf“.
-  - ✗ Marinelli ist der Freund, dem Appiani gern zuhört. – Appiani sagt, er habe sich diese Freundschaft nie träumen lassen, und drängt.
+  - ✗ Marinelli ist der Freund, dem Appiani gern zuhört. – Appiani drängt: „Ohne weitere Vorrede“. So redet man nicht mit einem Freund.
   - ✗ Appiani interessiert sich nicht für den Prinzen. – Er fragt sofort, was zu seinem Befehle sei.
 - Lösung: Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache.
 - Erklärung: Der Redeanteil allein sagt wenig. Erst mit dem Ton wird er ein Beleg.

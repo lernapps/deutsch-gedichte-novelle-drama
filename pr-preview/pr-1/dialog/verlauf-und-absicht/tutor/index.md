@@ -202,9 +202,9 @@ Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesa
 - Link zu Nummer n: `../?absicht-marinelli=n&via=tutor#absicht-marinelli`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - sticheln - gratulieren - sich entschuldigen - trösten → Lösung: sticheln
-  - Nr. 2: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - sich entschuldigen - verbergen - sich ahnungslos stellen - gratulieren → Lösung: verbergen oder sich ahnungslos stellen
+  - Nr. 2: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - drohen - herunterspielen - gratulieren - sich entschuldigen → Lösung: herunterspielen
   - Nr. 3: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - gratulieren - sticheln - trösten - sich entschuldigen → Lösung: sticheln
-  - Nr. 4: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - sich entschuldigen - sich ahnungslos stellen - verbergen - drohen → Lösung: verbergen oder sich ahnungslos stellen
+  - Nr. 4: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - gratulieren - drohen - herunterspielen - sich entschuldigen → Lösung: herunterspielen
   - Nr. 5: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - drängen - überzeugen - warnen - ausweichen → Lösung: überzeugen oder drängen
   - Nr. 6: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - gratulieren - sich entschuldigen - trösten - sticheln → Lösung: sticheln
   - Nr. 7: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - gratulieren - sticheln - sich entschuldigen - trösten → Lösung: sticheln
@@ -212,15 +212,15 @@ Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesa
   - Nr. 9: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - sich verteidigen - überzeugen - drohen - warnen → Lösung: drohen
   - Nr. 10: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - warnen - drohen - überzeugen - sich absichern → Lösung: überzeugen
   - Nr. 11: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - sich entschuldigen - gratulieren - trösten - sticheln → Lösung: sticheln
-  - Nr. 12: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - sich ahnungslos stellen - drohen - sich entschuldigen - verbergen → Lösung: verbergen oder sich ahnungslos stellen
+  - Nr. 12: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - drohen - sich entschuldigen - gratulieren - herunterspielen → Lösung: herunterspielen
   - Nr. 13: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - warnen - überzeugen - drohen - sich absichern → Lösung: überzeugen
   - Nr. 14: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - schmeicheln - überzeugen - drohen - sich absichern → Lösung: überzeugen oder schmeicheln
   - Nr. 15: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - sich entschuldigen - gratulieren - sticheln - trösten → Lösung: sticheln
   - Nr. 16: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - ausweichen - überzeugen - warnen - trösten → Lösung: überzeugen
-  - Nr. 17: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - verbergen - gratulieren - drohen - sich ahnungslos stellen → Lösung: verbergen oder sich ahnungslos stellen
-  - Nr. 18: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - gratulieren - drohen - sich entschuldigen - verbergen → Lösung: verbergen
+  - Nr. 17: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - herunterspielen - drohen - sich entschuldigen - gratulieren → Lösung: herunterspielen
+  - Nr. 18: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - gratulieren - drohen - sich entschuldigen - herunterspielen → Lösung: herunterspielen
   - Nr. 19: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - schmeicheln - überzeugen - sich absichern - drohen → Lösung: überzeugen oder schmeicheln
-  - Nr. 20: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - verbergen - drohen - sich ahnungslos stellen - sich entschuldigen → Lösung: verbergen oder sich ahnungslos stellen
+  - Nr. 20: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - herunterspielen - sich entschuldigen - drohen - gratulieren → Lösung: herunterspielen
   - Nr. 21: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - trösten - sich entschuldigen - gratulieren - sticheln → Lösung: sticheln
   - Nr. 22: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - sich verteidigen - warnen - überzeugen - drohen → Lösung: drohen
   - Nr. 23: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - sich verteidigen - warnen - drohen → Lösung: drohen
@@ -239,7 +239,7 @@ Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesa
   - Nr. 36: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - drohen - warnen - sich verteidigen → Lösung: drohen
   - Nr. 37: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - warnen - überzeugen - sich absichern - drohen → Lösung: überzeugen
   - Nr. 38: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - sich absichern - warnen - überzeugen - drohen → Lösung: überzeugen
-  - Nr. 39: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - drohen - gratulieren - verbergen - sich entschuldigen → Lösung: verbergen
+  - Nr. 39: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - drohen - gratulieren - herunterspielen - sich entschuldigen → Lösung: herunterspielen
 - Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe absicht-appiani

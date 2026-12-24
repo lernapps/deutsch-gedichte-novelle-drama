@@ -145,14 +145,14 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
   - Nr. 39: Lies den Satz laut. Welche Figur steckt darin? „Wem sollte das noch nützen?“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: rhetorische Frage
   - Nr. 40: Lies den Satz laut. Welche Figur steckt darin? „Milde Morgenluft macht müde Männer munter.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Alliteration
   - Nr. 41: Lies den Satz laut. Welche Figur steckt darin? „Du hast zugehört, du hast mitgemacht, du hast vorgelesen.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Anapher
-  - Nr. 42: Lies den Satz laut. Welche Figur steckt darin? „Graue Gänse gleiten gegen Gewitter.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Alliteration
+  - Nr. 42: Lies den Satz laut. Welche Figur steckt darin? „Graue Gänse gleiten gegen Gärten.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Alliteration
   - Nr. 43: Lies den Satz laut. Welche Figur steckt darin? „Jeden Tag Brot, jeden Tag Suppe, jeden Tag Gurkeneis.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Anapher
   - Nr. 44: Lies den Satz laut. Welche Figur steckt darin? „Gestern noch reich, heute bettelarm.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Antithese
   - Nr. 45: Lies den Satz laut. Welche Figur steckt darin? „Davon sprach erst das Dorf, bald die Stadt, schließlich die ganze Welt.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Klimax
   - Nr. 46: Lies den Satz laut. Welche Figur steckt darin? „Glaubt das wirklich noch jemand?“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: rhetorische Frage
   - Nr. 47: Lies den Satz laut. Welche Figur steckt darin? „Du hast nachgefragt, du hast vorgelesen, du hast aufgeräumt.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Anapher
   - Nr. 48: Lies den Satz laut. Welche Figur steckt darin? „Zuerst war es nur ein Kratzer, bald ein Riss, zuletzt brach die ganze Mauer.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Klimax
-  - Nr. 49: Lies den Satz laut. Welche Figur steckt darin? „Er kam als Freund und ging als Feind.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Antithese
+  - Nr. 49: Lies den Satz laut. Welche Figur steckt darin? „Er kam als Freund und ging als Gegner.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Antithese
   - Nr. 50: Lies den Satz laut. Welche Figur steckt darin? „Ich denke an das Meer, ich denke an meine Oma, ich denke an unseren Hof.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Anapher
   - Nr. 51: Lies den Satz laut. Welche Figur steckt darin? „Sie ging, lief und rannte um ihr Leben.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Klimax
   - Nr. 52: Lies den Satz laut. Welche Figur steckt darin? „Morgens voller Mut, voller Zweifel am Abend.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Antithese
@@ -162,7 +162,7 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
   - Nr. 56: Lies den Satz laut. Welche Figur steckt darin? „Blasse Blüten beben beim Bach.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Alliteration
   - Nr. 57: Lies den Satz laut. Welche Figur steckt darin? „Haben wir nicht lange genug gewartet?“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: rhetorische Frage
   - Nr. 58: Lies den Satz laut. Welche Figur steckt darin? „Ich denke an meine Oma, ich denke an die Schule, ich denke an jeden Abend.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Anapher
-  - Nr. 59: Lies den Satz laut. Welche Figur steckt darin? „Was mich hält, das lässt dich los.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Antithese
+  - Nr. 59: Lies den Satz laut. Welche Figur steckt darin? „Was mich festhält, das lässt dich los.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Antithese
   - Nr. 60: Lies den Satz laut. Welche Figur steckt darin? „Kleine Katzen kratzen keine Kissen.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Alliteration
   - Nr. 61: Lies den Satz laut. Welche Figur steckt darin? „Ich denke an den Zug, ich denke an meine Oma, ich denke an den singenden Käse.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Anapher
   - Nr. 62: Lies den Satz laut. Welche Figur steckt darin? „Wilde Wellen wiegen weiße Wracks.“ Anapher · Alliteration · Klimax · Antithese · rhetorische Frage → Lösung: Alliteration
