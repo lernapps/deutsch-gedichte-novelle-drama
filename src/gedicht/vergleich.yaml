@@ -232,7 +232,7 @@ blocks:
           accepted:
             - seed: 1
               answer:
-                sprung: wolfenstein
+                kuerzer: wolfenstein
                 stadt: beide
                 nebel: storm
                 stille: beide
@@ -241,7 +241,7 @@ blocks:
           rejected:
             - seed: 1
               answer:
-                sprung: beide
+                kuerzer: beide
                 stadt: beide
                 nebel: storm
                 stille: beide

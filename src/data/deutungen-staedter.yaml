@@ -27,7 +27,13 @@
     text: "Sätze hören nicht am Versende auf, sondern drängen in den nächsten Vers.",
   }
 - { id: satz-e, kette: satz, stufe: 2, zitat: "daß die Straßen", zeilen: [3] }
-- { id: satz-d1, kette: satz, stufe: 3, text: "Nirgends ist Platz, nicht einmal ein Satz hat seinen eigenen Raum." }
+- {
+    id: satz-d1,
+    kette: satz,
+    stufe: 3,
+    auchBelege: [eng-e],
+    text: "Nirgends ist Platz, nicht einmal ein Satz hat seinen eigenen Raum.",
+  }
 - {
     id: h-raum,
     stufe: 4,

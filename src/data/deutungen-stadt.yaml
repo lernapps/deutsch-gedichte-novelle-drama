@@ -35,6 +35,7 @@
 - {
     id: wieder-d1,
     kette: wieder,
+    auchBelege: [herz-e],
     stufe: 3,
     text: "Das Ich kommt von der Stadt nicht los und ruft sie immer wieder an.",
   }

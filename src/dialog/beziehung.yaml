@@ -73,7 +73,7 @@ blocks:
             info: "Seine Sätze sind knapp, aber bestimmt: „wenn ich bitten darf“."
           - text: "Marinelli ist der Freund, dem Appiani gern zuhört."
             correct: false
-            info: "Appiani sagt, er habe sich diese Freundschaft nie träumen lassen, und drängt."
+            info: "Appiani drängt: „Ohne weitere Vorrede“. So redet man nicht mit einem Freund."
           - text: "Appiani interessiert sich nicht für den Prinzen."
             correct: false
             info: "Er fragt sofort, was zu seinem Befehle sei."

@@ -15,9 +15,9 @@
         {
           "id": "m-nun",
           "text": "„Nun? und dann?“",
-          "passend": ["verbergen", "sich ahnungslos stellen"],
+          "passend": ["herunterspielen"],
           "falsch": ["gratulieren", "drohen", "sich entschuldigen"],
-          "grund": "Frag dich: Weiß Marinelli wirklich noch nichts von dieser Hochzeit?",
+          "grund": "Frag dich: Wie wichtig nimmt Marinelli die Hochzeit hier?",
         },
         {
           "id": "m-gnade",

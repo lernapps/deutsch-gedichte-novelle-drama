@@ -104,8 +104,8 @@
   }
 - {
     "id": "d-handlung",
-    "text": "Jede Szene hat mit dem Plan des Prinzen zu tun; von etwas anderem wird nicht erzählt.",
-    "zeigt": [{ "gattung": "drama", "merkmal": "handlung", "grund": "„Jede Szene“ gehört zum Plan: eine Handlung." }],
+    "text": "Alles dreht sich um Emilia und den Prinzen; eine zweite Geschichte daneben gibt es nicht.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "handlung", "grund": "„Keine zweite Geschichte“: eine Handlung." }],
   }
 - {
     "id": "d-orte",

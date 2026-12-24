@@ -43,7 +43,7 @@ export const ANAPHERN: readonly AnapherPlan[] = [
 ];
 
 export const ALLITERATIONEN: readonly string[] = [
-  "[G]raue [G]änse [g]leiten [g]egen [G]ewitter.",
+  "[G]raue [G]änse [g]leiten [g]egen [G]ärten.",
   "[H]elle [H]äuser [h]ocken [h]inter [H]ecken.",
   "[T]ief im [T]al [t]räumt ein [T]eich.",
   "[N]eun [n]asse [N]etze [n]ahe der [N]ordsee.",
@@ -88,8 +88,8 @@ export const KLIMAXE_QUATSCH: readonly string[] = [
 export const ANTITHESEN: readonly string[] = [
   "Manche [bauen] auf, was andere [einreißen].",
   "[Lang] ist der Weg, [kurz] ist die Rast.",
-  "Er kam als [Freund] und ging als [Feind].",
-  "Was mich [hält], das [lässt] dich los.",
+  "Er kam als [Freund] und ging als [Gegner].",
+  "Was mich [festhält], das [lässt] dich [los].",
   "Morgens voller [Mut], voller [Zweifel] am Abend.",
   "Seine Worte klingen [süß], doch [bitter] sind die Taten.",
   "[Arm] an Geld, doch [reich] an Freunden.",

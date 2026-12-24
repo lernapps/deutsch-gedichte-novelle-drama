@@ -20,6 +20,6 @@
 - id: wild
   text: Der Panther bewegt sich wild und unberechenbar, wie in der Freiheit.
   belege:
-    - { beleg: takt-b, urteil: widerspricht, grund: "Frag dich: Klingt ein gleichmäßiger Takt unberechenbar?" }
+    - { beleg: wille-e, urteil: widerspricht, grund: "Frag dich: Tobt jemand, dessen Wille betäubt ist?" }
     - { beleg: kraft-e, urteil: widerspricht, grund: "Frag dich: Wie bewegt man sich „um eine Mitte“?" }
-    - { beleg: kaefig-b, urteil: nichts, grund: "Frag dich: Sagt das Wort „Stäbe“ etwas darüber, wie er sich bewegt?" }
+    - { beleg: vorhang-e, urteil: nichts, grund: "Frag dich: Sagt dieser Vers etwas über seine Bewegung?" }
