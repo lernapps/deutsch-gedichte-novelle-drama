@@ -3,3 +3,9 @@ title: Gedichte deuten und vergleichen
 summary: Du belegst, wie die Form eines Gedichts seine Aussage trägt, und vergleichst zwei Gedichte zum selben Motiv.
 pages: [das-brauchst-du, motiv, treppe, vergleich]
 scope: Deutungshypothese aus Beobachtung an Form, Klang und Bild, Beleg und Deutung; Vergleich zweier Gedichte zum Motiv Stadt.
+selfAssessment:
+  pages:
+    - exercises:
+        - /gedicht/treppe/#eine-kette
+        - /gedicht/treppe/#pruefen
+        - /gedicht/vergleich/#treppe-stadt

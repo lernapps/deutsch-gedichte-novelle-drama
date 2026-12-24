@@ -69,7 +69,8 @@ Wikisource oder Zeno.org (Werkausgaben) geprüft, Quelle auf der Seite und in `a
 ## Adding a chapter or round
 
 Ordner mit `chapter.yaml` und Seiten, Eintrag in `app.yaml`; `competencies` je Seite; Daten in `src/data/`, Texte in
-`src/texts/`; dann `npx vp check --fix` und `npx --no -- lernapps check`.
+`src/texts/`; 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill
+`lernapps-explainer-self-assessment` sagt (nur Übungen, die ohne ihre Seite verständlich sind); dann `npx vp check --fix` und `npx --no -- lernapps check`.
 
 ## Rules learned from mistakes
 

@@ -46,6 +46,8 @@ const props = defineProps<{
     unterschied?: string;
     /** @verbatim */
     art?: "stelle" | "merkmal";
+    /** Erweiterung für lernapps/apps#1506: true bei einer selbst formulierten Aussage, kein Zitat. */
+    eigen?: boolean;
   }[];
   /** Die offene Gattung, oder zwei durch Komma getrennt („maerchen,sage“). @verbatim */
   gattung: string;

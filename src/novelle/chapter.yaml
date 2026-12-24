@@ -3,3 +3,9 @@ title: Novelle
 summary: Du erkennst eine Novelle an unerhörter Begebenheit, Wendepunkt und Rahmen.
 pages: [das-brauchst-du, merkmale, wendepunkt-und-rahmen, am-werk]
 scope: Merkmale der Novelle im Unterschied zur Kurzgeschichte, Wendepunkt, Rahmen- und Binnenhandlung, an Keller und Storm.
+selfAssessment:
+  pages:
+    - exercises:
+        - /novelle/merkmale/#merkmale-sortieren
+        - /novelle/wendepunkt-und-rahmen/#kurve-keller
+        - /novelle/am-werk/#zitate-merkmale

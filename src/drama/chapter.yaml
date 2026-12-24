@@ -3,3 +3,9 @@ title: Geschlossenes Drama
 summary: Du erkennst die fünf Teile eines Dramas und untersuchst Lessings „Emilia Galotti“.
 pages: [das-brauchst-du, fuenf-akte, emilia-galotti]
 scope: Aufbau des geschlossenen Dramas in fünf Teilen mit retardierendem Moment, Merkmale, an Lessings „Emilia Galotti“.
+selfAssessment:
+  pages:
+    - exercises:
+        - /drama/fuenf-akte/#exposition-wozu
+        - /drama/fuenf-akte/#teile-zuordnen
+        - /drama/fuenf-akte/#kurve-buehne

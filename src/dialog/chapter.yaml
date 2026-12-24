@@ -3,3 +3,9 @@ title: Dramendialog
 summary: Du untersuchst, wie ein Gespräch verläuft, was die Figuren wollen und wie sie zueinander stehen.
 pages: [das-brauchst-du, verlauf-und-absicht, beziehung]
 scope: Gesprächsverlauf, Absichten und Beziehung in einem Dialog aus Lessings „Emilia Galotti“.
+selfAssessment:
+  pages:
+    - exercises:
+        - /dialog/beziehung/#beobachten
+        - /dialog/beziehung/#themenwechsel
+        - /dialog/beziehung/#treppe-szene
