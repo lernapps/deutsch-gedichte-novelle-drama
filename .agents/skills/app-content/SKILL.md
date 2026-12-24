@@ -26,7 +26,8 @@ Deutsch von lernapps.net (KMK-Bildungsstandards). Auftrag: lernapps/apps#1506, g
 Jedes Kapitel beginnt mit „Das brauchst du hier“ (`recap`), wo es Vorwissen von außen braucht. Seite: Abschnitt
 `einstieg` (eine Frage zum Probieren vor der Erklärung), `regel` (Ich-Satz, Regel, Beispiel, typischer Fehler),
 `uebung` (leicht zu schwer). Jede Seite hat eine Frage der Laufzeit, mindestens vier Übungen und höchstens 350 Wörter
-Erklärtext. Jedes Kapitel endet mit einer offenen Aufgabe mit Prüfpunkten und Musterlösung.
+Erklärtext. Jedes Kapitel hat offene Aufgaben mit Prüfpunkten und Musterlösung am Ende der Übungen. Auf einer Seite
+stehen verschiedene Arten (Zuordnen, Komponente, Auswahl, offen), nicht nur Auswahlfragen.
 
 ## Terminology
 
@@ -49,7 +50,10 @@ Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit retardierendem
   `retardierend` (Drama). `Handlungstreppe`: `handlungen.yaml`, ein Eintrag je Treppe (Rahmen, Binnen, Gespräch).
 - `Figurenkarte` Modus `absicht`: `figuren-dialog.yaml` (Replik, `passend`, `falsch`, `grund`).
   `Figurenkonstellation`: `konstellation-*.yaml`.
-- `MarkingExercise` (K-16): Text aus `src/texts/`, Stellen als wörtliche, im Text eindeutige `passages`.
+- `MarkingExercise` (K-16): Text aus `src/texts/`, Stellen als wörtliche, im Text eindeutige `passages`; `share` ist
+  der Anteil der Wörter, der reicht (0.5 nimmt „Sie“ für „Sehen Sie“).
+- Deutungstreppe `auchBelege`: weitere Belege, die zu einer Deutung ebenso passen. Hypothesenbelege brauchen Zeilen.
+- Stilbaukasten: je Satz genau eine Figur (Test für gleiche Satzanfänge); Alliteration nur auf betonten Silben.
 - Jede Komponente hat einen Test und `examples` (angenommen und abgelehnt, für Startwert 1 berechnet). Kopierte
   Komponenten nennen ihre Herkunft im Dateikopf. Daten, die ein Test liest, stehen als JSON-Sätze (`- {…}`).
 
@@ -69,6 +73,10 @@ Ordner mit `chapter.yaml` und Seiten, Eintrag in `app.yaml`; `competencies` je S
 
 ## Rules learned from mistakes
 
+- Nichts, was die Überschrift, das Pronomen oder eine Worterklärung schon verrät (Sortierkarten: je Fach auch ein
+  Gegenbeispiel zum Muster; nicht nach dem glossierten Wort fragen).
+- Zitate in Karten ohne äußere Anführungszeichen, wörtlich, Auslassungen mit […].
+- Keine Figur und kein Drama ohne einen Satz zur Lage zitieren, wenn die Seite sie nicht eingeführt hat.
 - Beispielverse in der Erklärung dürfen nicht im Aufgabenvorrat stehen, sonst liest man die Lösung ab.
 - Einsilbige Verben (lief, sang, sitzt) nie auf unbetonte Plätze setzen.
 - Die Katastrophe eines Dramas knapp und sachlich nennen und nach ihrer Funktion fragen; nie nachspielen lassen.
