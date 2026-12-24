@@ -17,10 +17,10 @@ blocks:
           - text: Er stellt jemanden vor, der erzählt, wie er an die Geschichte kam.
             correct: true
             info: "„Kund geworden“ heißt: erfahren. So beginnt ein Rahmen."
-          - text: Er beginnt mitten in der Handlung.
+          - text: "Er beginnt ohne jede Einleitung mitten in einer spannenden Handlung, bei der gerade jemand handelt."
             correct: false
             info: "Hier handelt noch niemand in der Geschichte."
-          - text: Er nennt den Wendepunkt.
+          - text: "Er nennt gleich am Anfang den Wendepunkt der Geschichte."
             correct: false
             info: "Ein Wendepunkt kommt erst viel später."
         explanation: Wer so anfängt, baut eine äußere Erzählung.
@@ -52,7 +52,10 @@ blocks:
     title: Übung
     blocks:
       - type: text
-        text: Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang.
+        text: |
+          Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang, *in Ermangelung* heißt
+          „weil er keine hatte“. Später nennt der Meister ihn *Wasserpolacke*: ein altes Schimpfwort für Menschen aus
+          Schlesien. Bei Storm heißt *kund geworden* „erfahren“.
       - type: vue-component
         id: anfang-markieren
         component: MarkingExercise
@@ -79,9 +82,11 @@ blocks:
             - task: "Markiere die Stelle, an der gesagt wird, wen die Figur darstellt."
               category: Wendepunkt
               passages: ["Niemand anders als der Graf Strapinski"]
+              share: 0.3
             - task: "Markiere die Wörter, mit denen der alte Meister ihn als Gesellen entlarvt."
               category: Wendepunkt
               passages: ["Der mir aus der Arbeit gelaufen ist"]
+              share: 0.4
         examples:
           accepted: [{ seed: 1, answer: [{ quote: "Niemand anders als der Graf Strapinski" }] }]
           rejected: [{ seed: 1, answer: [{ quote: "dunklem Mantel" }] }]
@@ -105,16 +110,16 @@ blocks:
         id: merkmal-zu-zitat
         text: "Storm schreibt: „– so begann der damalige Erzähler – als ich bei starkem Unwetter auf einem nordfriesischen Deich entlang ritt.“ Welches Merkmal zeigt der Einschub?"
         options:
-          - text: Ein offenes Ende
+          - text: "Ein offenes Ende, weil der Satz abbricht"
             correct: false
             info: "Der Satz steht am Anfang."
           - text: Eine weitere Erzählebene, also einen Rahmen
             correct: true
             info: "Jetzt spricht nicht mehr der erste, sondern ein anderer Erzähler."
-          - text: Ein Dingsymbol
+          - text: "Ein Dingsymbol, nämlich den Deich"
             correct: false
-            info: "Hier ist kein Gegenstand, der wiederkehrt."
-          - text: Eine Klimax
+            info: "Ob der Deich wiederkehrt, zeigt der Einschub nicht. Er sagt, wer spricht."
+          - text: "Eine Klimax, weil das Wetter von Wort zu Wort schlimmer wird"
             correct: false
             info: "Hier steigert sich nichts."
         explanation: Der Einschub markiert den Wechsel des Erzählers.
@@ -137,5 +142,5 @@ blocks:
         solution: |
           Ja, denn es geht um eine **unerhörte Begebenheit**: Ein armer Schneider wird für einen Grafen gehalten und
           verlobt sich so. Außerdem gibt es einen **deutlichen Wendepunkt**: Bei der Schlittenfahrt ruft der alte
-          Meister „Der mir aus der Arbeit gelaufen ist“, und damit kippt alles. Der **Radmantel** verbindet Anfang und
-          Ende als Zeichen dafür, was man für Kleider hält.
+          Meister „Der mir aus der Arbeit gelaufen ist“, und damit kippt alles. Der **Radmantel** prägt den Anfang und
+          macht die Verwechslung erst möglich.

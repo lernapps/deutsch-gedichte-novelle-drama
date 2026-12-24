@@ -17,10 +17,10 @@ blocks:
           - text: Die erste Person lenkt das Gespräch, zumindest am Anfang.
             correct: true
             info: "Wer das Thema setzt, führt."
-          - text: Beide sind gleich stark beteiligt.
+          - text: "Beide sind gleich beteiligt, weil auch Antworten zum Gespräch gehören."
             correct: false
             info: "Nur eine Person bestimmt, worüber man redet."
-          - text: Die zweite Person ist immer die Stärkere.
+          - text: "Die zweite Person ist stärker, weil sie nichts von sich preisgibt."
             correct: false
             info: "Das lässt sich aus dem Thema allein nicht ablesen."
         explanation: Wer das Thema bestimmt, ist ein erster Hinweis auf das Kräfteverhältnis.
@@ -52,14 +52,14 @@ blocks:
           text: { file: marinelli-appiani }
           credit: { file: marinelli-appiani, as: credit }
           tasks:
-            - task: "Marinelli wird unterbrochen. Markiere die Wörter, nach denen ihn Appiani unterbricht."
+            - task: "Marinelli wird zweimal unterbrochen. Markiere an beiden Stellen die Wörter, nach denen Appiani ihm ins Wort fällt."
               category: Unterbrechen
-              passages: ["der Befehl des Herrn"]
-            - task: "Markiere eine Anrede, die zeigt, dass die beiden sich siezen."
+              passages: ["in mir verkennen will", "der Befehl des Herrn"]
+            - task: "Appiani nennt seine Hochzeit. Markiere in diesem Satz die Wörter, die zeigen, dass er Marinelli siezt."
               category: Anrede
-              passages: ["Sie sind mit Ihrem Ja wohl", "Sie dem Prinzen", "Herr Graf, daß sich"]
+              passages: ["Sehen Sie"]
         examples:
-          accepted: [{ seed: 1, answer: [{ quote: "der Befehl des Herrn" }] }]
+          accepted: [{ seed: 1, answer: [{ quote: "in mir verkennen will" }, { quote: "der Befehl des Herrn" }] }]
           rejected: [{ seed: 1, answer: [{ quote: "Nun, mein Herr" }] }]
       - type: vue-component
         id: konstellation
@@ -78,12 +78,12 @@ blocks:
             entfernen: entfernen
             liste: Gesetzte Beziehungen
             leer: Noch nichts gesetzt.
-            gesetzt: "Gesetzt: {satz}"
-            entfernt: "Entfernt: {satz}"
+            gesetzt: "Gesetzt: {pfeil}"
+            entfernt: "Entfernt: {pfeil}"
             schaubild: "Schaubild: {titel}"
             textZeigen: Text zeigen
             zeilename: "Zeile {zeile}"
-            falschArt: "Zwischen {a} und {b} stimmt die Art noch nicht. Lies Zeile {zeile}."
+            falschArt: "Zwischen {a} und {b} stimmt die Art noch nicht. Denk an die Vorgeschichte und an die Szene."
             falschRichtung: "Die Richtung zwischen {a} und {b} stimmt nicht."
             zuviel: "Zwischen {a} und {b} zeigt der Text keine solche Beziehung."
             fehlt: "Zwischen {a} und {b} fehlt noch eine Beziehung."

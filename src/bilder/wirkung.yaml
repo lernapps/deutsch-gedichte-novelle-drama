@@ -14,7 +14,7 @@ blocks:
         id: warten
         text: "Welcher Satz lässt das Warten länger wirken?"
         options:
-          - text: Ich warte schon drei Stunden.
+          - text: "Ich warte schon seit drei Stunden auf dich."
             correct: false
             info: "Die Zahl sagt, wie lang es ist. Sie lässt dich die Länge aber kaum spüren."
           - text: Ich warte und warte und warte.
@@ -84,7 +84,7 @@ blocks:
           - text: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
             correct: true
             info: "Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt."
-          - text: Sie zeigt, dass er am Ende doch noch zurückkommt.
+          - text: "Sie zeigt, dass er sich alles genau überlegt hat und bald zurückkommt."
             correct: false
             info: "Davon steht nichts im Satz."
           - text: Sie macht den Abschied lustig und leicht.
@@ -98,7 +98,7 @@ blocks:
         id: gestern-heute
         text: "„Gestern noch reich, heute bettelarm.“ Was bewirkt die Antithese?"
         options:
-          - text: Sie zählt auf, was jemand früher alles besaß.
+          - text: "Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr."
             correct: false
             info: "Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber."
           - text: Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist.
@@ -115,7 +115,7 @@ blocks:
         id: niemand-fragt
         text: "Eine Rede endet so: „Wollen wir wirklich noch länger zusehen?“ Was bewirkt die rhetorische Frage?"
         options:
-          - text: Sie sucht eine Antwort, weil die Redenden unsicher sind.
+          - text: "Sie fragt die Zuhörenden um Rat, weil die Redenden selbst noch unsicher sind."
             correct: false
             info: "Die Antwort steht schon fest. Niemand erwartet eine Meldung."
           - text: Sie fordert die Zuhörenden auf, selbst „Nein“ zu denken, ohne es zu befehlen.

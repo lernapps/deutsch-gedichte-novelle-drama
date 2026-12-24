@@ -14,13 +14,13 @@ blocks:
         id: zwei-saetze
         text: "Zwei Schüler schreiben über ein Gedicht. Welcher Satz zeigt, woher die Deutung kommt?"
         options:
-          - text: Das Gedicht wirkt traurig.
+          - text: "Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4)."
             correct: false
-            info: "Kein Wort sagt, woran man das merkt."
+            info: "Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt."
           - text: "Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist."
             correct: true
             info: "Beobachtung (Wiederholung), Beleg (V. 1, 3, 4) und Deutung (eng) stehen zusammen."
-          - text: Das Gedicht ist gut, weil es sich reimt.
+          - text: "Das Gedicht ist gut, weil sich „vorübergehn“ und „keine Welt“ so schön reimen (V. 1, 4)."
             correct: false
             info: "Ein Urteil über die Qualität ist keine Deutung."
         explanation: Eine Deutung braucht eine Beobachtung, die man am Text zeigen kann.
@@ -88,7 +88,7 @@ blocks:
             stufe: "Stufe {stufe} {name}, {n} Bausteine"
             gelegt: "Liegt jetzt bei {ziel}: {karte}"
             zurueck: "Wieder bei den Bausteinen: {karte}"
-            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt ein Beleg zu einer Deutung, wähle ihn aus.
+            unbeantwortet: "Erledige erst alles: jeden Baustein auf eine Stufe oder auf „passt nicht“ legen, fehlende Belege wählen oder die Belege beurteilen und entscheiden."
             paarFrage: Welcher Beleg stützt das?
             paarLeer: Beleg wählen
             meldungen:

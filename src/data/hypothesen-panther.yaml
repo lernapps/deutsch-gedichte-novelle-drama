@@ -1,8 +1,8 @@
 # Hypothesen zu „Der Panther“ für „Hypothese prüfen“. Urteil je Beleg: stuetzt, widerspricht, nichts.
 - id: lebhaft
-  text: Der Panther ist neugierig und unternehmungslustig wie ein freies Tier.
+  text: Im Panther steckt noch viel Kraft und Lebenslust.
   belege:
-    - { beleg: blick-e, urteil: widerspricht, grund: "Frag dich: Wie schaut jemand, der neugierig ist?" }
+    - { beleg: blick-e, urteil: widerspricht, grund: "Frag dich: Wie schaut jemand, der voller Lebenslust ist?" }
     - { beleg: kraft-e, urteil: stuetzt, grund: "Frag dich: Was sagt „Tanz von Kraft“ über die Bewegung?" }
     - { beleg: wille-e, urteil: widerspricht, grund: "Frag dich: Was heißt „betäubt“?" }
 - id: taub

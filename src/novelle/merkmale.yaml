@@ -14,15 +14,15 @@ blocks:
         id: unerhoert
         text: Welche Begebenheit wäre außergewöhnlich genug, um eine Novelle zu tragen?
         options:
-          - text: Jemand kocht Nudeln und vergisst das Salz.
+          - text: "Eine Familie zieht in eine neue Stadt und muss sich dort eingewöhnen."
             correct: false
-            info: "Das passiert jeden Tag."
+            info: "Das passiert vielen: schwierig, aber nicht unerhört."
           - text: Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher.
             correct: true
             info: "Unerhört: Niemand erwartet so etwas, und es ändert ein ganzes Leben."
-          - text: Ein Schüler kommt zu spät zum Unterricht.
+          - text: "Zwei Freunde streiten sich nach der Schule heftig und versöhnen sich erst spät am Abend wieder."
             correct: false
-            info: "Ärgerlich, aber alltäglich."
+            info: "Das kennt jeder. Es ist ein Ausschnitt aus dem Alltag."
         explanation: Eine Novelle erzählt ein unerhörtes, noch nicht dagewesenes Ereignis.
   - type: section
     id: regel
@@ -111,16 +111,16 @@ blocks:
         id: wendepunkt-beide
         text: "Lea sagt: „Die Geschichte hat einen Wendepunkt, also ist sie eine Novelle.“ Was stimmt?"
         options:
-          - text: Stimmt, nur Novellen haben Wendepunkte.
+          - text: "Stimmt, denn an einem Wendepunkt erkennt man jede Novelle sicher."
             correct: false
             info: "Auch Kurzgeschichten haben oft einen Wendepunkt."
           - text: Das reicht nicht. Beide haben oft einen Wendepunkt. Man braucht weitere Merkmale.
             correct: true
             info: "Frag nach dem unerhörten Ereignis, dem Aufbau und dem Umfang."
-          - text: Falsch, Novellen haben nie einen Wendepunkt.
+          - text: "Falsch, denn ein Wendepunkt kommt nur in Kurzgeschichten vor."
             correct: false
             info: "Ein Wendepunkt ist sogar typisch für die Novelle."
-          - text: Falsch, nur die Länge zählt.
+          - text: "Falsch, denn allein die Länge entscheidet, was eine Novelle ist."
             correct: false
             info: "Die Länge ist ein Merkmal, aber nicht das einzige."
         explanation: Beide haben oft einen Wendepunkt. Erst mehrere Merkmale zusammen entscheiden.
@@ -128,18 +128,18 @@ blocks:
         id: rahmen-pflicht
         text: "Eine Novelle beginnt sofort mit der Handlung, niemand erzählt sie weiter. Ist sie darum keine Novelle?"
         options:
-          - text: Doch, denn ohne Rahmen gibt es keine Novelle.
+          - text: "Doch, denn erst der Rahmen macht aus einer Geschichte eine Novelle."
             correct: false
             info: "Der Rahmen ist häufig, aber nicht vorgeschrieben."
           - text: Nein, viele Novellen haben einen Rahmen, nicht alle.
             correct: true
             info: "Kellers „Kleider machen Leute“ erzählt sofort vom Schneider."
-          - text: Doch, dann ist sie ein Gedicht.
+          - text: "Doch, denn ohne Rahmen ist es immer eine Kurzgeschichte."
             correct: false
-            info: "Ein Gedicht hat Verse; hier steht Prosa."
-          - text: Nein, aber dann heißt sie Märchen.
+            info: "Eine Kurzgeschichte braucht mehr als den fehlenden Rahmen: Sie ist kurz und offen."
+          - text: "Nein, sie heißt dann aber Binnenhandlung statt Novelle."
             correct: false
-            info: "Ein Märchen hat Wunderbares, das gehört nicht dazu."
+            info: "Eine Binnenhandlung gibt es nur innerhalb eines Rahmens."
         explanation: Der Rahmen ist typisch, aber kein Muss.
       - type: matching
         id: begriffe

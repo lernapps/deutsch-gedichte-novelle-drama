@@ -24,7 +24,7 @@
           "zone": "hoehepunkt",
           "rang": 1,
           "text": "Vor allen liest Mara den Brief vor, und die Freundschaft zerbricht.",
-          "grund": "Danach gibt es kein Zurück.",
+          "grund": "Frag dich: Was ist nach dieser Szene anders als vorher?",
         },
         {
           "id": "f1",
@@ -74,7 +74,7 @@
           "zone": "hoehepunkt",
           "rang": 1,
           "text": "Der Brautzug wird überfallen, Appiani stirbt, und Emilia wird auf das Lustschloss des Prinzen gebracht.",
-          "grund": "Hier wendet sich die Handlung: Es gibt kein Zurück.",
+          "grund": "Frag dich: Kann nach dieser Szene noch alles so weitergehen wie geplant?",
         },
         {
           "id": "f1",

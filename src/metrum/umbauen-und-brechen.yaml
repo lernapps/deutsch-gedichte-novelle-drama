@@ -127,7 +127,7 @@ blocks:
           - text: Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause.
             correct: true
             info: "Der Vers endet, bevor du es erwartest, und er sagt, dass etwas aufhört. Takt und Sinn passen zusammen."
-          - text: Er wird schneller und zeigt, dass der Panther am Ende wild losspringt.
+          - text: Er wird plötzlich schneller und zeigt damit, dass der Panther am Ende wild aus dem Käfig losspringt.
             correct: false
             info: "Von einem Sprung steht nichts da. Der Vers sagt: Das Bild „hört auf zu sein“."
           - text: Er wechselt zum Daktylus und klingt deshalb fröhlich wie ein Tanz.

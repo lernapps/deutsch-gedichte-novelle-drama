@@ -115,7 +115,7 @@ blocks:
         explanation: Teile die Silben in Gruppen und zähle, wie viele unbetonte Silben zu einem X gehören und wo der Vers beginnt.
       - type: matching
         id: wort-muster
-        text: Jedes dieser Wörter klingt wie ein Versfuß. Ordne zu.
+        text: Jedes dieser Wörter hat ein Betonungsmuster. Ordne zu.
         pairs:
           - { left: Gemüse, right: "x X x" }
           - { left: Zeitung, right: "X x" }
@@ -156,7 +156,7 @@ blocks:
           - text: Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen.
             correct: true
             info: "SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter."
-          - text: Der Trochäus klingt immer traurig, deshalb ist die Zeile ein Klagelied.
+          - text: Der Trochäus klingt in jedem Gedicht traurig, deshalb ist die zweite Zeile ganz klar als Klagelied gemeint.
             correct: false
             info: "Ein Versfuß hat keine feste Stimmung. Die Wirkung entsteht erst mit den Wörtern zusammen."
           - text: Der Takt bleibt gleich wie vorher, deshalb ändert sich an der Wirkung nichts.

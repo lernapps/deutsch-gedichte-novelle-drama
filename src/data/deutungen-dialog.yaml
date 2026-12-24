@@ -1,5 +1,10 @@
 # Bausteine zum 10. Auftritt. Zeilen der Textdatei dieser App, ohne Leerzeilen gezählt.
-- { id: ton-b, kette: ton, stufe: 1, text: "Marinelli redet in langen, geschmückten Sätzen, Appiani antwortet knapp." }
+- {
+    id: ton-b,
+    kette: ton,
+    stufe: 1,
+    text: "Zu Beginn redet Marinelli in langen, geschmückten Sätzen, Appiani antwortet knapp.",
+  }
 - { id: ton-e, kette: ton, stufe: 2, zitat: "Ohne weitere Vorrede; wenn ich bitten darf.", zeilen: [5] }
 - { id: ton-d1, kette: ton, stufe: 3, text: "Appiani misstraut der Freundlichkeit und hält Abstand." }
 - {

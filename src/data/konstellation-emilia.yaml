@@ -2,10 +2,10 @@
 - {
     "id": "emilia-szene",
     "titel": "Die Figuren im Umkreis der Szene",
-    "auftrag": "Wer steht im Stück wie zu wem? Setze die Beziehungen.",
+    "auftrag": "Zum ganzen Stück: Emilia soll heute Appiani heiraten. Der Prinz will das verhindern, Marinelli ist sein Kammerherr. Wer steht wie zu wem?",
     "figuren":
       [
-        { "id": "prinz", "name": "Prinz", "vonName": "vom Prinzen" },
+        { "id": "prinz", "name": "Prinz Hettore", "vonName": "von Prinz Hettore" },
         { "id": "marinelli", "name": "Marinelli" },
         { "id": "appiani", "name": "Appiani" },
         { "id": "emilia", "name": "Emilia" },
@@ -14,7 +14,15 @@
       [
         { "von": "marinelli", "zu": "prinz", "arten": ["abhaengig", "befreundet"], "zeile": 2 },
         { "von": "appiani", "zu": "marinelli", "arten": ["verfeindet"], "zeile": 20, "egal": true },
-        { "von": "appiani", "zu": "emilia", "arten": ["verliebt"], "zeile": 13 },
+        { "von": "appiani", "zu": "emilia", "arten": ["verliebt"], "zeile": 13, "egal": true },
         { "von": "prinz", "zu": "emilia", "arten": ["verliebt"], "zeile": 2 },
+        {
+          "von": "prinz",
+          "zu": "appiani",
+          "arten": ["rivalen", "verfeindet"],
+          "zeile": 2,
+          "freiwillig": true,
+          "egal": true,
+        },
       ],
   }

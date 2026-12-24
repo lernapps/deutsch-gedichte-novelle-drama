@@ -25,7 +25,7 @@
         id: enge,
         fach: wolfenstein,
         text: "Häuser und Menschen drängen sich eng zusammen.",
-        hinweis: "Wo wird etwas gedrückt oder gehakt?",
+        hinweis: "Wo drängen sich Häuser und Menschen?",
       }
     - {
         id: allein,

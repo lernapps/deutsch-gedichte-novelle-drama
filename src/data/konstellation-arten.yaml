@@ -3,3 +3,4 @@
 - { "id": "verliebt", "name": "verliebt", "satz": "{a} liebt {b}." }
 - { "id": "abhaengig", "name": "abhängig", "satz": "{a} ist {vonb} abhängig." }
 - { "id": "befreundet", "name": "verbündet", "satz": "{a} und {b} sind verbündet." }
+- { "id": "rivalen", "name": "Rivalen", "satz": "{a} und {b} sind Rivalen." }

@@ -92,13 +92,13 @@ blocks:
         id: klimax-oder-liste
         text: Welcher Satz ist eine Klimax?
         options:
-          - text: Im Korb liegen Äpfel, Birnen und Pflaumen.
+          - text: "Im Korb liegen Äpfel, Birnen, Pflaumen und ein paar Kirschen vom Baum."
             correct: false
             info: "Eine Aufzählung. Nichts wird stärker oder größer."
           - text: Erst lächelte er, dann lachte er, schließlich brüllte er vor Lachen.
             correct: true
             info: "Lächeln, lachen, brüllen: Jeder Schritt ist stärker als der vorige."
-          - text: Er lacht am Montag, am Mittwoch und am Freitag.
+          - text: "Er lacht am Montag im Bus, am Mittwoch im Garten und am Freitag beim Essen."
             correct: false
             info: "Die Tage folgen aufeinander, aber nichts wird stärker."
           - text: Lachen ist gesund, das weiß doch jeder.

@@ -17,10 +17,10 @@ blocks:
           - text: Er soll dich dazu bringen, ja zu sagen.
             correct: true
             info: "Lob vor einer Bitte macht das Nein schwerer."
-          - text: Er soll erklären, wie spät es ist.
+          - text: "Er soll dir nur zeigen, dass man dich mag."
             correct: false
-            info: "Davon sagt der Satz nichts."
-          - text: Er soll dich warnen.
+            info: "Ein Satz, der nur nett sein will, braucht keine Bitte danach."
+          - text: "Er soll dich prüfen, ob du ehrlich bist."
             correct: false
             info: "Er klingt freundlich und kündigt nichts Schlimmes an."
         explanation: Frag nicht nur, was jemand sagt, sondern was er damit erreichen will.
@@ -49,8 +49,11 @@ blocks:
       - type: text
         text: |
           Lies die Szene. Vorgeschichte: Marinelli, Kammerherr des Prinzen, hat geraten, Graf Appiani noch heute als
-          Gesandten fortzuschicken, damit er Emilia nicht heiratet. Appiani weiß davon nichts. *Genugthuung fordern*
-          heißt, zu einem Duell herausfordern.
+          Gesandten fortzuschicken, damit er Emilia nicht heiratet. Appiani weiß davon nichts.
+
+          Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesandter), *Vermählung*
+          (Hochzeit), *verbitten* (ablehnen), *Exempel* (Beispiele), *freylich* (allerdings), *fodere* (fordere),
+          *Genugthuung fordern* (zum Duell herausfordern).
       # reading-text
       - type: quote
         text: |
@@ -90,8 +93,8 @@ blocks:
           geschichten: { data: handlungen }
           auswahl: gespraech
           texte: &treppen
-            aufgabe: "Ordne die Schritte: {titel}."
-            stufe: "Stufe {n} von {von}: {name}"
+            aufgabe: "Ordne die Schritte: {titel}. Stufe 1 ist unten."
+            stufe: "Stufe {n} von {von} {name}"
             ablegen: hier ablegen
             vorrat: Schritte
             hoch: hoch
@@ -155,13 +158,13 @@ blocks:
           - text: Dass der Auftrag die Hochzeit verhindern soll.
             correct: true
             info: "Genau das hat er mit dem Prinzen geplant. Appiani soll nichts davon merken."
-          - text: Dass er selbst nach Massa reisen will.
+          - text: "Dass er die Reise eigentlich selbst machen möchte."
             correct: false
-            info: "Er will, dass Appiani reist."
-          - text: Dass er Appiani zur Hochzeit gratulieren will.
+            info: "Er will, dass Appiani reist, nicht er selbst."
+          - text: "Dass er Appiani wirklich eine Freude machen will."
             correct: false
-            info: "Davon sagt er nichts. Er will sie aufschieben."
-          - text: Dass er den Prinzen nicht kennt.
+            info: "Er drängt, die Hochzeit zu verschieben. Eine Freude ist das nicht."
+          - text: "Dass er den Prinzen heimlich nicht leiden kann."
             correct: false
-            info: "Er ist sein Kammerherr."
+            info: "Er handelt als sein Kammerherr in seinem Auftrag."
         explanation: Was eine Figur sagt und was sie will, kann auseinanderfallen.

@@ -129,8 +129,8 @@ blocks:
           geschichten: { data: handlungen }
           auswahl: rahmen
           texte: &treppen
-            aufgabe: "Ordne die Schritte: {titel}."
-            stufe: "Stufe {n} von {von}: {name}"
+            aufgabe: "Ordne die Schritte: {titel}. Stufe 1 ist unten."
+            stufe: "Stufe {n} von {von} {name}"
             ablegen: hier ablegen
             vorrat: Schritte
             hoch: hoch
@@ -210,16 +210,16 @@ blocks:
         id: wende-keller
         text: Warum ist die Schlittenfahrt der Wendepunkt in „Kleider machen Leute“?
         options:
-          - text: Weil dort das Essen am besten ist.
+          - text: "Weil dort zum ersten Mal erzählt wird, wie arm der Schneider ist."
             correct: false
-            info: "Vom Essen hängt die Handlung nicht ab."
-          - text: Weil sich dort die Verlobung als möglich erweist.
+            info: "Seine Armut kennen wir vom ersten Satz an."
+          - text: Weil sich erst dort zeigt, dass eine Verlobung der beiden überhaupt möglich wäre.
             correct: false
             info: "Verlobt sind sie schon vorher."
           - text: Weil die Verkleidung aufgedeckt wird und von da an alles anders läuft.
             correct: true
             info: "Vorher trägt die Verwechslung, danach muss er sich als Schneider behaupten."
-          - text: Weil es der letzte Satz der Novelle ist.
+          - text: "Weil dort die Geschichte zu ihrem Ende kommt."
             correct: false
             info: "Danach geht die Handlung noch weiter."
         explanation: Am Wendepunkt kippt, was vorher galt.

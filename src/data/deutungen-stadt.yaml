@@ -2,7 +2,7 @@
 - { id: grau-b, kette: grau, stufe: 1, text: "Klang und Wort: „grau“ kommt mehrmals vor." }
 - { id: grau-e, kette: grau, stufe: 2, zitat: "Am grauen Strand, am grauen Meer", zeilen: [1] }
 - { id: grau-d1, kette: grau, stufe: 3, text: "Die Stadt wirkt eintönig und trüb, weil das Grau alles bestimmt." }
-- { id: herz-b, kette: herz, stufe: 1, text: "In der dritten Strophe spricht plötzlich ein „Du“ an die Stadt." }
+- { id: herz-b, kette: herz, stufe: 1, text: "In der dritten Strophe wird die Stadt plötzlich mit „du“ angesprochen." }
 - { id: herz-e, kette: herz, stufe: 2, zitat: "Doch hängt mein ganzes Herz an dir", zeilen: [11] }
 - { id: herz-d1, kette: herz, stufe: 3, text: "Das lyrische Ich liebt die Stadt trotz ihrer Eintönigkeit." }
 - {

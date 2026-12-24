@@ -214,7 +214,7 @@ export const FAMILIEN: readonly Familie[] = [
     },
   },
   {
-    thema: "der Abend am See",
+    thema: "den Abend am See",
     verse: {
       jambus: "Am *A-bend *ruht der *See.",
       trochaeus: "*A-bends *ruht der *stil-le *Wei-her.",

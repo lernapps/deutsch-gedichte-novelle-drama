@@ -14,13 +14,13 @@ blocks:
         id: zwei-staedte
         text: "Ein Gedicht heißt „Die Stadt“, das andere „Städter“. Was kannst du vor dem Lesen nur vermuten?"
         options:
-          - text: Beide beschreiben Städte gleich.
+          - text: "Beide beschreiben eine Stadt auf die gleiche Weise."
             correct: false
             info: "Das Motiv kann gleich sein, die Haltung verschieden."
           - text: Eines schaut auf den Ort, das andere auf die Menschen darin.
             correct: true
             info: "„Die Stadt“ nennt den Ort, „Städter“ die Menschen. Das prüfst du jetzt am Text."
-          - text: Beide sind fröhlich.
+          - text: "Beide Gedichte loben das bunte Leben, das man nur in der Großstadt führen kann."
             correct: false
             info: "Darüber sagen die Titel nichts."
         explanation: Titel geben eine Vermutung, der Text entscheidet.
@@ -61,14 +61,21 @@ blocks:
           text: { file: staedter }
           credit: { file: staedter, as: credit }
           tasks:
-            - task: "Markiere die drei Vergleiche mit „wie“: das, womit verglichen wird."
+            - task: "Markiere die vier Vergleiche mit „wie“: „wie“ und das, womit verglichen wird."
               category: Vergleich
-              passages: ["wie Löcher eines Siebes", "wie Gewürgte", "wie Haut"]
+              passages: ["wie Löcher eines Siebes", "wie Gewürgte", "wie Haut", "wie still in dick verschlossner Höhle"]
+              share: 0.4
         examples:
           accepted:
             - {
                 seed: 1,
-                answer: [{ quote: "wie Löcher eines Siebes" }, { quote: "wie Gewürgte" }, { quote: "wie Haut" }],
+                answer:
+                  [
+                    { quote: "wie Löcher eines Siebes" },
+                    { quote: "wie Gewürgte" },
+                    { quote: "wie Haut" },
+                    { quote: "wie still in dick verschlossner Höhle" },
+                  ],
               }
           rejected: [{ seed: 1, answer: [{ quote: "Fenster beieinander" }] }]
       - type: text
@@ -268,6 +275,6 @@ blocks:
         solution: |
           Beide Gedichte haben das Motiv Stadt und schildern eine bedrückende Seite: Bei Storm drückt „der Nebel“ die
           „Dächer schwer“ (V. 3), bei Wolfenstein sehen die Straßen „wie Gewürgte“ aus (V. 4). Der Unterschied liegt in
-          der Haltung: Storms lyrisches Ich hängt „mit ganzem Herzen“ an seiner Stadt (V. 11), bei Wolfenstein fühlt sich
+          der Haltung: Storms lyrisches Ich sagt „Doch hängt mein ganzes Herz an dir“ (V. 11), bei Wolfenstein fühlt sich
           jeder „alleine“ (V. 14). Die wiederholte Anrede „auf dir, auf dir“ (V. 14) klingt warm, die Vergleiche bei
           Wolfenstein dagegen kalt und bedrängend.

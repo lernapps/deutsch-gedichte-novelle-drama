@@ -23,9 +23,16 @@
 - {
     "id": "k-dingsymbol",
     "art": "merkmal",
-    "text": "Ein auffälliger Gegenstand taucht mehrmals auf und bekommt besondere Bedeutung.",
-    "unterschied": "In der Novelle heißt das Dingsymbol, es hält die Geschichte zusammen.",
-    "zeigt": [{ "gattung": "novelle", "merkmal": "aufbau", "grund": "Das „Dingsymbol“ gehört zum straffen Bau." }],
+    "text": "Alles ist straff auf ein einziges Ereignis hin gebaut, das alles verändert.",
+    "unterschied": "Die Kurzgeschichte zeigt eher einen Ausschnitt, ohne alles auf ein großes Ereignis zuzuspitzen.",
+    "zeigt":
+      [
+        {
+          "gattung": "novelle",
+          "merkmal": "aufbau",
+          "grund": "„Straff auf ein Ereignis hin“ ist der Bau der Novelle.",
+        },
+      ],
   }
 - {
     "id": "k-offen",
@@ -92,27 +99,27 @@
   }
 - {
     "id": "d-akte",
-    "text": "Das Stück ist in fünf Aufzüge eingeteilt.",
+    "text": "Nach dem Zusammenstoß zwischen Marinelli und Appiani fällt der Vorhang, dann beginnt der dritte von fünf Teilen.",
     "zeigt": [{ "gattung": "drama", "merkmal": "akte", "grund": "„Aufzüge“ sind Akte." }],
   }
 - {
     "id": "d-handlung",
-    "text": "Alles läuft auf ein einziges Ziel zu; eine Nebenhandlung fehlt.",
+    "text": "Jede Szene hat mit dem Plan des Prinzen zu tun; von etwas anderem wird nicht erzählt.",
     "zeigt":
       [{ "gattung": "drama", "merkmal": "handlung", "grund": "„Ein einziges Ziel“: die einheitliche Handlung." }],
   }
 - {
     "id": "d-orte",
-    "text": "Die Szenen spielen im Stadtschloss des Prinzen, im Haus der Familie und in einem Lustschloss.",
+    "text": "Man sieht nur das Kabinett des Prinzen, das Haus der Galottis und ein Lustschloss.",
     "zeigt": [{ "gattung": "drama", "merkmal": "orte", "grund": "Nur wenige „Orte“." }],
   }
 - {
     "id": "d-zeit",
-    "text": "Vom Morgen der Hochzeit bis zum Abend geschieht alles.",
+    "text": "Am Morgen hört der Prinz von der Hochzeit, noch am selben Tag endet das Stück.",
     "zeigt": [{ "gattung": "drama", "merkmal": "zeit", "grund": "„Vom Morgen bis zum Abend“: ein Tag." }],
   }
 - {
     "id": "d-sprache",
-    "text": "Die Figuren reden gewählt, in geschliffenen Sätzen.",
+    "text": "Appiani sagt: „So thut es mir leid, daß ich die Ehre … verbitten muß.“",
     "zeigt": [{ "gattung": "drama", "merkmal": "sprache", "grund": "„Gewählt“ heißt gehoben." }],
   }

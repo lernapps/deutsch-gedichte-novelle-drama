@@ -503,6 +503,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     if (offen !== undefined) return props.texte.leerOffen;
   }
   if (task.retardierend !== undefined && plan.retardierend !== task.retardierend) {
+    if ((plan.retardierend ?? "") === "") return props.texte.unbeantwortet;
     return fuellen(props.texte.falschRetard ?? "", { abschnitt: abschnitt(plan.retardierend ?? "")?.text ?? "" });
   }
   // die Zonen stimmen, die Reihenfolge im Spannungsaufbau nicht: der erste Abschnitt am falschen Platz

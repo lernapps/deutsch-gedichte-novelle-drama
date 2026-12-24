@@ -8,6 +8,7 @@ const texte = {
   falschZone: "Z {abschnitt}",
   falschFolge: "F {abschnitt}",
   falschRetard: "R {abschnitt}",
+  unbeantwortet: "leer",
 } as unknown as Props["texte"];
 const vier: Geschichte[] = lies<Geschichte>("erzaehlkurve-keller");
 const fuenf: Geschichte[] = lies<Geschichte>("erzaehlkurve-drama");
@@ -32,7 +33,8 @@ test("fünfteilig: das retardierende Moment gehört zur Antwort", () => {
     expect(richtig.zonen[richtig.retardierend]).toBe("fallend");
     expect(check(t, richtig)).toBe(true);
     expect(check(t, { ...richtig, retardierend: "" })).toBe(false);
-    expect(reason(t, { ...richtig, retardierend: "" }, p)).toMatch(/^R /);
+    expect(reason(t, { ...richtig, retardierend: "" }, p)).toBe("leer");
+    expect(reason(t, { ...richtig, retardierend: richtig.folge[0] ?? "" }, p)).toMatch(/^R /);
     expect(check(t, wrong(t))).toBe(false);
   }
 });

@@ -1,5 +1,5 @@
 # Bausteine zu Wolfensteins „Städter“. Verse ohne Leerzeilen gezählt.
-- { id: eng-b, kette: eng, stufe: 1, text: "Bild: Häuser werden beschrieben, als könnten sie greifen und würgen." }
+- { id: eng-b, kette: eng, stufe: 1, text: "Häuser werden beschrieben, als könnten sie greifen und würgen." }
 - { id: eng-e, kette: eng, stufe: 2, zitat: "drängend fassen", zeilen: [2] }
 - { id: eng-d1, kette: eng, stufe: 3, text: "Die Stadt ist bedrängend eng, als wäre sie lebendig und feindlich." }
 - { id: allein-b, kette: allein, stufe: 1, text: "Am Ende steht das Wort „alleine“ für sich, nach einem Doppelpunkt." }

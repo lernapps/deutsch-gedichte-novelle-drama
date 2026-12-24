@@ -17,10 +17,10 @@ blocks:
           - text: Für einen Weg, der ihr versperrt ist
             correct: true
             info: "Das Tor ist wirklich da und bedeutet zugleich: Hier kommt sie nicht weiter."
-          - text: Für das Wetter am Abend
+          - text: "Für die Müdigkeit, die sie am Abend spürt"
             correct: false
             info: "Ein verschlossenes Tor sagt nichts über das Wetter."
-          - text: Für nichts, ein Tor ist immer nur ein Tor.
+          - text: "Für das Haus dahinter, in dem sie wohnt"
             correct: false
             info: "Manchmal ja. Hier bleibt sie aber lange davor stehen, das macht es bedeutsam."
         explanation: Ein Ding, das auffällig oft oder lange vorkommt, kann für mehr stehen.
@@ -91,10 +91,11 @@ blocks:
             - task: "Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt."
               category: Beleg
               passages: ["Begehrt eins zu hasten", "Verlangt eins zu rasten"]
+              share: 0.5
             - task: "Markiere das Wort, das das zweite Segel zum Gefährten des ersten macht."
               category: Beleg
               passages: [Gesell]
-            - task: "Markiere das Wort, das von Gefühlen spricht."
+            - task: "Markiere das Nomen, das von Gefühlen spricht."
               category: Beleg
               passages: [Empfinden]
         examples:
