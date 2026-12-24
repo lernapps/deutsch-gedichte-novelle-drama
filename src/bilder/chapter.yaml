@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bilder und Figuren
+summary: Du erkennst rhetorische Figuren und Symbole und sagst, was sie in einem Text bewirken.
+pages: [das-brauchst-du, figuren, wirkung, symbol]
+scope: Anapher, Alliteration, Klimax, Antithese, rhetorische Frage und ihre Wirkung; Symbol im Unterschied zur Metapher.

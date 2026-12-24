@@ -1,0 +1,15 @@
+# Texte der Komponente Stilfigur.
+- { "id": "auftrag", "text": "Lies den Satz laut. Welche Figur steckt darin?" }
+- { "id": "frage", "text": "Die Figur heißt" }
+- { "id": "offen", "text": "Wähle eine Figur." }
+- { "id": "falsch", "text": "Prüf an den unterstrichenen Stellen: {probe}" }
+- { "id": "probe.anapher", "text": "Beginnen mehrere Sätze oder Satzteile mit denselben Wörtern?" }
+- { "id": "probe.alliteration", "text": "Beginnen die betonten Wörter mit demselben Laut?" }
+- { "id": "probe.klimax", "text": "Wird von Schritt zu Schritt mehr, größer oder stärker?" }
+- { "id": "probe.antithese", "text": "Stehen sich zwei Gegensätze gegenüber?" }
+- { "id": "probe.frage", "text": "Ist es eine Frage, auf die niemand eine Antwort erwartet?" }
+- { "id": "name.anapher", "text": "Anapher" }
+- { "id": "name.alliteration", "text": "Alliteration" }
+- { "id": "name.klimax", "text": "Klimax" }
+- { "id": "name.antithese", "text": "Antithese" }
+- { "id": "name.frage", "text": "rhetorische Frage" }

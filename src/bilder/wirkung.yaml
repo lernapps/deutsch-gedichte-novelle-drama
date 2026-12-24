@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was eine Figur bewirkt
+description: Die Wirkung einer rhetorischen Figur mit dem Inhalt des Satzes erklären.
+competencies: [rhetorische-figuren]
+scope: |
+  Eine Figur hat keine feste Wirkung. Man erklärt sie mit dem, was der Satz sagt: Figur benennen, zeigen, woran man
+  sie erkennt, sagen, was sie an dieser Stelle hervorhebt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze, zwei Wirkungen
+    blocks:
+      - type: single-choice
+        id: warten
+        text: "Welcher Satz lässt das Warten länger wirken?"
+        options:
+          - text: Ich warte schon drei Stunden.
+            correct: false
+            info: "Die Zahl sagt, wie lang es ist. Sie lässt dich die Länge aber kaum spüren."
+          - text: Ich warte und warte und warte.
+            correct: true
+            info: "Die Wiederholung dehnt den Satz. Du spürst das Warten beim Lesen."
+          - text: Ich warte.
+            correct: false
+            info: "Kurz und knapp: Hier klingt das Warten nicht lang."
+        explanation: Die Form eines Satzes kann selbst etwas spüren lassen.
+  - type: section
+    id: regel
+    title: Wirkung erklären
+    blocks:
+      - type: text
+        text: |
+          Ich kann erklären, was eine rhetorische Figur in einem Text bewirkt.
+
+          Eine Figur hat keine feste Wirkung. Sie wirkt zusammen mit dem, was der Satz sagt.
+      - type: example
+        title: In drei Schritten
+        blocks:
+          - type: text
+            text: |
+              Satz: „Der Regen kommt, der Regen bleibt.“
+
+              1. **Figur:** Anapher.
+              2. **Woran:** „Der Regen“ steht zweimal am Anfang.
+              3. **Wirkung:** Der Regen drängt sich auf wie die Wiederholung: Er ist immer da.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Das macht den Text spannend“ passt immer und sagt nichts. Nenne, **was** hervorgehoben wird.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der nächste Auftrag.
+      - type: vue-component
+        id: stelle-zeigen
+        component: MarkingExercise
+        props:
+          text: |
+            Draußen Sturm, drinnen Stille.
+            Nichts rührt sich, nichts atmet, nichts lebt.
+            Er bat, er flehte, er schrie um Hilfe.
+          credit: Sätze dieser App
+          tasks:
+            - task: "Die erste Zeile ist eine Antithese. Markiere die beiden Wörter, die den Gegensatz von Lärm und Ruhe bilden."
+              category: Gegensatz
+              passages: [Sturm, Stille]
+            - task: "Die zweite Zeile ist eine Anapher. Markiere die drei Satzteile, die mit dem gleichen Wort beginnen."
+              category: Wiederholung
+              passages: ["Nichts rührt sich", "nichts atmet", "nichts lebt"]
+            - task: "Die dritte Zeile ist eine Klimax. Markiere das Wort für die stärkste Stufe."
+              category: Höhepunkt
+              passages: [schrie]
+        examples:
+          accepted: [{ seed: 1, answer: [{ quote: Sturm }, { quote: Stille }] }]
+          rejected: [{ seed: 1, answer: [{ quote: Draußen }] }]
+      - type: single-choice
+        id: ohne-gruss
+        text: "„Er ging ohne Gruß, ohne Jacke, ohne Blick zurück.“ Was bewirkt die Anapher?"
+        options:
+          - text: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
+            correct: true
+            info: "Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt."
+          - text: Sie zeigt, dass er am Ende doch noch zurückkommt.
+            correct: false
+            info: "Davon steht nichts im Satz."
+          - text: Sie macht den Abschied lustig und leicht.
+            correct: false
+            info: "„Ohne Gruß“ klingt eher kalt."
+          - text: Sie reimt die drei Teile und macht daraus ein Lied.
+            correct: false
+            info: "Die Teile reimen sich nicht."
+        explanation: Die Wiederholung von „ohne“ hebt das Fehlende hervor.
+      - type: single-choice
+        id: gestern-heute
+        text: "„Gestern noch reich, heute bettelarm.“ Was bewirkt die Antithese?"
+        options:
+          - text: Sie zählt auf, was jemand früher alles besaß.
+            correct: false
+            info: "Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber."
+          - text: Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist.
+            correct: true
+            info: "gestern – heute, reich – bettelarm: Der Sprung ist groß und geschieht an einem Tag."
+          - text: Sie macht die Aussage unsicher.
+            correct: false
+            info: "Der Satz ist sehr bestimmt."
+          - text: Sie lässt die Zeit langsam vergehen.
+            correct: false
+            info: "Im Gegenteil: Der Wechsel ist plötzlich."
+        explanation: Die Antithese macht den Unterschied sichtbar, weil beide Seiten knapp nebeneinanderstehen.
+      - type: single-choice
+        id: niemand-fragt
+        text: "Eine Rede endet so: „Wollen wir wirklich noch länger zusehen?“ Was bewirkt die rhetorische Frage?"
+        options:
+          - text: Sie sucht eine Antwort, weil die Redenden unsicher sind.
+            correct: false
+            info: "Die Antwort steht schon fest. Niemand erwartet eine Meldung."
+          - text: Sie fordert die Zuhörenden auf, selbst „Nein“ zu denken, ohne es zu befehlen.
+            correct: true
+            info: "Die Frage lässt nur eine Antwort zu. Wer mitdenkt, stimmt fast von selbst zu."
+          - text: Sie beendet die Rede höflich mit einer Bitte um Ruhe.
+            correct: false
+            info: "Von Ruhe ist keine Rede."
+          - text: Sie erklärt, warum bisher niemand etwas gesehen hat.
+            correct: false
+            info: "Ein Grund wird nicht genannt."
+        explanation: Die rhetorische Frage lenkt zur gewünschten Antwort.
+      - type: matching
+        id: wirkung-zuordnen
+        text: Ordne jedem Satz die passende Wirkung zu.
+        pairs:
+          - { left: "„Ein Funke, ein Brand, ein Inferno.“", right: Die Gefahr wächst von Wort zu Wort. }
+          - { left: "„Still und stumm stehen die Straßen.“", right: "Der gleiche Klang unterstreicht die Stille." }
+          - { left: "„Draußen Lärm, drinnen Frieden.“", right: Der Schutz im Haus tritt hervor. }
+        distractors: [Der Satz wird dadurch zu einem Vergleich.]
+        explanation: "Klimax: Steigerung. Alliteration: gleicher Anlaut „st“. Antithese: Lärm gegen Frieden."

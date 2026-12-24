@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Symbole
+description: Ein Symbol von einer Metapher unterscheiden und in einem Gedicht finden.
+competencies: [symbol]
+scope: |
+  Ein Symbol ist ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht. Eine Metapher ist ein
+  sprachliches Bild; das genannte Ding ist nicht da. Eine Deutung belegt man mit Stellen aus dem Text.
+blocks:
+  - type: section
+    id: einstieg
+    title: Mehr als ein Ding
+    blocks:
+      - type: single-choice
+        id: tor
+        text: "In einer Geschichte steht eine Frau lange vor einem verschlossenen Tor und geht dann weg. Wofür könnte das Tor stehen?"
+        options:
+          - text: Für einen Weg, der ihr versperrt ist
+            correct: true
+            info: "Das Tor ist wirklich da und bedeutet zugleich: Hier kommt sie nicht weiter."
+          - text: Für das Wetter am Abend
+            correct: false
+            info: "Ein verschlossenes Tor sagt nichts über das Wetter."
+          - text: Für nichts, ein Tor ist immer nur ein Tor.
+            correct: false
+            info: "Manchmal ja. Hier bleibt sie aber lange davor stehen, das macht es bedeutsam."
+        explanation: Ein Ding, das auffällig oft oder lange vorkommt, kann für mehr stehen.
+  - type: section
+    id: regel
+    title: Symbol und Metapher
+    blocks:
+      - type: text
+        text: |
+          Ich kann ein Symbol in einem Text finden und von einer Metapher unterscheiden.
+
+          **Die Probe:** Ist das Ding in der Szene wirklich da?
+      - type: definition
+        term: Symbol
+        explanation: Ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht, etwa eine Taube für Frieden.
+      - type: table
+        caption: Die Probe an zwei Sätzen.
+        header: [Satz, Ist das Ding da?, Was ist es?]
+        rows:
+          - ["Sie pflückt eine Rose und gibt sie ihm.", "Ja", "Symbol, etwa für Liebe"]
+          - ["Ihre Wangen sind zwei Rosen.", "Nein, keine Blumen", "Metapher"]
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Jedes Bild „Symbol“ nennen. Ohne Ding in der Szene ist es eine Metapher. Und: Die Bedeutung muss zum Text
+              passen. Belege sie mit zwei Stellen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: symbol-oder-metapher
+        component: Sortieren
+        props:
+          runden: { data: sortieren-symbol }
+          anzahl: 6
+          texte:
+            karte: Symbol oder Metapher?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Diese Sätze waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer: { tor: symbol, ring: symbol, blume: symbol, tuer: metapher, mauer: metapher, kerze: symbol },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer: { tor: metapher, ring: symbol, blume: symbol, tuer: metapher, mauer: metapher, kerze: symbol },
+              },
+            ]
+      - type: text
+        text: Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel leuchten in der Bucht. *Gesell* ist ein Gefährte.
+      - type: vue-component
+        id: segel-markieren
+        component: MarkingExercise
+        props:
+          text: { file: zwei-segel }
+          credit: { file: zwei-segel, as: credit }
+          tasks:
+            - task: "Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt."
+              category: Beleg
+              passages: ["Begehrt eins zu hasten", "Verlangt eins zu rasten"]
+            - task: "Markiere das Wort, das das zweite Segel zum Gefährten des ersten macht."
+              category: Beleg
+              passages: [Gesell]
+            - task: "Markiere das Wort, das von Gefühlen spricht."
+              category: Beleg
+              passages: [Empfinden]
+        examples:
+          accepted:
+            - { seed: 1, answer: [{ quote: "Begehrt eins zu hasten" }, { quote: "Verlangt eins zu rasten" }] }
+          rejected: [{ seed: 1, answer: [{ quote: "Die tiefblaue Bucht" }] }]
+      - type: single-choice
+        id: segel-da
+        text: Sind die Segel in dem Gedicht wirklich da?
+        options:
+          - text: Ja, zwei Segel fahren auf der Bucht.
+            correct: true
+            info: "„Zwei Segel erhellend die tiefblaue Bucht“: Sie sind da. Dann erst steht etwas Größeres dahinter."
+          - text: Nein, „Segel“ steht nur für zwei Herzen.
+            correct: false
+            info: "Die erste Strophe beschreibt eine Bucht mit zwei Segeln. Sie sind sichtbar."
+          - text: Nein, „Segel“ ist ein Vergleich mit „wie“.
+            correct: false
+            info: "„Wie eins in den Winden sich wölbt“ vergleicht das zweite Segel nicht mit etwas anderem, es sagt nur: So wie das eine, so das andere."
+          - text: Ja, aber sie bedeuten nichts weiter.
+            correct: false
+            info: "Dann bliebe offen, warum sie „Empfinden“ haben und etwas verlangen."
+        explanation: Die Segel sind da und stehen zugleich für mehr. Das macht sie zum Symbol.
+      - type: single-choice
+        id: segel-deutung
+        text: Wofür stehen die beiden Segel am ehesten?
+        options:
+          - text: Für zwei Menschen, die sich im Gleichklang bewegen
+            correct: true
+            info: "Was eins will, will das andere: hasten und rasten. Und „Empfinden“ spricht von Gefühlen."
+          - text: Für zwei Boote, die um die Wette fahren
+            correct: false
+            info: "Vom Wettkampf steht nichts da. Die Boote bewegen sich gemeinsam."
+          - text: Für einen Sturm, der die Bucht gefährdet
+            correct: false
+            info: "Die Fahrt ist „ruhig“."
+          - text: Für einen Menschen, der sich nicht entscheiden kann
+            correct: false
+            info: "Es sind zwei, und sie tun dasselbe."
+        explanation: Die Deutung stützt sich auf zwei Stellen. „Empfinden“ und „Gesell“ sprechen von Menschen.
+      - type: open-task
+        id: eigenes-symbol
+        task: |
+          Schreib drei bis fünf Sätze über einen Abschied. Ein Gegenstand kommt wirklich vor und steht zugleich für mehr.
+          Schreib darunter in zwei Sätzen, wofür er steht und welche Stellen das zeigen.
+        points:
+          - { text: "Der Gegenstand ist in deiner Szene wirklich da.", source: /bilder/symbol/#regel }
+          - { text: "Du sagst, wofür er steht.", source: /bilder/symbol/#regel }
+          - { text: "Zwei Stellen in deiner Szene zeigen diese Bedeutung.", source: /bilder/symbol/#regel }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          Eine mögliche Lösung: „Am Bahnsteig hält er ihren alten Hausschlüssel noch in der Hand. Sie hat ihn nicht
+          zurückverlangt. Als der Zug anfährt, schließt er die Faust um ihn.“
+
+          Der Schlüssel steht für das gemeinsame Zuhause, das er noch nicht loslassen will. Das zeigen die Stellen „noch
+          in der Hand“ und „schließt er die Faust“.
