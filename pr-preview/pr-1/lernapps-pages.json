@@ -21,6 +21,32 @@
       "competencies": [
         "metrum"
       ]
+    },
+    {
+      "path": "bilder/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/vergleich-und-metapher"
+    },
+    {
+      "path": "bilder/figuren/",
+      "title": "Rhetorische Figuren erkennen",
+      "competencies": [
+        "rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "bilder/wirkung/",
+      "title": "Was eine Figur bewirkt",
+      "competencies": [
+        "rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "bilder/symbol/",
+      "title": "Symbole",
+      "competencies": [
+        "symbol"
+      ]
     }
   ]
 }
