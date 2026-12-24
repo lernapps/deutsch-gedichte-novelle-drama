@@ -55,6 +55,14 @@ export interface Karte {
   unterschied?: string | undefined;
   /** stelle (Standard): eine Textstelle; merkmal: ein Merkmal oder eine Stelle nur für den Vergleich. @verbatim */
   art?: "stelle" | "merkmal" | undefined;
+  /** Erweiterung für lernapps/apps#1506: true bei einer selbst formulierten Aussage, die nicht als Zitat erscheinen soll. */
+  eigen?: boolean | undefined;
+}
+
+/** Eine Textstelle steht in Anführungszeichen, eine selbst formulierte Aussage (`eigen`) nicht. */
+export function kartentext(karte: Karte | undefined, id: string): string {
+  if (!karte) return id;
+  return karte.eigen ? karte.text : `„${karte.text}“`;
 }
 
 /** Die Texte der Komponente, alle mit Platzhaltern. */

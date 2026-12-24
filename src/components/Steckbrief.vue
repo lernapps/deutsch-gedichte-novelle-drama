@@ -12,7 +12,7 @@
 // Die Anzeige ohne Übung ist die eigene Komponente SteckbriefAnzeige.vue, weil eine Komponente, die answer meldet,
 // immer eine Übung ist.
 import { computed, nextTick, ref, watch } from "vue";
-import { BEIDE, generate, gattungVon, karteVon, type Answer } from "./Steckbrief.ts";
+import { BEIDE, generate, gattungVon, karteVon, type Answer, kartentext } from "./Steckbrief.ts";
 import { fuellen } from "./Zufall.ts";
 
 const props = defineProps<{
@@ -110,6 +110,7 @@ function fokus(id?: string): void {
   });
 }
 
+const anzeige = (id: string) => kartentext(karteVon(props, id), id);
 const text = (id: string) => karteVon(props, id)?.text ?? id;
 const frei = computed(() => task.value.karten.filter((id) => gelegt.value[id] === undefined));
 const aufFeld = (feld: string) => task.value.karten.filter((id) => gelegt.value[id] === feld);
@@ -213,7 +214,7 @@ function feldName(feldId: string): string {
           <ul v-if="aufFeld(feld.id).length > 0">
             <li v-for="id in aufFeld(feld.id)" :key="id">
               <button type="button" class="steckbrief-karte steckbrief-gelegt" @click="zuruecklegen(id)">
-                „{{ text(id) }}“
+                {{ anzeige(id) }}
               </button>
             </li>
           </ul>
@@ -231,7 +232,7 @@ function feldName(feldId: string): string {
             :aria-pressed="gewaehlt === id"
             @click="waehlen(id)"
           >
-            „{{ text(id) }}“
+            {{ anzeige(id) }}
           </button>
         </li>
       </ul>

@@ -1,5 +1,15 @@
 import { expect, test } from "vite-plus/test";
-import { check, generate, reason, solution, wrong, type Gattung, type Karte, type Props } from "./Steckbrief.ts";
+import {
+  check,
+  generate,
+  reason,
+  solution,
+  wrong,
+  type Gattung,
+  type Karte,
+  type Props,
+  kartentext,
+} from "./Steckbrief.ts";
 import { lies } from "./Testdaten.ts";
 
 const gattungen = lies<Gattung>("steckbriefe");
@@ -31,4 +41,10 @@ test("geschlossenes Drama: Textstellen zu den Merkmalen", () => {
     expect(check(t, solution(t))).toBe(true);
     expect(check(t, wrong(t))).toBe(false);
   }
+});
+
+test("eine selbst formulierte Aussage steht nicht in Anführungszeichen", () => {
+  const karte = { id: "x", text: "Satz", zeigt: [] };
+  expect(kartentext(karte, "x")).toBe("„Satz“");
+  expect(kartentext({ ...karte, eigen: true }, "x")).toBe("Satz");
 });
