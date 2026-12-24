@@ -1,0 +1,20 @@
+# Beziehungen um den 10. Auftritt (K-05 konstellation, E21). Zeile: Textdatei dieser App.
+- {
+    "id": "emilia-szene",
+    "titel": "Die Figuren im Umkreis der Szene",
+    "auftrag": "Wer steht im Stück wie zu wem? Setze die Beziehungen.",
+    "figuren":
+      [
+        { "id": "prinz", "name": "Prinz", "vonName": "vom Prinzen" },
+        { "id": "marinelli", "name": "Marinelli" },
+        { "id": "appiani", "name": "Appiani" },
+        { "id": "emilia", "name": "Emilia" },
+      ],
+    "pfeile":
+      [
+        { "von": "marinelli", "zu": "prinz", "arten": ["abhaengig", "befreundet"], "zeile": 2 },
+        { "von": "appiani", "zu": "marinelli", "arten": ["verfeindet"], "zeile": 20, "egal": true },
+        { "von": "appiani", "zu": "emilia", "arten": ["verliebt"], "zeile": 13 },
+        { "von": "prinz", "zu": "emilia", "arten": ["verliebt"], "zeile": 2 },
+      ],
+  }

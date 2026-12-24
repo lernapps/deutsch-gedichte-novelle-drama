@@ -1,0 +1,59 @@
+# Figuren des 10. Auftritts aus „Emilia Galotti“ mit Repliken und dem, was die Figur damit erreichen will.
+- {
+    "id": "marinelli",
+    "name": "Marinelli",
+    "rolle": "neben",
+    "absichten":
+      [
+        {
+          "id": "m-gnade",
+          "text": "„Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“",
+          "passend": ["überzeugen", "schmeicheln"],
+          "falsch": ["drohen", "versöhnen", "ausweichen"],
+          "grund": "Er stellt den Auftrag als Ehre dar, damit Appiani ihn annimmt.",
+        },
+        {
+          "id": "m-exempel",
+          "text": "„Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“",
+          "passend": ["überzeugen", "drängen"],
+          "falsch": ["versöhnen", "ausweichen", "sich entschuldigen"],
+          "grund": "Er will, dass Appiani die Hochzeit verschiebt und doch abreist.",
+        },
+        {
+          "id": "m-duell",
+          "text": "„Tod und Verdammniß! – Graf, ich fodere Genugthuung.“",
+          "passend": ["drohen"],
+          "falsch": ["überzeugen", "versöhnen", "verbergen"],
+          "grund": "„Genugthuung“ fordern heißt: zum Duell herausfordern.",
+        },
+      ],
+  }
+- {
+    "id": "appiani",
+    "name": "Appiani",
+    "rolle": "haupt",
+    "absichten":
+      [
+        {
+          "id": "a-vorrede",
+          "text": "„Ohne weitere Vorrede; wenn ich bitten darf.“",
+          "passend": ["zur Sache drängen"],
+          "falsch": ["schmeicheln", "versöhnen", "sich entschuldigen"],
+          "grund": "Er will sofort hören, worum es geht, und lässt sich nicht einlullen.",
+        },
+        {
+          "id": "a-verbitten",
+          "text": "„So thut es mir leid, daß ich die Ehre … verbitten muß.“",
+          "passend": ["ablehnen", "höflich ablehnen"],
+          "falsch": ["drohen", "überzeugen", "sich unterwerfen"],
+          "grund": "„Verbitten“ heißt hier: nicht annehmen. Er sagt nein und bleibt höflich.",
+        },
+        {
+          "id": "a-affe",
+          "text": "„Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“",
+          "passend": ["beleidigen", "die Grenze ziehen"],
+          "falsch": ["versöhnen", "überzeugen", "schmeicheln"],
+          "grund": "Er bricht die Höflichkeit und wehrt sich gegen Marinellis Anspielungen auf Emilia.",
+        },
+      ],
+  }

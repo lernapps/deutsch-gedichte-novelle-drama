@@ -184,8 +184,8 @@ page, which a link. -->
 - [x] Seite metrum/umbauen-und-brechen: Versmaß umbauen, Strophe aus Der Panther, offener Vers
 - [x] Kapitel bilder: Stilfigur mit Generator, Wirkung, Symbol an Zwei Segel
 - [x] Kapitel gedicht: Deutungstreppe am Panther, Vergleich Die Stadt und Städter
-- [ ] Kapitel novelle: Steckbrief, Erzählkurve mit Wendepunkt, Rahmen und Binnenhandlung, Auszüge
-- [ ] Kapitel drama: fünf Akte auf der Kurve, Steckbrief, Emilia Galotti
+- [x] Kapitel novelle: Steckbrief, Erzählkurve mit Wendepunkt, Rahmen und Binnenhandlung, Auszüge
+- [x] Kapitel drama: fünf Akte auf der Kurve, Steckbrief, Emilia Galotti
 - [ ] Kapitel dialog: Verlauf, Absichten, Beziehung, Deutungstreppe
 - [ ] Prüfer (Kind, Fach), danach Fable-Prüfer; Funde beheben
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->

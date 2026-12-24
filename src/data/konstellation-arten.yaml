@@ -1,0 +1,5 @@
+- { "id": "verwandt", "name": "verwandt", "satz": "{a} ist mit {b} verwandt." }
+- { "id": "verfeindet", "name": "verfeindet", "satz": "{a} und {b} sind verfeindet." }
+- { "id": "verliebt", "name": "verliebt", "satz": "{a} liebt {b}." }
+- { "id": "abhaengig", "name": "abhängig", "satz": "{a} ist {vonb} abhängig." }
+- { "id": "befreundet", "name": "verbündet", "satz": "{a} und {b} sind verbündet." }
