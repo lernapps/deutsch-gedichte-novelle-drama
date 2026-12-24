@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung von Vergleich und Metapher.
+recap: deutsch/vergleich-und-metapher
+recapTitles: { deutsch/vergleich-und-metapher: Vergleich und Metapher }
+scope: |
+  Wiederholung: Vergleich und Metapher.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann Vergleich und Metapher unterscheiden.
+
+      - Ein **Vergleich** sagt, dass zwei Dinge sich ähneln, mit „wie“ oder „als ob“: „Er ist stark wie ein Bär.“
+      - Eine **Metapher** setzt ein Bild direkt ein: „Er ist ein Bär.“ Gemeint ist kein Tier.
+
+      In diesem Kapitel kommen dazu Figuren, die durch ihren Bau wirken, und das Symbol.

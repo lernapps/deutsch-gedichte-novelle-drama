@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Metrum
+summary: Du hörst, welche Silben betont sind, und erkennst Jambus, Trochäus, Daktylus und Anapäst.
+pages: [das-brauchst-du, versfuss, umbauen-und-brechen]
+scope: Versfuß und Versmaß deutscher Verse, betonte und unbetonte Silben, die Verse Jambus, Trochäus, Daktylus, Anapäst.
+selfAssessment:
+  pages:
+    - exercises:
+        - /metrum/versfuss/#wort-betonen
+        - /metrum/versfuss/#vers-markieren
+        - /metrum/umbauen-und-brechen/#versmass-umbau

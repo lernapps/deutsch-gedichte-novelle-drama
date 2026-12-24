@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was macht eine Novelle aus?
+description: Die Novelle an ihren Merkmalen erkennen und von der Kurzgeschichte unterscheiden.
+competencies: [novelle]
+scope: |
+  Die Novelle erzählt ein unerhörtes Ereignis, hat einen Wendepunkt und ist straff gebaut. Viele haben einen Rahmen,
+  nicht alle. Ein Dingsymbol kann die Geschichte zusammenhalten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist hier ungewöhnlich?
+    blocks:
+      - type: single-choice
+        id: unerhoert
+        text: Welche Begebenheit wäre außergewöhnlich genug, um eine Novelle zu tragen?
+        options:
+          - text: "Eine Familie zieht in eine neue Stadt und muss sich dort eingewöhnen."
+            correct: false
+            info: "Das passiert vielen: schwierig, aber nicht unerhört."
+          - text: Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher.
+            correct: true
+            info: "Unerhört: Niemand erwartet so etwas, und es ändert ein ganzes Leben."
+          - text: "Zwei Freunde streiten sich nach der Schule heftig und versöhnen sich erst spät am Abend wieder."
+            correct: false
+            info: "Das kennt jeder. Es ist ein Ausschnitt aus dem Alltag."
+        explanation: Eine Novelle erzählt ein unerhörtes, noch nicht dagewesenes Ereignis.
+  - type: section
+    id: regel
+    title: Die Merkmale
+    blocks:
+      - type: text
+        text: Ich kann eine Novelle erkennen und von einer Kurzgeschichte unterscheiden.
+      - type: table
+        caption: Novelle und Kurzgeschichte im Vergleich.
+        header: [Merkmal, Novelle, Kurzgeschichte]
+        rows:
+          - ["Ereignis", "unerhört, ungewöhnlich", "Ausschnitt aus dem Alltag"]
+          - ["Wendepunkt", "ja, deutlich", "oft"]
+          - ["Anfang und Ende", "meist eingeführt und abgeschlossen", "plötzlich, offen"]
+          - ["Rahmen", "oft, nicht immer", "selten"]
+          - ["Länge", "länger", "kurz"]
+      - type: definition
+        term: Dingsymbol
+        explanation: Ein Gegenstand, der in der Novelle mehrmals auftaucht und für das Ganze steht.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein einzelnes Merkmal reicht selten. Prüfe immer mehrere, bevor du eine Gattung nennst.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
+      - type: matching
+        id: begriffe
+        text: Ordne jedem Begriff die Erklärung zu.
+        pairs:
+          - { left: Wendepunkt, right: "Die Stelle, an der die Lage kippt." }
+          - { left: Dingsymbol, right: "Ein Gegenstand, der das Ganze zusammenhält." }
+          - { left: Rahmen, right: Die äußere Erzählung um eine innere. }
+        distractors: [Das offene Ende ohne Auflösung.]
+        explanation: Das offene Ende ist typisch für die Kurzgeschichte.
+      - type: vue-component
+        id: merkmale-sortieren
+        component: Steckbrief
+        props:
+          modus: merkmal-gattung
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: "novelle,kurzgeschichte"
+          anzahl: 6
+          texte:
+            aufgabe: "Sortiere die Karten in die zwei Steckbriefe ({a} und {b}). Tippe eine Karte und dann ein Feld an."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Karten
+            feld: "{ziel}, {n} Karten"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falschMerkmal: "Sieh dir diese Karte noch einmal an: „{karte}“ {grund}"
+            falschGattung: "Diese Karte liegt nicht richtig: „{karte}“ {unterschied}"
+            unbeantwortet: Lege zuerst jede Karte auf ein Feld.
+            weitere: "Insgesamt liegen {n} Karten noch falsch."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                k-bus: kurzgeschichte
+                k-tuer: kurzgeschichte
+                k-offen: kurzgeschichte
+                k-rahmen: novelle
+                k-figuren: beide
+                k-spuelen: kurzgeschichte
+          rejected:
+            - seed: 1
+              answer:
+                k-bus: novelle
+                k-tuer: kurzgeschichte
+                k-offen: kurzgeschichte
+                k-rahmen: novelle
+                k-figuren: beide
+                k-spuelen: kurzgeschichte
+      - type: single-choice
+        id: wendepunkt-beide
+        text: "Lea sagt: „Die Geschichte hat einen Wendepunkt, also ist sie eine Novelle.“ Was stimmt?"
+        options:
+          - text: "Der Schluss ist richtig, denn der Wendepunkt ist ihr Hauptmerkmal."
+            correct: false
+            info: "Ein Merkmal, das zwei Gattungen teilen, entscheidet nicht."
+          - text: "Der Schluss ist voreilig, ein Wendepunkt kommt auch anderswo vor."
+            correct: true
+            info: "Auch Kurzgeschichten haben oft einen. Frag nach Begebenheit, Aufbau und Umfang."
+          - text: "Der Schluss ist falsch, denn Wendepunkte gibt es im Drama."
+            correct: false
+            info: "Dass das Drama auch eine Wende kennt, schließt die Novelle nicht aus."
+          - text: "Der Schluss ist richtig, wenn die Wende am Ende kommt."
+            correct: false
+            info: "Wo die Wende liegt, macht noch keine Gattung."
+        explanation: "Erst mehrere Merkmale zusammen entscheiden."
+      - type: single-choice
+        id: rahmen-pflicht
+        text: "Eine Geschichte erzählt ein unerhörtes Ereignis mit klarem Wendepunkt. Niemand rahmt sie ein. Was folgt daraus?"
+        options:
+          - text: "Sie kann trotzdem eine Novelle sein."
+            correct: true
+            info: "Viele Novellen haben einen Rahmen, nicht alle. Kellers Schneider-Geschichte hat keinen."
+          - text: "Sie ist eher eine Kurzgeschichte, weil der Rahmen fehlt."
+            correct: false
+            info: "Kurzgeschichten erkennt man an Kürze und offenem Ende, nicht am fehlenden Rahmen."
+          - text: "Ihr fehlt ein Teil, sie ist eine unfertige Novelle."
+            correct: false
+            info: "Der Rahmen ist eine Möglichkeit, keine Vorschrift."
+          - text: "Sie ist die Binnenhandlung einer anderen Novelle."
+            correct: false
+            info: "Eine Binnenhandlung gibt es nur, wenn ein Rahmen da ist."
+        explanation: "Der Rahmen ist häufig, aber kein Muss."

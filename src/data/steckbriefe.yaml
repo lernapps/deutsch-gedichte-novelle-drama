@@ -1,0 +1,61 @@
+# Steckbriefe dieser App (K-06). Kurzgeschichte nach deutsch-erzaehler-kurzgeschichte-ballade (E22), Novelle und
+# geschlossenes Drama neu.
+- {
+    "id": "novelle",
+    "name": "Novelle",
+    "zeichen": "◆",
+    "merkmale":
+      [
+        {
+          "id": "begebenheit",
+          "frage": "Was steht im Mittelpunkt?",
+          "merksatz": "Ein unerhörtes, ungewöhnliches Ereignis.",
+        },
+        { "id": "wendepunkt", "frage": "Gibt es eine Wendung?", "merksatz": "Ja, einen deutlichen Wendepunkt." },
+        {
+          "id": "rahmen",
+          "frage": "Wie ist sie erzählt?",
+          "merksatz": "Oft mit Rahmen: jemand erzählt eine Binnengeschichte.",
+        },
+        {
+          "id": "umfang",
+          "frage": "Wie lang ist sie?",
+          "merksatz": "Länger als eine Kurzgeschichte, kürzer als ein Roman.",
+        },
+        {
+          "id": "aufbau",
+          "frage": "Wie ist sie gebaut?",
+          "merksatz": "Straff, auf ein Ereignis hin, oft mit einem Dingsymbol.",
+        },
+      ],
+  }
+- {
+    "id": "kurzgeschichte",
+    "name": "Kurzgeschichte",
+    "zeichen": "▲",
+    "merkmale":
+      [
+        { "id": "anfang", "frage": "Wie beginnt und endet sie?", "merksatz": "Plötzlicher Anfang, offenes Ende." },
+        { "id": "ausschnitt", "frage": "Was wird erzählt?", "merksatz": "Ein kurzer Ausschnitt aus dem Alltag." },
+        { "id": "wendepunkt", "frage": "Gibt es eine Wendung?", "merksatz": "Oft ein Wendepunkt." },
+        { "id": "umfang", "frage": "Wie lang ist sie?", "merksatz": "Kurz, in einem Zug lesbar." },
+        { "id": "sprache", "frage": "Wie ist die Sprache?", "merksatz": "Knapp und nah am Alltag." },
+      ],
+  }
+- {
+    "id": "drama",
+    "name": "Geschlossenes Drama",
+    "zeichen": "■",
+    "merkmale":
+      [
+        { "id": "akte", "frage": "Wie ist es gegliedert?", "merksatz": "Meist in fünf Akte." },
+        {
+          "id": "handlung",
+          "frage": "Wie läuft die Handlung?",
+          "merksatz": "Eine einheitliche Handlung auf ein Ende hin.",
+        },
+        { "id": "orte", "frage": "Wo spielt es?", "merksatz": "An wenigen Orten." },
+        { "id": "zeit", "frage": "Wie lange dauert es?", "merksatz": "Eine kurze Zeit, oft ein Tag." },
+        { "id": "sprache", "frage": "Wie sprechen die Figuren?", "merksatz": "Gehoben und klar gebaut." },
+      ],
+  }

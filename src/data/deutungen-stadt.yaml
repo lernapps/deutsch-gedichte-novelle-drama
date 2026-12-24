@@ -1,0 +1,53 @@
+# Bausteine zu Storms „Die Stadt“. Verse ohne Leerzeilen gezählt.
+- { id: grau-b, kette: grau, stufe: 1, text: "Das Wort „grau“ kommt mehrmals vor." }
+- { id: grau-e, kette: grau, stufe: 2, zitat: "Am grauen Strand, am grauen Meer", zeilen: [1] }
+- { id: grau-d1, kette: grau, stufe: 3, text: "Die Stadt wirkt eintönig und trüb, weil das Grau alles bestimmt." }
+- { id: herz-b, kette: herz, stufe: 1, text: "In der dritten Strophe wird die Stadt plötzlich mit „du“ angesprochen." }
+- { id: herz-e, kette: herz, stufe: 2, zitat: "Doch hängt mein ganzes Herz an dir", zeilen: [11] }
+- { id: herz-d1, kette: herz, stufe: 3, text: "Das lyrische Ich liebt die Stadt trotz ihrer Eintönigkeit." }
+- {
+    id: h-liebe,
+    stufe: 4,
+    ketten: [grau, herz],
+    text: "Die Stadt ist grau und still und dem lyrischen Ich trotzdem lieb, weil die Jugend mit ihr verbunden ist.",
+  }
+- {
+    id: fehl-wirkung,
+    passt: false,
+    fehler: wirkung-ohne-beobachtung,
+    text: "Das Gedicht klingt sehr stimmungsvoll und gelungen.",
+  }
+- { id: fehl-laut, passt: false, fehler: ohne-grundlage, text: "Die Stadt ist laut, voller Menschen und hektisch." }
+- {
+    id: fehl-nach,
+    passt: false,
+    fehler: nacherzaehlung,
+    text: "Jemand beschreibt eine Stadt am Meer und eine Gans, die fliegt.",
+  }
+- { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Das Gedicht handelt von einer Wandergans." }
+- {
+    id: wieder-b,
+    kette: wieder,
+    stufe: 1,
+    text: "Der Vers „Du graue Stadt am Meer“ steht in der letzten Strophe zweimal.",
+  }
+- { id: wieder-e, kette: wieder, stufe: 2, zitat: "Du graue Stadt am Meer", zeilen: [12] }
+- {
+    id: wieder-d1,
+    kette: wieder,
+    auchBelege: [herz-e],
+    stufe: 3,
+    text: "Das Ich kommt von der Stadt nicht los und ruft sie immer wieder an.",
+  }
+- {
+    id: h-bindung,
+    stufe: 4,
+    ketten: [herz, wieder],
+    text: "Das lyrische Ich ist mit seiner Stadt fest verbunden, so grau sie auch ist.",
+  }
+- {
+    id: fehl-fort,
+    passt: false,
+    fehler: ohne-grundlage,
+    text: "Das lyrische Ich will fort, weil ihm die Stadt zu grau ist.",
+  }

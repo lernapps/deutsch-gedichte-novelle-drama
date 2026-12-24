@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Rhetorische Figuren erkennen
+description: Anapher, Alliteration, Klimax, Antithese und rhetorische Frage am Bau erkennen.
+competencies: [rhetorische-figuren]
+scope: |
+  Anapher: mehrere Sätze oder Satzteile beginnen mit denselben Wörtern. Alliteration: betonte Wörter beginnen mit
+  demselben Laut. Klimax: eine Steigerung. Antithese: zwei Gegensätze. Rhetorische Frage: eine Frage, auf die keine
+  Antwort erwartet wird.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was fällt dir auf?
+    blocks:
+      - type: single-choice
+        id: auffaellt
+        text: "„Der Regen kommt. Der Regen bleibt. Der Regen nervt.“ Was fällt an den Sätzen auf?"
+        options:
+          - text: Sie reimen sich am Ende.
+            correct: false
+            info: "kommt, bleibt, nervt: Die Enden klingen verschieden."
+          - text: Alle beginnen mit denselben Wörtern.
+            correct: true
+            info: "„Der Regen“ steht dreimal am Anfang. So etwas heißt rhetorische Figur."
+          - text: Es wird jedes Mal etwas anderes verglichen.
+            correct: false
+            info: "Ein Vergleich braucht „wie“ oder „als ob“. Das fehlt hier."
+        explanation: Figuren entstehen durch den Bau der Sätze. Wer ihn sieht, kann sie benennen.
+  - type: section
+    id: regel
+    title: Fünf Figuren
+    blocks:
+      - type: text
+        text: |
+          Ich kann fünf rhetorische Figuren an ihrem Bau erkennen.
+      - type: table
+        caption: Die fünf Figuren und woran du sie erkennst.
+        header: [Figur, Bauplan, Beispiel]
+        rows:
+          - ["**Anapher**", "gleiche Wörter am Anfang", "Der Regen kommt, der Regen bleibt."]
+          - ["**Alliteration**", "gleicher Anlaut", "Rosen ranken rund um die Rinne."]
+          - ["**Klimax**", "Steigerung", "Ein Tropfen, ein Rinnsal, ein Strom."]
+          - ["**Antithese**", "Gegensatz", "Heiß am Mittag, kalt in der Nacht."]
+          - ["**Rhetorische Frage**", "Frage ohne erwartete Antwort", "Muss das wirklich sein?"]
+      - type: example
+        title: So gehst du vor
+        blocks:
+          - type: text
+            text: |
+              1. Lies den Satz laut.
+              2. Frag: Wiederholt sich etwas? Am Anfang der Satzteile (Anapher) oder am Anfang der Wörter
+              (Alliteration)?
+              3. Sonst: Steigert sich etwas, steht sich etwas gegenüber, oder ist es eine Frage?
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Anapher und Alliteration verwechseln. Bei der **Anapher** wiederholen sich ganze **Wörter** am Anfang, bei
+              der **Alliteration** nur der erste **Laut** verschiedener Wörter.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Aufgabe“ kommt der nächste Satz.
+      - type: vue-component
+        id: figur-nennen
+        component: Stilfigur
+        props:
+          texte: { data: stilfigur-texte }
+        examples:
+          accepted: [{ seed: 1, answer: { figur: klimax } }]
+          rejected: [{ seed: 1, answer: { figur: anapher } }]
+      - type: single-choice
+        id: anlaut-oder-wort
+        text: "„Hoch über den Hügeln hängt heller Himmel.“ Welche Figur ist das?"
+        options:
+          - text: Anapher
+            correct: false
+            info: "Bei der Anapher stehen dieselben Wörter am Anfang von Satzteilen. Hier ist es ein einziger Satz."
+          - text: Alliteration
+            correct: true
+            info: "Hoch, Hügeln, hängt, heller, Himmel: derselbe Anlaut H bei verschiedenen Wörtern."
+          - text: Antithese
+            correct: false
+            info: "Hier stehen sich keine Gegensätze gegenüber."
+          - text: Klimax
+            correct: false
+            info: "Nichts wird von Wort zu Wort stärker."
+        explanation: Alliteration ist gleicher Anlaut, Anapher ist gleicher Wortanfang ganzer Satzteile.
+      - type: single-choice
+        id: klimax-oder-liste
+        text: Welcher Satz ist eine Klimax?
+        options:
+          - text: "Im Korb liegen Äpfel, Birnen, Pflaumen und ein paar Kirschen vom Baum."
+            correct: false
+            info: "Eine Aufzählung. Nichts wird stärker oder größer."
+          - text: Erst lächelte er, dann lachte er, schließlich brüllte er vor Lachen.
+            correct: true
+            info: "Lächeln, lachen, brüllen: Jeder Schritt ist stärker als der vorige."
+          - text: "Er lacht am Montag im Bus, am Mittwoch im Garten und am Freitag beim Essen."
+            correct: false
+            info: "Die Tage folgen aufeinander, aber nichts wird stärker."
+          - text: Lachen ist gesund, das weiß doch jeder.
+            correct: false
+            info: "Ein Satz mit einem Urteil, ohne Stufen."
+        explanation: Eine Klimax braucht Stufen, die immer stärker werden. Eine Aufzählung allein reicht nicht.
+      - type: matching
+        id: figur-zu-satz
+        text: Ordne jedem Satz seine Figur zu.
+        pairs:
+          - { left: "Kein Ende, kein Anfang, kein Weg.", right: Anapher }
+          - { left: "Ein Seufzer, ein Schluchzen, ein Schrei.", right: Klimax }
+          - { left: "Kalt das Haus, warm die Stimmen.", right: Antithese }
+          - { left: "Wann, wenn nicht jetzt?", right: rhetorische Frage }
+        distractors: [Alliteration]
+        explanation: "„Kein“ steht dreimal vorn, der Ton wird lauter, kalt und warm sind Gegensätze, und auf „Wann“ erwartet niemand eine Uhrzeit."

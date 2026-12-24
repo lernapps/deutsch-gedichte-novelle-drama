@@ -1,0 +1,25 @@
+# Hypothesen zu „Der Panther“ für „Hypothese prüfen“. Urteil je Beleg: stuetzt, widerspricht, nichts.
+- id: lebhaft
+  text: Im Panther steckt noch viel Kraft und Lebenslust.
+  belege:
+    - { beleg: blick-e, urteil: widerspricht, grund: "Frag dich: Wie schaut jemand, der voller Lebenslust ist?" }
+    - { beleg: kraft-e, urteil: stuetzt, grund: "Frag dich: Was sagt „Tanz von Kraft“ über die Bewegung?" }
+    - { beleg: wille-e, urteil: widerspricht, grund: "Frag dich: Was heißt „betäubt“?" }
+- id: taub
+  text: Die Gefangenschaft lässt die Welt für den Panther immer weiter verschwinden.
+  belege:
+    - { beleg: blick-e, urteil: stuetzt, grund: "Frag dich: Was hält der Blick noch fest?" }
+    - { beleg: kaefig-e, urteil: stuetzt, grund: "Frag dich: Was liegt für ihn hinter den Stäben?" }
+    - { beleg: takt-e, urteil: stuetzt, grund: "Frag dich: Was geschieht mit dem Bild, das eindringt?" }
+- id: tanz
+  text: Der Panther führt für die Besucher einen fröhlichen Tanz vor.
+  belege:
+    - { beleg: kaefig-e, urteil: nichts, grund: "Frag dich: Sagt dieser Vers etwas über Besucher oder Freude?" }
+    - { beleg: wille-e, urteil: widerspricht, grund: "Frag dich: Passt ein betäubter Wille zu Fröhlichkeit?" }
+    - { beleg: vorhang-e, urteil: nichts, grund: "Frag dich: Wer wird hier beschrieben, der Tanzende oder sein Auge?" }
+- id: wild
+  text: Der Panther bewegt sich wild und unberechenbar, wie in der Freiheit.
+  belege:
+    - { beleg: wille-e, urteil: widerspricht, grund: "Frag dich: Tobt jemand, dessen Wille betäubt ist?" }
+    - { beleg: kraft-e, urteil: widerspricht, grund: "Frag dich: Wie bewegt man sich „um eine Mitte“?" }
+    - { beleg: vorhang-e, urteil: nichts, grund: "Frag dich: Sagt dieser Vers etwas über seine Bewegung?" }

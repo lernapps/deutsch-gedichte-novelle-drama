@@ -1,0 +1,260 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Takt und Bild zur Deutung
+description: Mit Beobachtung, Beleg, Deutung und Hypothese zeigen, wie die Form die Aussage trägt.
+competencies: [gedicht-form-und-inhalt]
+scope: |
+  Eine Deutung beginnt mit einer Beobachtung an Form, Klang oder Bild, belegt sie mit Versangabe und sagt dann, was sie
+  bedeutet. Die Hypothese fasst das ganze Gedicht zusammen und wird an den Belegen geprüft.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist mehr wert?
+    blocks:
+      - type: single-choice
+        id: zwei-saetze
+        text: "Zwei Schüler schreiben über ein Gedicht. Welcher Satz zeigt, woher die Deutung kommt?"
+        options:
+          - text: "Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4)."
+            correct: false
+            info: "Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt."
+          - text: "Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist."
+            correct: true
+            info: "Beobachtung (Wiederholung), Beleg (V. 1, 3, 4) und Deutung (eng) stehen zusammen."
+          - text: "Das Gedicht ist gut, weil sich „vorübergehn“ und „keine Welt“ so schön reimen (V. 1, 4)."
+            correct: false
+            info: "Ein Urteil über die Qualität ist keine Deutung."
+        explanation: Eine Deutung braucht eine Beobachtung, die man am Text zeigen kann.
+  - type: section
+    id: regel
+    title: Die Deutungstreppe
+    blocks:
+      - type: text
+        text: |
+          Ich kann zeigen, wie die Form eines Gedichts seine Aussage trägt.
+
+          Du steigst vier Stufen: **Beobachtung** (Form, Klang oder Bild), **Beleg** (Zitat mit Vers, „V.“), **Deutung** (was
+          bedeutet es?), **Hypothese** (worum geht es im ganzen Gedicht?).
+
+          **Prüfen:** Widerspricht ein Vers deiner Hypothese, änderst du sie, oder du verwirfst sie, wenn nichts sie stützt.
+      - type: example
+        title: Eine Kette an zwei Versen
+        blocks:
+          - type: text
+            text: |
+              Verse: „Der Morgen kam, der Morgen ging, / und niemand kam.“
+
+              1. Beobachtung: „kam“ steht in beiden Versen.
+              2. Beleg: „und niemand kam“ (V. 2)
+              3. Deutung: Die Zeit vergeht, aber das Erwartete bleibt aus.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              **Wirkung ohne Beobachtung:** „Das klingt schön und spannend.“ Frag bei jeder Deutung: Woran im Text sehe
+              ich das?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Erst eine Kette, dann zwei. Tippe einen Baustein an, dann die Stufe.
+      - type: matching
+        id: stufen-zuordnen
+        text: "Sätze zu einem anderen Gedicht über den Herbst: Ordne jeden seiner Stufe zu."
+        pairs:
+          - { left: "Jeder Vers endet mit einem dunklen Vokal.", right: Beobachtung }
+          - { left: "„Und Blatt um Blatt sinkt nieder“ (V. 4)", right: Beleg }
+          - { left: "Das Sinken der Blätter zeigt, dass etwas zu Ende geht.", right: Deutung }
+          - { left: "Das Gedicht nimmt Abschied vom Sommer.", right: Hypothese }
+        distractors: [Inhaltsangabe]
+        explanation: "Sehen oder hören, zitieren, deuten, dann das Ganze erklären."
+      - type: single-choice
+        id: form-inhalt
+        text: "Die ersten beiden Strophen haben gleichmäßige Jamben und Kreuzreim. Zu welcher Hypothese passt diese Form?"
+        options:
+          - text: "Der Panther kreist immer gleich, ohne einen Ausweg."
+            correct: true
+            info: "Gleichmaß und Wiederkehr der Reime passen zum ewig gleichen Gang."
+          - text: "Der Panther springt wild und unberechenbar umher."
+            correct: false
+            info: "Wildes Springen passt nicht zu einem Takt, der sich nie ändert."
+          - text: "Der Panther träumt entspannt von seiner früheren Freiheit."
+            correct: false
+            info: "Von früher steht nichts da, und das Gleichmaß klingt nach Wiederholung, nicht nach Traum."
+          - text: "Der Panther bricht am Ende aus seinem Käfig aus."
+            correct: false
+            info: "Die Form bleibt bis zum letzten Vers streng, und am Ende erlischt etwas."
+        explanation: "Eine Form stützt eine Hypothese, wenn beide dasselbe zeigen. Gleichmaß kann Gleichförmigkeit tragen."
+      - type: vue-component
+        id: eine-kette
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 1
+          text: { file: der-panther }
+          credit: { file: der-panther, as: credit }
+          bausteine: { data: deutungen-panther }
+          texte: &treppe
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: "Was fällt an Form, Klang, Bild auf?" }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es im ganzen Gedicht? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Das Gedicht zum Nachlesen
+            zeilen: Gedicht mit Versnummern
+            zeilename: "Vers {zeile}"
+            zeileKurz: "V. {zeile}"
+            zeilenKurz: "V. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: "Erledige erst alles: jeden Baustein auf eine Stufe oder auf „passt nicht“ legen, fehlende Belege wählen oder die Belege beurteilen und entscheiden."
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "„{baustein}“ sagt, was etwas bedeutet. Als Beobachtung darf nur stehen, was man im Gedicht sieht oder hört."
+              obenBeobachtung: "„{baustein}“ beschreibt nur, was da ist. Das ist noch keine Deutung. Schau um Vers {zeile}."
+              belegVerlegt: "„{baustein}“ ist ein Zitat. Auf welche Stufe gehören Zitate?"
+              keinBeleg: "„{baustein}“ ist kein Zitat. Auf der Stufe Beleg stehen nur Wörter aus dem Gedicht mit Vers."
+              deutungTief: "„{baustein}“ sagt, was es bedeutet, und gehört höher als {stufe}."
+              hypotheseTief: "„{baustein}“ spricht über das ganze Gedicht. Das ist nicht nur eine Stelle."
+              zuHoch: "„{baustein}“ liegt auf {stufe} zu hoch. Spricht der Satz über das ganze Gedicht?"
+              passtDoch: "„{baustein}“ passt doch in die Treppe. Sieh dir Vers {zeile} an."
+              belegAnderes: "„{baustein}“ belegt etwas anderes, als du meinst. Lies den Vers noch einmal."
+              ohneGrundlage: "Lies „{baustein}“ und frag: Welcher Vers sagt das? Findest du keinen, gehört der Satz nicht auf {stufe}."
+              nacherzaehlung: "„{baustein}“ erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "„{baustein}“ greift nur eine Stelle heraus. Erklärt es auch die anderen Verse?"
+              wirkungOhne: "„{baustein}“ behauptet eine Wirkung, ohne zu sagen, woran man sie im Text sieht."
+              fehltBeleg: "Unter „{baustein}“ fehlt noch der passende Beleg."
+              paarFalsch: "Lies den gewählten Beleg zu „{baustein}“ noch einmal. Zeigt er das wirklich?"
+            hypotheseKopf: "Hypothese:"
+            urteile:
+              - { id: stuetzt, name: stützt }
+              - { id: widerspricht, name: widerspricht }
+              - { id: nichts, name: sagt nichts dazu }
+            entscheidungName: Was machst du mit der Hypothese?
+            entscheidungen:
+              - { id: halten, name: halten }
+              - { id: aendern, name: ändern }
+              - { id: verwerfen, name: verwerfen }
+            falschUrteil: "{zeile}: {grund}"
+            aendernOderVerwerfen: "Es gibt einen Widerspruch. Stützt trotzdem ein anderer Vers die Hypothese? Danach entscheidet sich: ändern oder verwerfen."
+            widerspruch: "{zeile} passt nicht zur Hypothese. Darfst du sie dann so lassen?"
+            unnoetig: "Kein Vers widerspricht. Musst du dann etwas ändern?"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                h-kraft: 4
+                kraft-d1: 3
+                fehl-eng: 0
+                kraft-e: 2
+                kraft-b: 1
+          rejected:
+            - seed: 1
+              answer:
+                h-kraft: 1
+                kraft-d1: 3
+                fehl-eng: 0
+                kraft-e: 2
+                kraft-b: 1
+      - type: vue-component
+        id: zwei-ketten
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: der-panther }
+          credit: { file: der-panther, as: credit }
+          bausteine: { data: deutungen-panther }
+          texte: *treppe
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                fehl-eng: 0
+                kraft-e: 2
+                h-gefangen: 4
+                kraft-b: 1
+                kraft-d1: 3
+                fehl-zoo: 0
+                kaefig-b: 1
+                kaefig-e: 2
+                kaefig-d1: 3
+                paar:kaefig-d1: kaefig-e
+                paar:kraft-d1: kraft-e
+          rejected:
+            - seed: 1
+              answer:
+                fehl-eng: 1
+                kraft-e: 2
+                h-gefangen: 4
+                kraft-b: 1
+                kraft-d1: 3
+                fehl-zoo: 0
+                kaefig-b: 1
+                kaefig-e: 2
+                kaefig-d1: 3
+                paar:kaefig-d1: kaefig-e
+                paar:kraft-d1: kraft-e
+      - type: text
+        text: Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
+      - type: vue-component
+        id: pruefen
+        component: Deutungstreppe
+        props:
+          modus: pruefen
+          stufen: 4
+          text: { file: der-panther }
+          credit: { file: der-panther, as: credit }
+          bausteine: { data: deutungen-panther }
+          hypothesen: { data: hypothesen-panther }
+          texte: *treppe
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    urteile: { wille-e: widerspricht, blick-e: widerspricht, kraft-e: stuetzt },
+                    entscheidung: aendern,
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  { urteile: { wille-e: widerspricht, blick-e: widerspricht, kraft-e: stuetzt }, entscheidung: halten },
+              },
+            ]
+      - type: open-task
+        id: eigene-kette
+        task: |
+          Schreib zur zweiten Strophe von „Der Panther“ eine eigene Kette: eine Beobachtung an Form, Klang oder Bild,
+          den Beleg mit Vers und deine Deutung.
+        points:
+          - {
+              text: "Die Beobachtung benennt etwas, das man im Gedicht sieht oder hört.",
+              source: /gedicht/treppe/#regel,
+            }
+          - { text: "Der Beleg ist ein wörtliches Zitat mit Versnummer.", source: /gedicht/treppe/#regel }
+          - {
+              text: "Die Deutung sagt, was die Beobachtung bedeutet, und erzählt nicht nach.",
+              source: /gedicht/treppe/#regel,
+            }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          **Beobachtung:** In der zweiten Strophe häufen sich Wörter für weiche, kreisende Bewegung.
+          **Beleg:** „Der weiche Gang geschmeidig starker Schritte“ (V. 5) und „im allerkleinsten Kreise“ (V. 6).
+          **Deutung:** Der Panther hat noch Kraft, aber sie findet nur Platz zum Kreisen, weil der Käfig so eng ist.

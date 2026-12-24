@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fünf Teile auf der Kurve
+description: Die fünf Teile eines geschlossenen Dramas und das retardierende Moment erkennen.
+competencies: [geschlossenes-drama]
+scope: |
+  Ein geschlossenes Drama hat oft fünf Teile: Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit
+  retardierendem Moment, Katastrophe. Das retardierende Moment zögert das Ende hinaus.
+blocks:
+  - type: section
+    id: einstieg
+    title: Spannung, die noch einmal hofft
+    blocks:
+      - type: single-choice
+        id: hoffnung
+        text: "In einem Film ist kurz vor dem Ende alles verloren. Dann taucht eine Chance auf, und man hofft noch einmal. Wozu dient das?"
+        options:
+          - text: "Es löst den Konflikt endgültig auf und nimmt dem Ende jede Spannung."
+            correct: false
+            info: "Danach geht es weiter."
+          - text: Es zögert das Ende hinaus und erhöht die Spannung.
+            correct: true
+            info: "Die Hoffnung macht das Ende nachher umso schärfer."
+          - text: "Es stellt noch einmal vor, wer die Figuren sind."
+            correct: false
+            info: "Das geschieht am Anfang."
+        explanation: Eine letzte Hoffnung verzögert den Ausgang. Im Drama heißt das retardierendes Moment.
+  - type: section
+    id: regel
+    title: Die fünf Teile
+    blocks:
+      - type: text
+        text: |
+          Ich kann die fünf Teile eines geschlossenen Dramas benennen und das retardierende Moment erkennen.
+          „Geschlossen“ heißt: eine Handlung, die auf ein Ende zuläuft.
+      - type: table
+        caption: Die fünf Teile eines geschlossenen Dramas.
+        header: [Teil, Was geschieht]
+        rows:
+          - ["1 **Exposition**", "Figuren und Lage werden vorgestellt."]
+          - ["2 **Steigende Handlung**", "Der Konflikt wird größer."]
+          - ["3 **Höhepunkt**", "Die Handlung wendet sich."]
+          - ["4 **Fallende Handlung**", "Die Folgen laufen ab. Mit **retardierendem Moment**: kurze Hoffnung."]
+          - ["5 **Katastrophe**", "Das Ende, meist unglücklich."]
+      - type: example
+        title: Höhepunkt oder retardierendes Moment?
+        blocks:
+          - type: text
+            text: |
+              **Höhepunkt:** Er **wendet** die Handlung. Danach läuft alles anders.
+
+              **Retardierendes Moment:** Es **verzögert** nur. Die Richtung bleibt, das Ende kommt trotzdem.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: Die letzte Hoffnung für einen zweiten Höhepunkt halten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: exposition-wozu
+        text: Wozu braucht ein Drama die Exposition?
+        options:
+          - text: Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird.
+            correct: true
+            info: "Ohne Vorwissen über Figuren und Lage kann man den Konflikt nicht einordnen."
+          - text: "Damit das Publikum schon am Anfang genau weiß, wie das ganze Stück ausgehen wird."
+            correct: false
+            info: "Vom Ende ist am Anfang noch nichts bekannt."
+          - text: "Damit die größte Spannung gleich zu Beginn erreicht wird."
+            correct: false
+            info: "Die Spannung steigt erst danach."
+          - text: "Damit sich die Handlung vor dem Ende noch einmal verzögert."
+            correct: false
+            info: "Das tut das retardierende Moment, nicht die Exposition."
+        explanation: Die Exposition legt den Grund für alles, was folgt.
+      - type: matching
+        id: teile-zuordnen
+        text: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander.
+        pairs:
+          - {
+              left: "Ein Brief verspricht Rettung: Die Liebenden könnten doch noch fliehen.",
+              right: Retardierendes Moment,
+            }
+          - { left: "Auf dem Marktplatz tötet der Sohn einen Vetter seiner Geliebten.", right: Höhepunkt }
+          - { left: "Zwei Diener reden über den alten Streit ihrer Herren.", right: Exposition }
+          - { left: "Der Brief kommt nicht an, beide sterben.", right: Katastrophe }
+          - {
+              left: "Ein Sohn und die Tochter des Feindes verlieben sich und treffen sich heimlich.",
+              right: Steigende Handlung,
+            }
+          - {
+              left: "Der Sohn wird verbannt, die Eltern wollen die Tochter anders verheiraten.",
+              right: Fallende Handlung,
+            }
+        distractors: [Rahmenhandlung]
+        explanation: "Die Teile folgen aufeinander. Das retardierende Moment liegt in der fallenden Handlung."
+      - type: text
+        text: Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
+      - type: vue-component
+        id: kurve-buehne
+        component: Erzaehlkurve
+        props:
+          modus: legen
+          geschichten: { data: erzaehlkurve-drama }
+          auswahl: schuelerbuehne
+          texte: &kurve
+            aufgabe: "Lege die Szenen aus „{titel}“ auf die Kurve. Markiere dann das retardierende Moment."
+            zonen:
+              - { id: einleitung, name: Exposition, frage: Wer und was wird vorgestellt? }
+              - { id: spannungsaufbau, name: Steigende Handlung, frage: Wo wird der Konflikt größer? }
+              - { id: hoehepunkt, name: Höhepunkt, frage: Wo wendet sich die Handlung? }
+              - { id: fallend, name: Fallende Handlung, frage: Welche Folgen laufen ab? }
+              - { id: schluss, name: Katastrophe, frage: Wie endet es? }
+            vorrat: Szenen
+            zone: "Teil {n}, {zone}, {anzahl} Szenen"
+            platz: "Platz {platz} von {von}"
+            hoch: hoch
+            runter: runter
+            leer: noch leer
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Szenen."
+            falschZone: "„{abschnitt}“ passt nicht zu „{gewaehlt}“. {grund}"
+            falschFolge: "Die Reihenfolge stimmt noch nicht. Schau auf „{abschnitt}“. {grund}"
+            leereZone: "Bei {zone} fehlt noch eine Szene. {frage}"
+            einHoehepunkt: Genau eine Szene gehört zum Höhepunkt.
+            unbeantwortet: Lege zuerst alle Szenen und markiere das retardierende Moment.
+            retardKnopf: retardierendes Moment
+            falschRetard: "„{abschnitt}“ ist nicht das retardierende Moment. Frag dich: Gibt diese Szene noch einmal Hoffnung auf einen anderen Ausgang?"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                zonen:
+                  e: einleitung
+                  s1: spannungsaufbau
+                  s2: spannungsaufbau
+                  h: hoehepunkt
+                  f1: fallend
+                  f2: fallend
+                  z: schluss
+                folge:
+                  - s1
+                  - s2
+                retardierend: f2
+          rejected:
+            - seed: 1
+              answer:
+                zonen:
+                  e: einleitung
+                  s1: spannungsaufbau
+                  s2: schluss
+                  h: hoehepunkt
+                  f1: fallend
+                  f2: fallend
+                  z: schluss
+                folge:
+                  - s1
+                retardierend: f2
+      - type: single-choice
+        id: retard-oder-hoehepunkt
+        text: "Kurz vor dem Ende erfährt die Figur: Es gäbe noch einen Ausweg. Sie greift nicht danach. Was ist das?"
+        options:
+          - text: "Der Höhepunkt der Handlung"
+            correct: false
+            info: "Der Höhepunkt wendet die Handlung. Hier bleibt die Richtung gleich."
+          - text: Das retardierende Moment
+            correct: true
+            info: "Eine kurze Hoffnung, die nur verzögert."
+          - text: "Die Exposition am Anfang"
+            correct: false
+            info: "Sie steht am Anfang."
+          - text: "Die Katastrophe am Ende"
+            correct: false
+            info: "Die kommt erst danach."
+        explanation: Verzögert es, ohne die Richtung zu ändern, ist es das retardierende Moment.

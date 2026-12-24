@@ -1,0 +1,91 @@
+# Sätze: Ist das Ding wirklich da (Symbol) oder nur ein Bild (Metapher)? Alle Sätze sind für die App erfunden.
+- id: bild
+  auftrag: "Bei jedem Satz geht es um etwas, das mehr bedeutet als das Wort. Frag dich: Ist das Ding in der Szene wirklich da?"
+  faecher:
+    - { id: symbol, name: Symbol }
+    - { id: metapher, name: Metapher }
+  karten:
+    - {
+        id: taube,
+        fach: symbol,
+        text: "Nach dem Streit lassen die beiden eine weiße Taube fliegen.",
+        hinweis: "Gibt es die Taube in der Szene wirklich?",
+      }
+    - {
+        id: tor,
+        fach: symbol,
+        text: "Er steht vor dem Gartentor seiner Kindheit. Es ist verschlossen, und er hat keinen Schlüssel mehr.",
+        hinweis: "Steht er wirklich vor einem Tor?",
+      }
+    - {
+        id: ring,
+        fach: symbol,
+        text: "Am Abend zieht sie den Ring ab und legt ihn in die Schublade.",
+        hinweis: "Hält sie wirklich einen Gegenstand in der Hand?",
+      }
+    - {
+        id: kerze,
+        fach: symbol,
+        text: "Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist.",
+        hinweis: "Brennt da wirklich eine Kerze?",
+      }
+    - { id: fuchs, fach: metapher, text: "Mein Onkel ist ein alter Fuchs.", hinweis: "Sitzt da wirklich ein Tier?" }
+    - {
+        id: mauer,
+        fach: metapher,
+        text: "Zwischen uns steht eine Mauer.",
+        hinweis: "Hat jemand wirklich Steine aufgeschichtet?",
+      }
+    - { id: meer, fach: metapher, text: "Die Stadt war ein Meer aus Lichtern.", hinweis: "Ist dort Wasser?" }
+    - {
+        id: tuer,
+        fach: metapher,
+        text: "Mit dem Zeugnis öffnet sich für sie eine neue Tür.",
+        hinweis: "Geht da wirklich eine Tür auf?",
+        grenzfall: "Hier ist keine Tür da: „Tür“ steht für eine neue Möglichkeit. In „Er steht vor dem Gartentor“ steht er wirklich davor.",
+      }
+    - {
+        id: blume,
+        fach: symbol,
+        text: "Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose.",
+        hinweis: "Liegt da wirklich etwas?",
+        grenzfall: "Die Rose liegt wirklich da und bedeutet zugleich die Erinnerung: ein Symbol.",
+      }
+    - { id: foto, fach: symbol, text: "Er zerreißt das Foto.", hinweis: "Hält er wirklich etwas in der Hand?" }
+    - {
+        id: schluessel,
+        fach: symbol,
+        text: "Sie gibt den Schlüssel zurück.",
+        hinweis: "Gibt es den Schlüssel in der Szene?",
+      }
+    - { id: kranz, fach: symbol, text: "Vor der Tür hängt ein welker Kranz.", hinweis: "Hängt dort wirklich etwas?" }
+    - {
+        id: licht,
+        fach: symbol,
+        text: "Als der Streit endet, geht er ans Fenster und zieht die Vorhänge auf.",
+        hinweis: "Zieht er wirklich Vorhänge auf?",
+      }
+    - {
+        id: stein,
+        fach: metapher,
+        text: "Als sie den Brief las, fiel ihr ein großer Stein vom Herzen.",
+        hinweis: "Liegt wirklich ein Stein herum?",
+      }
+    - {
+        id: faden,
+        fach: metapher,
+        text: "Mitten in seiner langen Rede vor der Klasse verlor er plötzlich den Faden.",
+        hinweis: "Hatte er wirklich einen Faden in der Hand?",
+      }
+    - {
+        id: welle,
+        fach: metapher,
+        text: "Nach dem Konzert rollte eine Welle von Begeisterung durch den ganzen Saal.",
+        hinweis: "Ist dort Wasser?",
+      }
+    - {
+        id: eis,
+        fach: metapher,
+        text: "Erst beim gemeinsamen Kochen am Abend brach zwischen den beiden das Eis.",
+        hinweis: "Lag in der Küche wirklich Eis?",
+      }

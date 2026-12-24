@@ -1,0 +1,268 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Beziehung der Figuren
+description: Beobachtungen zur Beziehung sammeln und auf der Deutungstreppe zu einer Aussage machen.
+competencies: [dialog-analysieren]
+scope: |
+  Zur Beziehung sammelt man Beobachtungen: Redeanteil, Unterbrechungen, Themenwahl, Anrede. Auf der Deutungstreppe
+  wird daraus eine belegte Aussage.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer führt das Gespräch?
+    blocks:
+      - type: single-choice
+        id: fuehren
+        text: "In einem Gespräch wählt nur eine Person das Thema, die andere antwortet. Was zeigt das?"
+        options:
+          - text: Die erste Person lenkt das Gespräch, zumindest am Anfang.
+            correct: true
+            info: "Wer das Thema setzt, führt."
+          - text: "Beide sind gleich beteiligt, weil auch Antworten zum Gespräch gehören."
+            correct: false
+            info: "Nur eine Person bestimmt, worüber man redet."
+          - text: "Die zweite Person ist stärker, weil sie nichts von sich preisgibt."
+            correct: false
+            info: "Das lässt sich aus dem Thema allein nicht ablesen."
+        explanation: Wer das Thema bestimmt, ist ein erster Hinweis auf das Kräfteverhältnis.
+  - type: section
+    id: regel
+    title: Die vier Fragen
+    blocks:
+      - type: text
+        text: |
+          Ich kann die Beziehung zweier Figuren an ihrem Gespräch belegen.
+
+          Frag: **Wer redet mehr? Wer unterbricht? Wer bestimmt das Thema? Siezen oder duzen sie sich?**
+
+          Dann steig die Treppe hoch: Beobachtung, Beleg, Deutung, Hypothese.
+      - type: example
+        title: Unterbrechen erkennen
+        blocks:
+          - type: text
+            text: |
+              Endet ein Satz mit einem Gedankenstrich und spricht sofort jemand anderes weiter, wurde er **unterbrochen**.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: beobachten
+        component: MarkingExercise
+        props:
+          text: { file: marinelli-appiani }
+          credit: { file: marinelli-appiani, as: credit }
+          tasks:
+            - task: "Marinelli wird zweimal unterbrochen. Markiere an beiden Stellen die Wörter, nach denen Appiani ihm ins Wort fällt."
+              category: Unterbrechen
+              passages: ["in mir verkennen will", "der Befehl des Herrn"]
+            - task: "Appiani nennt seine Hochzeit. Markiere in diesem Satz die Wörter, die zeigen, dass er Marinelli siezt."
+              category: Anrede
+              passages: ["Sehen Sie"]
+              share: 0.5
+        examples:
+          accepted: [{ seed: 1, answer: [{ quote: "in mir verkennen will" }, { quote: "der Befehl des Herrn" }] }]
+          rejected: [{ seed: 1, answer: [{ quote: "Nun, mein Herr" }] }]
+      - type: single-choice
+        id: redeanteil
+        text: "Am Anfang (bis Zeile 6) redet Marinelli lang, Appiani kurz. Was zeigt das am ehesten?"
+        options:
+          - text: "Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache."
+            correct: true
+            info: "„Ohne weitere Vorrede“ bestätigt es."
+          - text: "Appiani ist eingeschüchtert und traut sich nicht, viel zu sagen."
+            correct: false
+            info: "Seine Sätze sind knapp, aber bestimmt: „wenn ich bitten darf“."
+          - text: "Marinelli ist der Freund, dem Appiani gern zuhört."
+            correct: false
+            info: "Appiani drängt: „Ohne weitere Vorrede“. So redet man nicht mit einem Freund."
+          - text: "Appiani interessiert sich nicht für den Prinzen."
+            correct: false
+            info: "Er fragt sofort, was zu seinem Befehle sei."
+        explanation: "Der Redeanteil allein sagt wenig. Erst mit dem Ton wird er ein Beleg."
+      - type: single-choice
+        id: themenwechsel
+        text: "Marinelli beruft sich auf den „Befehl des Herrn“. Appiani greift die Worte auf: „Der Befehl des Herrn? – des Herrn?“ Was geschieht mit dem Thema?"
+        options:
+          - text: "Appiani übernimmt das Gespräch: Jetzt geht es um seine Freiheit."
+            correct: true
+            info: "Er macht aus dem Befehl die Frage, wem er überhaupt gehorchen muss."
+          - text: "Marinelli behält die Führung, Appiani stimmt ihm zu."
+            correct: false
+            info: "Die Nachfrage ist keine Zustimmung. Danach folgt Widerspruch."
+          - text: "Das Gespräch springt zu etwas ganz anderem."
+            correct: false
+            info: "Appiani bleibt beim Wort „Herr“, deutet es aber anders."
+          - text: "Appiani fragt, weil er das Wort nicht verstanden hat."
+            correct: false
+            info: "Er wiederholt es spöttisch und erklärt dann selbst seine Haltung."
+        explanation: "Wer ein Wort des anderen aufgreift und umdeutet, übernimmt das Thema."
+      - type: vue-component
+        id: konstellation
+        component: Figurenkonstellation
+        props:
+          bilder: { data: konstellation-emilia }
+          auswahl: emilia-szene
+          arten: { data: konstellation-arten }
+          texte:
+            figurA: Figur
+            figurB: andere Figur
+            art: Beziehung
+            richtung: Richtung
+            waehlen: bitte wählen
+            setzen: setzen
+            entfernen: entfernen
+            liste: Gesetzte Beziehungen
+            leer: Noch nichts gesetzt.
+            gesetzt: "Gesetzt: {pfeil}"
+            entfernt: "Entfernt: {pfeil}"
+            schaubild: "Schaubild: {titel}"
+            textZeigen: Text zeigen
+            zeilename: "Zeile {zeile}"
+            falschArt: "Zwischen {a} und {b} stimmt die Art noch nicht. Denk an die Vorgeschichte und an die Szene."
+            falschRichtung: "Die Richtung zwischen {a} und {b} stimmt nicht."
+            zuviel: "Zwischen {a} und {b} zeigt der Text keine solche Beziehung."
+            fehlt: "Zwischen {a} und {b} fehlt noch eine Beziehung."
+            gleich: "{a} und {b}: Hier hat sich etwas geändert."
+            unbeantwortet: Setze zuerst mindestens eine Beziehung.
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "emilia-szene":
+                      [
+                        { "von": "marinelli", "zu": "prinz", "art": "abhaengig" },
+                        { "von": "appiani", "zu": "marinelli", "art": "verfeindet" },
+                        { "von": "appiani", "zu": "emilia", "art": "verliebt" },
+                        { "von": "prinz", "zu": "emilia", "art": "verliebt" },
+                      ],
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "emilia-szene":
+                      [
+                        { "von": "marinelli", "zu": "prinz", "art": "verwandt" },
+                        { "von": "appiani", "zu": "marinelli", "art": "verfeindet" },
+                        { "von": "appiani", "zu": "emilia", "art": "verliebt" },
+                        { "von": "prinz", "zu": "emilia", "art": "verliebt" },
+                      ],
+                  },
+              },
+            ]
+      - type: vue-component
+        id: treppe-szene
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: marinelli-appiani }
+          credit: { file: marinelli-appiani, as: credit }
+          bausteine: { data: deutungen-dialog }
+          texte:
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: "Was fällt am Reden und an der Anrede auf?" }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es in der ganzen Szene? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Die Szene zum Nachlesen
+            zeilen: Szene mit Zeilennummern
+            zeilename: "Zeile {zeile}"
+            zeileKurz: "Z. {zeile}"
+            zeilenKurz: "Z. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt ein Beleg zu einer Deutung, wähle ihn aus.
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "„{baustein}“ sagt, was etwas bedeutet. Als Beobachtung darf nur stehen, was man in der Szene sieht oder hört."
+              obenBeobachtung: "„{baustein}“ beschreibt nur, was da ist. Das ist noch keine Deutung. Schau um Zeile {zeile}."
+              belegVerlegt: "„{baustein}“ ist ein Zitat. Auf welche Stufe gehören Zitate?"
+              keinBeleg: "„{baustein}“ ist kein Zitat. Auf der Stufe Beleg stehen nur Wörter aus der Szene mit Zeile."
+              deutungTief: "„{baustein}“ sagt, was es bedeutet, und gehört höher als {stufe}."
+              hypotheseTief: "„{baustein}“ spricht über die ganze Szene. Das ist nicht nur eine Stelle."
+              zuHoch: "„{baustein}“ liegt auf {stufe} zu hoch. Spricht der Satz über die ganze Szene?"
+              passtDoch: "„{baustein}“ passt doch in die Treppe. Sieh dir Zeile {zeile} an."
+              belegAnderes: "„{baustein}“ belegt etwas anderes, als du meinst. Lies die Zeile noch einmal."
+              ohneGrundlage: "Lies „{baustein}“ und frag: Welche Zeile sagt das? Findest du keinen, gehört der Satz nicht auf {stufe}."
+              nacherzaehlung: "„{baustein}“ erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "„{baustein}“ greift nur eine Stelle heraus. Erklärt es auch die anderen Zeilen?"
+              wirkungOhne: "„{baustein}“ behauptet eine Wirkung, ohne zu sagen, woran man sie im Text sieht."
+              fehltBeleg: "Unter „{baustein}“ fehlt noch der passende Beleg."
+              paarFalsch: "Lies den gewählten Beleg zu „{baustein}“ noch einmal. Zeigt er das wirklich?"
+            hypotheseKopf: "Hypothese:"
+            urteile:
+              - { id: stuetzt, name: stützt }
+              - { id: widerspricht, name: widerspricht }
+              - { id: nichts, name: sagt nichts dazu }
+            entscheidungName: Was machst du mit der Hypothese?
+            entscheidungen:
+              - { id: halten, name: halten }
+              - { id: aendern, name: ändern }
+              - { id: verwerfen, name: verwerfen }
+            falschUrteil: "{zeile}: {grund}"
+            aendernOderVerwerfen: "Es gibt einen Widerspruch. Stützt trotzdem eine andere Zeile die Hypothese? Danach entscheidet sich: ändern oder verwerfen."
+            widerspruch: "{zeile} passt nicht zur Hypothese. Darfst du sie dann so lassen?"
+            unnoetig: "Keine Zeile widerspricht. Musst du dann etwas ändern?"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                fehl-ehre: 0
+                bruch-e: 2
+                h-macht: 4
+                bruch-d1: 3
+                ton-d1: 3
+                ton-b: 1
+                ton-e: 2
+                bruch-b: 1
+                paar:ton-d1: ton-e
+                paar:bruch-d1: bruch-e
+          rejected:
+            - seed: 1
+              answer:
+                fehl-ehre: 1
+                bruch-e: 2
+                h-macht: 4
+                bruch-d1: 3
+                ton-d1: 3
+                ton-b: 1
+                ton-e: 2
+                bruch-b: 1
+                paar:ton-d1: ton-e
+                paar:bruch-d1: bruch-e
+      - type: open-task
+        id: beziehung-beschreiben
+        task: |
+          Beschreibe in vier bis sechs Sätzen die Beziehung von Marinelli und Appiani in dieser Szene. Nutze zwei
+          Beobachtungen (Redeanteil, Unterbrechen, Thema, Anrede) und zitiere dazu.
+        points:
+          - { text: "Du nennst zwei Beobachtungen zum Gespräch.", source: /dialog/beziehung/#regel }
+          - { text: "Jede Beobachtung hat ein wörtliches Zitat.", source: /dialog/beziehung/#regel }
+          - { text: "Du sagst, was die Beobachtungen über die Beziehung zeigen.", source: /dialog/beziehung/#regel }
+          - {
+              text: "Du beschreibst, was sich im Lauf des Gesprächs ändert.",
+              source: /dialog/verlauf-und-absicht/#regel,
+            }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          Am Anfang führt **Marinelli** das Gespräch: Er bringt den Auftrag und redet in langen, geschmückten Sätzen
+          („Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn“). Appiani antwortet knapp und
+          misstrauisch („Ohne weitere Vorrede“). Als Marinelli auf den Befehl des Prinzen verweist, **unterbricht**
+          Appiani ihn und verteidigt seine Freiheit. Am Ende nennt er ihn „Affe“, und die Höflichkeit bricht. Die
+          Beziehung ist ein Machtkampf unter höflichen Formen.

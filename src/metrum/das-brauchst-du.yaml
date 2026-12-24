@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung von Vers, Strophe und Reim.
+recap: deutsch/vers-strophe-reim
+recapTitles: { deutsch/vers-strophe-reim: "Vers, Strophe, Reim" }
+scope: |
+  Wiederholung: Vers, Strophe und Reim.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann Vers, Strophe und Reim erkennen.
+
+      - Ein **Vers** ist eine Zeile eines Gedichts.
+      - Eine **Strophe** ist ein Block von Versen. Zwischen zwei Strophen steht eine Leerzeile.
+      - Ein **Reim** verbindet Verse, deren Enden gleich klingen.
+
+      In diesem Kapitel schaust du in einen einzelnen Vers hinein: Er hat einen Takt.

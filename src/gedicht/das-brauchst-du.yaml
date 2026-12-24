@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung zum lyrischen Ich.
+recap: deutsch/lyrisches-ich
+recapTitles: { deutsch/lyrisches-ich: Lyrisches Ich }
+scope: |
+  Wiederholung: das lyrische Ich.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann das lyrische Ich vom Dichter unterscheiden.
+
+      - Das **lyrische Ich** ist die Stimme, die im Gedicht spricht.
+      - Es ist **nicht** der Dichter. Schreibe: „Das lyrische Ich sieht …“, nicht „Rilke sieht …“.
+      - Manchmal spricht niemand als „Ich“. Dann beschreibst du, wie das Gedicht schaut.

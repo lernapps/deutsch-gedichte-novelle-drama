@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/texte-medien
+title: Gedichte, Novelle, Drama
+intro: |
+  Wie ist ein Gedicht, eine Novelle oder ein Drama gebaut, und was bewirkt der Bau? Du hörst den Takt eines Verses,
+  findest Bilder und Figuren der Sprache, steigst die Deutungstreppe hinauf und siehst, wie ein Drama in fünf Akten
+  seinem Ende zusteuert.
+languages: [de]
+chapters: [metrum, bilder, gedicht, novelle, drama, dialog]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: Matthias Claudius, „Abendlied“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Abendlied_(Matthias_Claudius)
+  - title: Joseph von Eichendorff, „Mondnacht“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Mondnacht
+  - title: Friedrich Schiller, „Würde der Frauen“ (Wikisource)
+    url: https://de.wikisource.org/wiki/W%C3%BCrde_der_Frauen
+  - title: Friedrich Schiller, „An die Freude“ (Zeno.org)
+    url: http://www.zeno.org/Literatur/M/Schiller,+Friedrich/Gedichte/Gedichte+(1776-1788)/An+die+Freude
+  - title: Friedrich Schiller, „Der Taucher“ (Zeno.org)
+    url: http://www.zeno.org/Literatur/M/Schiller,+Friedrich/Gedichte/Gedichte+(1789-1805)/Der+Taucher
+  - title: Rainer Maria Rilke, „Der Panther“, Neue Gedichte 1907 (Wikisource)
+    url: https://de.wikisource.org/wiki/Der_Panther
+  - title: Conrad Ferdinand Meyer, „Zwei Segel“, Gedichte 1882 (Wikisource)
+    url: https://de.wikisource.org/wiki/Zwei_Segel
+  - title: Theodor Storm, „Die Stadt“, Gedichte 1889 (Wikisource)
+    url: https://de.wikisource.org/wiki/Die_Stadt_(Storm)
+  - title: Alfred Wolfenstein, „Städter“, Die gottlosen Jahre 1914 (Scan bei archive.org)
+    url: https://archive.org/details/3322503
+  - title: Gottfried Keller, „Kleider machen Leute“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Kleider_machen_Leute
+  - title: Theodor Storm, „Der Schimmelreiter“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Der_Schimmelreiter
+  - title: Gotthold Ephraim Lessing, „Emilia Galotti“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Emilia_Galotti
+scope:
+  text: |
+    Die App erklärt den Bau von Gedichten, Novellen und geschlossenen Dramen und wie die Form die Aussage trägt.
+    Alle Lesetexte sind gemeinfrei, die Übungssätze sind für die App geschrieben.
+  out:
+    - Vers, Strophe, Reim, Vergleich und Metapher (nur wiederholt)
+    - lyrisches Ich, Motive, Kurzgeschichte (nur wiederholt)
+    - Reden und Werbung
+    - Deuten von Erzähltexten und die schriftliche Interpretation

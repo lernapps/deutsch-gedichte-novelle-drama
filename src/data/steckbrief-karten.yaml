@@ -1,0 +1,250 @@
+# Karten zu den Steckbriefen.
+- {
+    "id": "k-begebenheit",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Im Mittelpunkt steht etwas Unerhörtes, noch nie Dagewesenes.",
+    "unterschied": "Ist das Ereignis alltäglich oder außergewöhnlich?",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "begebenheit", "grund": "„Unerhört“ heißt: außergewöhnlich." }],
+  }
+- {
+    "id": "k-rahmen",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Eine Erzählung rahmt eine zweite Geschichte ein.",
+    "unterschied": "Beginnt die Gattung sofort, oder erzählt erst jemand, wie er an die Geschichte kam?",
+    "zeigt":
+      [
+        {
+          "gattung": "novelle",
+          "merkmal": "rahmen",
+          "grund": "Rahmen und Binnenhandlung sind typisch für viele Novellen.",
+        },
+      ],
+  }
+- {
+    "id": "k-dingsymbol",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Alles ist straff auf ein einziges Ereignis hin gebaut, das alles verändert.",
+    "unterschied": "Läuft alles auf ein großes Ereignis zu?",
+    "zeigt":
+      [
+        {
+          "gattung": "novelle",
+          "merkmal": "aufbau",
+          "grund": "„Straff auf ein Ereignis hin“ ist der Bau der Novelle.",
+        },
+      ],
+  }
+- {
+    "id": "k-offen",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Das Ende bleibt offen und wird nicht erklärt.",
+    "unterschied": "Wird am Ende alles geklärt?",
+    "zeigt":
+      [
+        {
+          "gattung": "kurzgeschichte",
+          "merkmal": "anfang",
+          "grund": "Das offene Ende ist typisch für die Kurzgeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "k-alltag",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Ein kurzer Ausschnitt aus dem Alltag wird gezeigt.",
+    "unterschied": "Wie ungewöhnlich ist, was geschieht?",
+    "zeigt":
+      [{ "gattung": "kurzgeschichte", "merkmal": "ausschnitt", "grund": "Der „Ausschnitt“ passt zur Kurzgeschichte." }],
+  }
+- {
+    "id": "k-sofort",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Die Geschichte beginnt ohne Einleitung mitten im Geschehen.",
+    "unterschied": "Wird zuerst vorgestellt, oder geht es sofort los?",
+    "zeigt": [{ "gattung": "kurzgeschichte", "merkmal": "anfang", "grund": "Der plötzliche Anfang ist typisch." }],
+  }
+- {
+    "id": "k-wende",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Die Handlung nimmt an einer Stelle eine deutliche Wende.",
+    "unterschied": "Frag bei beiden Gattungen: Kann die Handlung kippen?",
+    "zeigt":
+      [
+        { "gattung": "novelle", "merkmal": "wendepunkt", "grund": "Eine „Wende“ gehört zur Novelle." },
+        {
+          "gattung": "kurzgeschichte",
+          "merkmal": "wendepunkt",
+          "grund": "Eine „Wende“ gibt es oft auch in der Kurzgeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "k-figuren",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Es wird von wenigen Figuren erzählt.",
+    "unterschied": "Braucht eine der Gattungen viele Figuren?",
+    "zeigt":
+      [
+        { "gattung": "novelle", "merkmal": "aufbau", "grund": "Der straffe Bau braucht wenige Figuren." },
+        { "gattung": "kurzgeschichte", "merkmal": "ausschnitt", "grund": "Ein Ausschnitt zeigt wenige Figuren." },
+      ],
+  }
+- {
+    "id": "k-lesen",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Man kann die Geschichte in einem Zug lesen, meist in wenigen Minuten.",
+    "unterschied": "Wie lang ist die Geschichte im Vergleich?",
+    "zeigt":
+      [{ "gattung": "kurzgeschichte", "merkmal": "umfang", "grund": "Kürze ist ein Merkmal der Kurzgeschichte." }],
+  }
+- {
+    "id": "d-akte",
+    "eigen": true,
+    "text": "Nach dem Zusammenstoß zwischen Marinelli und Appiani fällt der Vorhang, dann beginnt der dritte von fünf Teilen.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "akte", "grund": "„Fünf Teile“ sind fünf Akte." }],
+  }
+- {
+    "id": "d-handlung",
+    "eigen": true,
+    "text": "Alles dreht sich um Emilia und den Prinzen; eine zweite Geschichte daneben gibt es nicht.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "handlung", "grund": "„Keine zweite Geschichte“: eine Handlung." }],
+  }
+- {
+    "id": "d-orte",
+    "eigen": true,
+    "text": "Man sieht nur das Kabinett des Prinzen, das Haus der Galottis und ein Lustschloss.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "orte", "grund": "Nur wenige „Orte“." }],
+  }
+- {
+    "id": "d-zeit",
+    "eigen": true,
+    "text": "Am Morgen hört der Prinz von der Hochzeit, noch am selben Tag endet das Stück.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "zeit", "grund": "„Noch am selben Tag“: kurze Zeit." }],
+  }
+- {
+    "id": "d-sprache",
+    "eigen": true,
+    "text": "Appiani sagt: ‚So thut es mir leid, daß ich die Ehre … verbitten muß.‘",
+    "zeigt": [{ "gattung": "drama", "merkmal": "sprache", "grund": "„Verbitten“: gehobene Sprache." }],
+  }
+- {
+    "id": "k-graf",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher.",
+    "unterschied": "Kommt so etwas jeden Tag vor?",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "begebenheit", "grund": "Ein solcher Fall ist „unerhört“." }],
+  }
+- {
+    "id": "k-gast",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Ein Reisender kommt in ein Wirtshaus und lässt sich eine alte Geschichte erzählen.",
+    "unterschied": "Wer erzählt hier wem?",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "rahmen", "grund": "„Erzählen“ in der Erzählung: ein Rahmen." }],
+  }
+- {
+    "id": "k-spuelen",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Zwei Geschwister spülen schweigend ab. Ob sie sich versöhnen, erfährt man nicht.",
+    "unterschied": "Was bleibt am Ende offen?",
+    "zeigt": [{ "gattung": "kurzgeschichte", "merkmal": "anfang", "grund": "„Erfährt man nicht“: offenes Ende." }],
+  }
+- {
+    "id": "k-tuer",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Der erste Satz lautet: ‚Schon wieder‘, sagte sie und knallte die Tür.",
+    "unterschied": "Wie erfährt man, worum es geht?",
+    "zeigt": [{ "gattung": "kurzgeschichte", "merkmal": "anfang", "grund": "„Schon wieder“: mitten im Geschehen." }],
+  }
+- {
+    "id": "k-bus",
+    "eigen": true,
+    "art": "merkmal",
+    "text": "Erzählt werden nur die zehn Minuten, in denen ein Junge an der Haltestelle wartet.",
+    "unterschied": "Wie viel Zeit und Leben wird gezeigt?",
+    "zeigt": [{ "gattung": "kurzgeschichte", "merkmal": "ausschnitt", "grund": "„Zehn Minuten“: ein Ausschnitt." }],
+  }
+- {
+    "id": "n-prinz",
+    "text": "… schien er ihnen wenigstens ein geheimnißvoller Prinz oder Grafensohn zu sein.",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "begebenheit", "grund": "Ein Schneider als „Prinz“: unerhört." }],
+  }
+- {
+    "id": "n-doppel",
+    "text": "es war Niemand anders als der Graf Strapinski, wie er an jenem Novembertag auf der Straße gewandert",
+    "zeigt":
+      [{ "gattung": "novelle", "merkmal": "wendepunkt", "grund": "„Niemand anders als“: Hier wird er enttarnt." }],
+  }
+- {
+    "id": "n-meister",
+    "text": "Der mir aus der Arbeit gelaufen ist",
+    "zeigt":
+      [{ "gattung": "novelle", "merkmal": "wendepunkt", "grund": "„Aus der Arbeit gelaufen“: Jetzt kippt alles." }],
+  }
+- {
+    "id": "n-erzaehler",
+    "text": "– so begann der damalige Erzähler –",
+    "zeigt":
+      [
+        {
+          "gattung": "novelle",
+          "merkmal": "rahmen",
+          "grund": "„So begann der Erzähler“: eine Geschichte in der Geschichte.",
+        },
+      ],
+  }
+- {
+    "id": "n-mantel",
+    "eigen": true,
+    "text": "Ein weiter Radmantel fällt am Anfang auf und macht die Verwechslung erst möglich.",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "aufbau", "grund": "Der „Radmantel“ hält die Handlung zusammen." }],
+  }
+- {
+    "id": "n-lang",
+    "eigen": true,
+    "text": "Die Geschichte füllt ein kleines Buch, man liest mehrere Abende daran.",
+    "zeigt":
+      [{ "gattung": "novelle", "merkmal": "umfang", "grund": "„Mehrere Abende“: länger als eine Kurzgeschichte." }],
+  }
+- {
+    "id": "d-akte2",
+    "eigen": true,
+    "text": "Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "akte", "grund": "„Aufzug“ ist ein Akt." }],
+  }
+- {
+    "id": "d-handlung2",
+    "eigen": true,
+    "text": "Von der ersten Szene an läuft alles auf die Frage zu, wer über Emilia bestimmt.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "handlung", "grund": "„Alles läuft auf die Frage zu“: eine Handlung." }],
+  }
+- {
+    "id": "d-orte2",
+    "eigen": true,
+    "text": "Kein Aufzug führt in eine fremde Stadt oder ein anderes Land.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "orte", "grund": "„Keine fremde Stadt“: wenige Orte." }],
+  }
+- {
+    "id": "d-zeit2",
+    "eigen": true,
+    "text": "Zwischen den Aufzügen vergehen höchstens ein paar Stunden.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "zeit", "grund": "„Ein paar Stunden“: kurze Zeit." }],
+  }
+- {
+    "id": "d-sprache2",
+    "eigen": true,
+    "text": "Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘",
+    "zeigt": [{ "gattung": "drama", "merkmal": "sprache", "grund": "„Förmlich“: gehobene Sprache." }],
+  }

@@ -1,0 +1,43 @@
+# Inhalt von Gottfried Kellers „Kleider machen Leute“ (1874), in eigenen Worten.
+- {
+    "id": "keller",
+    "titel": "Kleider machen Leute",
+    "abschnitte":
+      [
+        {
+          "id": "e",
+          "zone": "einleitung",
+          "rang": 1,
+          "text": "Ein armer Schneider aus Seldwyla wandert hungrig auf der Landstraße.",
+          "grund": "Hier wird die Ausgangslage vorgestellt.",
+        },
+        {
+          "id": "s1",
+          "zone": "spannungsaufbau",
+          "rang": 1,
+          "text": "In einer fremden Kutsche und im Mantel hält man ihn in Goldach für einen polnischen Grafen.",
+          "grund": "Das Missverständnis beginnt: Es wird enger.",
+        },
+        {
+          "id": "s2",
+          "zone": "spannungsaufbau",
+          "rang": 2,
+          "text": "Er klärt nichts auf und verlobt sich mit Nettchen, der Tochter eines angesehenen Mannes.",
+          "grund": "Die Lüge hängt jetzt an einer Verlobung: Der Druck wächst.",
+        },
+        {
+          "id": "h",
+          "zone": "hoehepunkt",
+          "rang": 1,
+          "text": "Bei einer Schlittenfahrt treffen die Seldwyler als Schneider verkleidet ein, und alle erfahren, wer er ist.",
+          "grund": "Frag dich: Was wissen nach dieser Szene alle, was vorher keiner wusste?",
+        },
+        {
+          "id": "z",
+          "zone": "schluss",
+          "rang": 1,
+          "text": "Nettchen sucht ihn im Schnee, sie heiraten, und er wird ein angesehener Schneider und Tuchhändler.",
+          "grund": "Hier wird die Lage aufgelöst.",
+        },
+      ],
+  }

@@ -1,0 +1,73 @@
+# Figuren des 10. Auftritts aus „Emilia Galotti“ mit Repliken und dem, was die Figur damit erreichen will.
+- {
+    "id": "marinelli",
+    "name": "Marinelli",
+    "rolle": "neben",
+    "absichten":
+      [
+        {
+          "id": "m-gewiss",
+          "text": "„Und Emilia bleibt Ihnen ja wohl gewiß.“",
+          "passend": ["sticheln"],
+          "falsch": ["trösten", "gratulieren", "sich entschuldigen"],
+          "grund": "Frag dich: Was deutet „ja wohl“ an?",
+        },
+        {
+          "id": "m-nun",
+          "text": "„Nun? und dann?“",
+          "passend": ["herunterspielen"],
+          "falsch": ["gratulieren", "drohen", "sich entschuldigen"],
+          "grund": "Frag dich: Wie wichtig nimmt Marinelli die Hochzeit hier?",
+        },
+        {
+          "id": "m-gnade",
+          "text": "„Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“",
+          "passend": ["überzeugen", "schmeicheln"],
+          "falsch": ["drohen", "warnen", "sich absichern"],
+          "grund": "Frag dich: Warum lobt jemand einen Auftrag, bevor er ihn nennt?",
+        },
+        {
+          "id": "m-exempel",
+          "text": "„Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“",
+          "passend": ["überzeugen", "drängen"],
+          "falsch": ["warnen", "trösten", "ausweichen"],
+          "grund": "Frag dich: Was soll Appiani nach diesem Beispiel tun?",
+        },
+        {
+          "id": "m-duell",
+          "text": "„Tod und Verdammniß! – Graf, ich fodere Genugthuung.“",
+          "passend": ["drohen"],
+          "falsch": ["überzeugen", "warnen", "sich verteidigen"],
+          "grund": "Frag dich: Was folgt, wenn jemand „Genugthuung“ verlangt?",
+        },
+      ],
+  }
+- {
+    "id": "appiani",
+    "name": "Appiani",
+    "rolle": "haupt",
+    "absichten":
+      [
+        {
+          "id": "a-vorrede",
+          "text": "„Ohne weitere Vorrede; wenn ich bitten darf.“",
+          "passend": ["zur Sache drängen"],
+          "falsch": ["ausweichen", "drohen", "sich entschuldigen"],
+          "grund": "Frag dich: Wie will jemand reden, der „ohne Vorrede“ verlangt?",
+        },
+        {
+          "id": "a-verbitten",
+          "text": "„So thut es mir leid, daß ich die Ehre … verbitten muß.“",
+          "passend": ["ablehnen", "höflich ablehnen"],
+          "falsch": ["ausweichen", "Zeit gewinnen", "sich unterwerfen"],
+          "grund": "Frag dich: Was tut jemand mit einer Ehre, die er „verbitten“ muss?",
+        },
+        {
+          "id": "a-affe",
+          "text": "„Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“",
+          "passend": ["beleidigen", "die Grenze ziehen"],
+          "falsch": ["ausweichen", "scherzen, um zu versöhnen", "überzeugen"],
+          "grund": "Frag dich: Was geschieht mit der Höflichkeit bei diesem Wort?",
+        },
+      ],
+  }

@@ -1,0 +1,109 @@
+# Fünfteilige Kurven: ein erfundenes Stück zum Üben und Lessings „Emilia Galotti“ (1772) in eigenen Worten. Die
+# Katastrophe wird knapp und sachlich genannt. Wortlaut und Handlung an de.wikisource.org geprüft.
+- {
+    "id": "schuelerbuehne",
+    "titel": "Der Brief im Schulflur",
+    "abschnitte":
+      [
+        {
+          "id": "e",
+          "zone": "einleitung",
+          "rang": 1,
+          "text": "Zwei Freundinnen proben ein Stück, und man erfährt, dass nur eine die Hauptrolle bekommt.",
+          "grund": "Figuren und Konflikt werden vorgestellt.",
+        },
+        {
+          "id": "s1",
+          "zone": "spannungsaufbau",
+          "rang": 1,
+          "text": "Mara findet einen Brief, der Jule zu beschuldigen scheint, und schweigt.",
+          "grund": "Der Verdacht wächst.",
+        },
+        {
+          "id": "s2",
+          "zone": "spannungsaufbau",
+          "rang": 2,
+          "text": "Jule fragt, was los ist, und Mara weicht ihr aus.",
+          "grund": "Das Schweigen macht den Verdacht größer.",
+        },
+        {
+          "id": "h",
+          "zone": "hoehepunkt",
+          "rang": 1,
+          "text": "Vor allen liest Mara den Brief vor, und die Freundschaft zerbricht.",
+          "grund": "Frag dich: Was ist nach dieser Szene anders als vorher?",
+        },
+        {
+          "id": "f1",
+          "zone": "fallend",
+          "rang": 1,
+          "text": "Jule verlässt die Gruppe, die anderen geben Mara die Schuld.",
+          "grund": "Die Folgen des Höhepunkts laufen ab.",
+        },
+        {
+          "id": "f2",
+          "zone": "fallend",
+          "rang": 2,
+          "retardierend": true,
+          "text": "Jule bittet Mara um ein Gespräch, und Mara sagt zu.",
+          "grund": "Eine letzte Hoffnung zögert das Ende hinaus.",
+        },
+        {
+          "id": "z",
+          "zone": "schluss",
+          "rang": 1,
+          "text": "Mara sagt nichts, und Jule geht für immer.",
+          "grund": "Hier endet das Stück mit dem Verlust.",
+        },
+      ],
+  }
+- {
+    "id": "emilia",
+    "titel": "Emilia Galotti",
+    "abschnitte":
+      [
+        {
+          "id": "e",
+          "zone": "einleitung",
+          "rang": 1,
+          "text": "Prinz Hettore schwärmt für Emilia Galotti und hört, dass sie noch heute Graf Appiani heiraten soll.",
+          "grund": "Figuren und Ausgangslage werden vorgestellt.",
+        },
+        {
+          "id": "s1",
+          "zone": "spannungsaufbau",
+          "rang": 1,
+          "text": "Sein Kammerherr Marinelli will die Hochzeit verhindern, und der Prinz spricht Emilia in der Kirche an.",
+          "grund": "Die Gefahr für die Hochzeit wächst.",
+        },
+        {
+          "id": "h",
+          "zone": "hoehepunkt",
+          "rang": 1,
+          "text": "Der Brautzug wird überfallen, Appiani stirbt, und Emilia wird auf das Lustschloss des Prinzen gebracht.",
+          "grund": "Frag dich: Kann nach dieser Szene noch alles so weitergehen wie geplant?",
+        },
+        {
+          "id": "f1",
+          "zone": "fallend",
+          "rang": 1,
+          "text": "Die Gräfin Orsina verrät Emilias Vater Odoardo, dass der Prinz dahintersteckt, und gibt ihm einen Dolch.",
+          "grund": "Die Wahrheit kommt ans Licht und treibt auf das Ende zu.",
+        },
+        {
+          "id": "f2",
+          "zone": "fallend",
+          "rang": 2,
+          "retardierend": true,
+          "text": "Odoardo will Emilia ins Kloster bringen, und der Prinz stimmt zunächst zu.",
+          "grund": "Eine letzte Hoffnung zögert das Ende hinaus.",
+        },
+        {
+          "id": "z",
+          "zone": "schluss",
+          "rang": 1,
+          "text": "Auf Emilias Bitte ersticht Odoardo sie, damit sie nicht in die Gewalt des Prinzen fällt.",
+          "grund": "Hier steht das Ende.",
+        },
+      ],
+  }

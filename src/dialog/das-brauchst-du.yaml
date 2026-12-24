@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung zur Figurenkonstellation.
+recap: deutsch/figurenkonstellation
+recapTitles: { deutsch/figurenkonstellation: Figurenkonstellation }
+scope: |
+  Wiederholung: Beziehungen zwischen Figuren.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann eine Figurenkonstellation darstellen: wer mit wem verwandt, verliebt, verfeindet
+      oder von wem abhängig ist.
+
+      - Jede Figur ist ein Knoten, jede **Beziehung** ein Pfeil oder eine Linie.
+      - **Regieanweisungen** und das, was Figuren sagen, verraten die Beziehung.

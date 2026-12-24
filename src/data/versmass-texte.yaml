@@ -1,0 +1,38 @@
+# Texte der Komponente Versmass.
+- {
+    "id": "wort.auftrag",
+    "text": "Tippe die am stärksten betonte Silbe an, bis über ihr ein X steht. Einmal tippen setzt x, zweimal X, dreimal löscht. Alle anderen Silben bekommen x.",
+  }
+- {
+    "id": "vers.auftrag",
+    "text": "Sprich den Vers laut. Tippe jede Silbe an: einmal x (unbetont), zweimal X (betont), dreimal löscht. Wähle dann das Versmaß.",
+  }
+- { "id": "umbau.auftrag", "text": "Vier Verse über {thema}. Welcher ist ein {fuss}?" }
+- { "id": "umbau.offen", "text": "Wähle einen Vers aus." }
+- {
+    "id": "umbau.falsch",
+    "text": "„{vers}“: Sprich den Vers und klopf bei jeder betonten Silbe auf den Tisch. Wie viele unbetonte Silben liegen zwischen zwei Schlägen, und womit beginnt der Vers?",
+  }
+- { "id": "offen", "text": "Markiere noch jede Silbe mit x oder X." }
+- { "id": "wort.eine", "text": "Hier gibt es genau ein X: die Silbe, die am stärksten klingt." }
+- {
+    "id": "silbe.wort",
+    "text": "Schau auf die Silbe „{silbe}“. Sprich „{wort}“ allein und übertreibe: Lege den Ton erst auf die eine, dann auf die andere Silbe. Was klingt wie ein echtes Wort?",
+  }
+- {
+    "id": "silbe.einsilbig",
+    "text": "Schau auf „{silbe}“. Trägt das Wort eine Sache, ein Tun oder eine Eigenschaft (Nomen, Verb, Adjektiv), dann ist es meist betont. Ist es ein kleines Wort wie Artikel, Präposition, „und“ oder „es“, dann meist nicht.",
+  }
+- { "id": "fuss.offen", "text": "Wähle noch das Versmaß." }
+- {
+    "id": "fuss.falsch",
+    "text": "Deine Marken stimmen. In Gruppen geteilt: {gruppen}. Welche Gruppe wiederholt sich? Vergleiche mit den vier Mustern: x X, X x, X x x, x x X.",
+  }
+- { "id": "fuss.frage", "text": "Welches Versmaß ist das?" }
+- { "id": "fuss.jambus", "text": "Jambus" }
+- { "id": "fuss.trochaeus", "text": "Trochäus" }
+- { "id": "fuss.daktylus", "text": "Daktylus" }
+- { "id": "fuss.anapaest", "text": "Anapäst" }
+- { "id": "betont", "text": "betont" }
+- { "id": "unbetont", "text": "unbetont" }
+- { "id": "leer", "text": "noch leer" }

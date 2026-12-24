@@ -1,0 +1,19 @@
+# Echte Verse, Wortlaut an Zeno.org (Werkausgaben) und Wikisource geprüft. „*“ vor der betonten Silbe.
+- { "id": "mondnacht2", "vers": "Die *Er-de *still ge-*küßt,", "quelle": "Joseph von Eichendorff, „Mondnacht“" }
+- {
+    "id": "wuerde2",
+    "vers": "*Himm-li-sche *Ro-sen ins *ir-di-sche *Le-ben,",
+    "quelle": "Friedrich Schiller, „Würde der Frauen“",
+  }
+- { "id": "freude", "vers": "*Die-sen *Kuß der *gan-zen *Welt!", "quelle": "Friedrich Schiller, „An die Freude“" }
+- {
+    "id": "taucher",
+    "vers": "Wie wenn *Was-ser mit *Feu-er sich *mengt,",
+    "quelle": "Friedrich Schiller, „Der Taucher“",
+  }
+- { "id": "mondnacht6", "vers": "Die *Äh-ren *wog-ten *sacht,", "quelle": "Joseph von Eichendorff, „Mondnacht“" }
+- {
+    "id": "wuerde3",
+    "vers": "*Flech-ten der *Lie-be be-*glü-cken-des *Band.",
+    "quelle": "Friedrich Schiller, „Würde der Frauen“",
+  }

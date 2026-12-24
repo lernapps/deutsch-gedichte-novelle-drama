@@ -1,0 +1,87 @@
+# Theodor Storm, „Der Schimmelreiter“ (1888), in eigenen Worten: Rahmen und Binnenhandlung als zwei Treppen.
+- {
+    "id": "rahmen",
+    "titel": "Der Rahmen",
+    "schritte":
+      [
+        {
+          "id": "r1",
+          "text": "Jemand erinnert sich, als Kind eine Geschichte in einem Zeitschriftenheft gelesen zu haben.",
+          "grund": "Das ist die äußerste Erzählebene, sie steht zuerst.",
+        },
+        {
+          "id": "r2",
+          "text": "Der Erzähler der gelesenen Geschichte reitet im Sturm über einen Deich und sieht einen Reiter auf einem Schimmel.",
+          "grund": "Erst nach der Erinnerung beginnt sein Ritt.",
+        },
+        {
+          "id": "r3",
+          "text": "Er findet Zuflucht in einem Wirtshaus, wo ein Schulmeister erzählen will.",
+          "grund": "Nach dem Ritt kommt er ins Haus.",
+        },
+        {
+          "id": "r4",
+          "text": "Nach der Erzählung endet die Nacht, und der Gast reist weiter.",
+          "grund": "Der Rahmen schließt sich nach der Binnengeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "binnen",
+    "titel": "Die Binnenhandlung über Hauke Haien",
+    "schritte":
+      [
+        {
+          "id": "b1",
+          "text": "Der junge Hauke Haien lernt, wie Deiche gebaut werden.",
+          "grund": "So beginnt die Geschichte im Inneren.",
+        },
+        {
+          "id": "b2",
+          "text": "Er wird Deichgraf und heiratet Elke.",
+          "grund": "Erst lernt er, dann bekommt er das Amt.",
+        },
+        {
+          "id": "b3",
+          "text": "Er lässt einen neuen, flacheren Deich bauen und reitet auf einem Schimmel.",
+          "grund": "Als Deichgraf setzt er seine Pläne um.",
+        },
+        {
+          "id": "b4",
+          "text": "In einer Sturmflut bricht der alte Deich, Elke und das Kind ertrinken, und Hauke stürzt sich in die Flut.",
+          "grund": "Das Ende der Binnengeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "gespraech",
+    "titel": "Das Gespräch zwischen Marinelli und Appiani",
+    "schritte":
+      [
+        {
+          "id": "g1",
+          "text": "Marinelli überbringt den Auftrag: Appiani soll für den Prinzen auf Reisen gehen.",
+          "grund": "Damit eröffnet Marinelli und setzt das Thema.",
+        },
+        {
+          "id": "g2",
+          "text": "Appiani lehnt ab, weil er noch heute heiratet.",
+          "grund": "Erst muss der Auftrag da sein, dann kann er abgelehnt werden. Hier entsteht der Konflikt.",
+        },
+        {
+          "id": "g3",
+          "text": "Marinelli drängt: Hochzeiten könne man aufschieben, und der Herr befehle.",
+          "grund": "Auf das Nein folgt sein Versuch, Appiani umzustimmen.",
+        },
+        {
+          "id": "g4",
+          "text": "Appiani wird beleidigend, weil Marinelli zweideutig von Emilia spricht.",
+          "grund": "Hier wendet sich das Gespräch: aus Höflichkeit wird offener Streit.",
+        },
+        {
+          "id": "g5",
+          "text": "Marinelli fordert Genugtuung, also ein Duell.",
+          "grund": "Der Streit endet ohne Einigung.",
+        },
+      ],
+  }

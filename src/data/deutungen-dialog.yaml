@@ -1,0 +1,38 @@
+# Bausteine zum 10. Auftritt. Zeilen der Textdatei dieser App, ohne Leerzeilen gezählt.
+- {
+    id: ton-b,
+    kette: ton,
+    stufe: 1,
+    text: "Zu Beginn redet Marinelli in langen, geschmückten Sätzen, Appiani antwortet knapp.",
+  }
+- { id: ton-e, kette: ton, stufe: 2, zitat: "Ohne weitere Vorrede; wenn ich bitten darf.", zeilen: [5] }
+- { id: ton-d1, kette: ton, stufe: 3, text: "Appiani misstraut der Freundlichkeit und hält Abstand." }
+- {
+    id: bruch-b,
+    kette: bruch,
+    stufe: 1,
+    text: "Die höfliche Anrede „Herr Graf“ hält nicht, am Ende fällt ein Schimpfwort.",
+  }
+- { id: bruch-e, kette: bruch, stufe: 2, zitat: "ein ganzer Affe!", zeilen: [20] }
+- { id: bruch-d1, kette: bruch, stufe: 3, text: "Unter der Höflichkeit liegt ein offener Gegensatz." }
+- {
+    id: h-macht,
+    stufe: 4,
+    ketten: [ton, bruch],
+    text: "Die höfliche Sprache verdeckt einen Machtkampf: Marinelli will Appiani lenken, Appiani wehrt sich, bis die Höflichkeit zerbricht.",
+  }
+- { id: fehl-wirkung, passt: false, fehler: wirkung-ohne-beobachtung, text: "Die Szene wirkt sehr spannend." }
+- { id: fehl-freunde, passt: false, fehler: ohne-grundlage, text: "Marinelli und Appiani sind gute alte Freunde." }
+- {
+    id: fehl-nach,
+    passt: false,
+    fehler: nacherzaehlung,
+    text: "Marinelli kommt und sagt, dass Appiani nach Massa reisen soll.",
+  }
+- { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Die Szene handelt von einer Reise." }
+- {
+    id: fehl-ehre,
+    passt: false,
+    fehler: ohne-grundlage,
+    text: "Marinelli will Appiani aus echter Freundschaft zu einer Ehre verhelfen.",
+  }

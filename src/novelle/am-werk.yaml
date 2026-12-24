@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Am Text belegen
+description: Merkmale der Novelle an Auszügen belegen.
+competencies: [novelle]
+scope: |
+  Merkmale der Novelle belegt man am Text: mit Wörtern, die ein ungewöhnliches Ereignis, einen Rahmen oder einen
+  Wendepunkt zeigen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Der erste Satz
+    blocks:
+      - type: single-choice
+        id: erster-satz
+        text: "„Was ich zu berichten beabsichtige, ist mir vor reichlich einem halben Jahrhundert … kund geworden.“ Was tut dieser Satz?"
+        options:
+          - text: Er stellt jemanden vor, der erzählt, wie er an die Geschichte kam.
+            correct: true
+            info: "„Kund geworden“ heißt: erfahren. So beginnt ein Rahmen."
+          - text: "Er beginnt ohne jede Einleitung mitten in einer spannenden Handlung, bei der gerade jemand handelt."
+            correct: false
+            info: "Hier handelt noch niemand in der Geschichte."
+          - text: "Er nennt gleich am Anfang den Wendepunkt der Geschichte."
+            correct: false
+            info: "Ein Wendepunkt kommt erst viel später."
+        explanation: Wer so anfängt, baut eine äußere Erzählung.
+  - type: section
+    id: regel
+    title: Belege suchen
+    blocks:
+      - type: text
+        text: |
+          Ich kann die Merkmale einer Novelle an Textstellen belegen.
+
+          Ein Beleg ist ein **wörtliches Zitat**. Sag dazu, welches Merkmal er zeigt: ungewöhnliches Ereignis,
+          Dingsymbol, Rahmen oder Wendepunkt.
+      - type: example
+        title: Beleg und Merkmal
+        blocks:
+          - type: text
+            text: |
+              Zitat: „… mit dem Lesen … eines Zeitschriftenheftes beschäftigte“. Merkmal: **Rahmen**, denn hier liest jemand
+              die Geschichte, die noch kommt.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein Zitat hinschreiben und nicht sagen, was es zeigt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: |
+          Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang, *in Ermangelung* heißt
+          „weil er keine hatte“. Später nennt der Meister ihn *Wasserpolacke*: ein altes Schimpfwort für Menschen aus
+          Schlesien. Bei Storm heißt *kund geworden* „erfahren“.
+      - type: vue-component
+        id: anfang-markieren
+        component: MarkingExercise
+        props:
+          text: { file: keller-anfang }
+          credit: { file: keller-anfang, as: credit }
+          tasks:
+            - task: "Der Mantel wird später wichtig. Markiere das Wort für den Mantel."
+              category: Dingsymbol
+              passages: [Radmantel]
+            - task: "Markiere die Stelle, die sagt, wie der Mantel den Schneider aussehen lässt."
+              category: Vorzeichen
+              passages: ["ein edles und romantisches Aussehen verlieh"]
+        examples:
+          accepted: [{ seed: 1, answer: [{ quote: Radmantel }] }]
+          rejected: [{ seed: 1, answer: [{ quote: Fingerhut }] }]
+      - type: vue-component
+        id: wende-markieren
+        component: MarkingExercise
+        props:
+          text: { file: keller-wende }
+          credit: { file: keller-wende, as: credit }
+          tasks:
+            - task: "Markiere die Stelle, an der gesagt wird, wen die Figur darstellt."
+              category: Wendepunkt
+              passages: ["Niemand anders als der Graf Strapinski"]
+              share: 0.3
+            - task: "Markiere die Wörter, mit denen der alte Meister ihn als Gesellen entlarvt."
+              category: Wendepunkt
+              passages: ["Der mir aus der Arbeit gelaufen ist"]
+              share: 0.4
+        examples:
+          accepted: [{ seed: 1, answer: [{ quote: "Niemand anders als der Graf Strapinski" }] }]
+          rejected: [{ seed: 1, answer: [{ quote: "dunklem Mantel" }] }]
+      - type: vue-component
+        id: rahmen-markieren
+        component: MarkingExercise
+        props:
+          text: { file: schimmelreiter }
+          credit: { file: schimmelreiter, as: credit }
+          tasks:
+            - task: "Markiere, wo der erste Erzähler die Geschichte erfahren hat."
+              category: Rahmen
+              passages: ["im Hause meiner Urgroßmutter"]
+            - task: "Markiere die Wörter, mit denen ein zweiter Erzähler eingeschoben wird."
+              category: Rahmen
+              passages: ["so begann der damalige Erzähler"]
+        examples:
+          accepted: [{ seed: 1, answer: [{ quote: "im Hause meiner Urgroßmutter" }] }]
+          rejected: [{ seed: 1, answer: [{ quote: "auf einem nordfriesischen Deich" }] }]
+      - type: single-choice
+        id: merkmal-zu-zitat
+        text: "Storm schreibt: „– so begann der damalige Erzähler – als ich bei starkem Unwetter auf einem nordfriesischen Deich entlang ritt.“ Welches Merkmal zeigt der Einschub?"
+        options:
+          - text: "Ein offenes Ende, weil der Satz abbricht"
+            correct: false
+            info: "Der Satz steht am Anfang."
+          - text: Eine weitere Erzählebene, also einen Rahmen
+            correct: true
+            info: "Jetzt spricht nicht mehr der erste, sondern ein anderer Erzähler."
+          - text: "Ein Dingsymbol, nämlich den Deich"
+            correct: false
+            info: "Ob der Deich wiederkehrt, zeigt der Einschub nicht. Er sagt, wer spricht."
+          - text: "Eine Klimax, weil das Wetter von Wort zu Wort schlimmer wird"
+            correct: false
+            info: "Hier steigert sich nichts."
+        explanation: Der Einschub markiert den Wechsel des Erzählers.
+      - type: vue-component
+        id: zitate-merkmale
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: novelle
+          anzahl: 5
+          texte:
+            aufgabe: "Welches Merkmal der {a} zeigt jede Stelle? Ordne zu."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Stellen
+            feld: "{ziel}, {n} Stellen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Stellen."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Frag dich, was an der Stelle geschieht oder wer dort spricht."
+            falschGattung: "{karte}"
+            unbeantwortet: Lege zuerst jede Stelle auf ein Feld.
+            weitere: "Insgesamt liegen {n} Stellen noch falsch."
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                n-lang: umfang
+                n-mantel: aufbau
+                n-erzaehler: rahmen
+                n-prinz: begebenheit
+                n-doppel: wendepunkt
+          rejected:
+            - seed: 1
+              answer:
+                n-lang: begebenheit
+                n-mantel: aufbau
+                n-erzaehler: rahmen
+                n-prinz: begebenheit
+                n-doppel: wendepunkt
+      - type: open-task
+        id: novelle-begruenden
+        task: |
+          Ist „Kleider machen Leute“ eine Novelle? Begründe in drei bis fünf Sätzen mit zwei Merkmalen und je einem
+          Zitat oder einer Stelle aus der Handlung.
+        points:
+          - { text: Du nennst zwei Merkmale der Novelle., source: /novelle/merkmale/#regel }
+          - {
+              text: "Zu jedem Merkmal gibt es eine Stelle aus dem Text oder der Handlung.",
+              source: /novelle/am-werk/#regel,
+            }
+          - {
+              text: "Du verwechselst den Wendepunkt nicht mit der spannendsten Stelle.",
+              source: /novelle/wendepunkt-und-rahmen/#regel,
+            }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          Ja, denn es geht um eine **unerhörte Begebenheit**: Ein armer Schneider wird für einen Grafen gehalten und
+          verlobt sich so. Außerdem gibt es einen **deutlichen Wendepunkt**: Bei der Schlittenfahrt ruft der alte
+          Meister „Der mir aus der Arbeit gelaufen ist“, und damit kippt alles. Der **Radmantel** prägt den Anfang und
+          macht die Verwechslung erst möglich.

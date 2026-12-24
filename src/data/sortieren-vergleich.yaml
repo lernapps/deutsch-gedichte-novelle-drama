@@ -1,0 +1,61 @@
+# „Die Stadt“ (Storm) und „Städter“ (Wolfenstein): Was gilt für wen?
+- id: staedte
+  auftrag: Vergleiche Storms „Die Stadt“ mit Wolfensteins „Städter“. Was gilt für wen?
+  faecher:
+    - { id: storm, name: nur Storm }
+    - { id: beide, name: beide }
+    - { id: wolfenstein, name: nur Wolfenstein }
+  karten:
+    - { id: meer, fach: storm, text: Die Stadt liegt am Meer., hinweis: "Lies die ersten Verse beider Gedichte." }
+    - {
+        id: liebe,
+        fach: storm,
+        text: Das lyrische Ich hängt an der Stadt.,
+        hinweis: "In welchem Gedicht spricht ein „ich“ liebevoll?",
+      }
+    - { id: stadt, fach: beide, text: Das Motiv ist eine Stadt., hinweis: "Schau auf die Titel." }
+    - {
+        id: stille,
+        fach: beide,
+        text: "Es kommt Stille vor.",
+        hinweis: "Such in beiden Gedichten nach still.",
+        grenzfall: "„still“ steht bei Storm („Und durch die Stille braust das Meer“) und bei Wolfenstein („Und wie still in dick verschlossner Höhle“). Die Stille bedeutet aber Verschiedenes.",
+      }
+    - {
+        id: enge,
+        fach: wolfenstein,
+        text: "Häuser und Menschen drängen sich eng zusammen.",
+        hinweis: "Wo drängen sich Häuser und Menschen?",
+      }
+    - {
+        id: allein,
+        fach: wolfenstein,
+        text: "Am Ende fühlt sich jeder allein.",
+        hinweis: "Lies die letzten Verse beider Gedichte.",
+      }
+    - { id: nebel, fach: storm, text: Nebel drückt auf die Dächer., hinweis: "Suche das Wetter." }
+    - {
+        id: vergleiche,
+        fach: wolfenstein,
+        text: Mehrere Vergleiche mit „wie“.,
+        hinweis: "Zähle die „wie“ in beiden Gedichten.",
+      }
+    - {
+        id: form,
+        fach: beide,
+        text: Die Strophen sind gereimt.,
+        hinweis: "Sprich die Versenden beider Gedichte.",
+        grenzfall: "Beide reimen. Gleiche Form-Merkmale allein machen die Aussagen noch nicht gleich.",
+      }
+    - {
+        id: kuerzer,
+        fach: wolfenstein,
+        text: "Die letzten beiden Strophen sind kürzer als die ersten.",
+        hinweis: "Zähle die Verse jeder Strophe.",
+      }
+    - {
+        id: kehrt,
+        fach: storm,
+        text: "Ein ganzer Vers kehrt am Schluss noch einmal wieder.",
+        hinweis: "Vergleiche die letzten Strophen beider Gedichte.",
+      }

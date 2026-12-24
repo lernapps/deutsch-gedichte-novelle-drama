@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Und noch das Motiv
+description: Wiederholung zum Motiv.
+recap: deutsch/motiv-erkennen
+recapTitles: { deutsch/motiv-erkennen: Motive erkennen }
+scope: |
+  Wiederholung: Motive.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann ein Motiv in einem Gedicht erkennen.
+
+      - Ein **Motiv** ist ein Bild oder eine Situation, die viele Texte benutzen: die Stadt, das Meer, die Nacht, der Abschied.
+      - Dasselbe Motiv kann in zwei Gedichten sehr Verschiedenes bedeuten.
+
+      In diesem Kapitel vergleichst du zwei Gedichte zum Motiv **Stadt**.
