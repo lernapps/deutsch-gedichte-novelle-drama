@@ -186,7 +186,7 @@ page, which a link. -->
 - [x] Kapitel gedicht: Deutungstreppe am Panther, Vergleich Die Stadt und Städter
 - [x] Kapitel novelle: Steckbrief, Erzählkurve mit Wendepunkt, Rahmen und Binnenhandlung, Auszüge
 - [x] Kapitel drama: fünf Akte auf der Kurve, Steckbrief, Emilia Galotti
-- [ ] Kapitel dialog: Verlauf, Absichten, Beziehung, Deutungstreppe
+- [x] Kapitel dialog: Verlauf, Absichten, Beziehung, Deutungstreppe
 - [ ] Prüfer (Kind, Fach), danach Fable-Prüfer; Funde beheben
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

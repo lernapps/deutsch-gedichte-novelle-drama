@@ -136,7 +136,7 @@ blocks:
             bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
             pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
             stufen:
-              - { stufe: 1, name: Beobachtung, frage: "Was fällt an Form, Klang, Bild auf?" }
+              - { stufe: 1, name: Beobachtung, frage: "Was fällt am Reden und an der Anrede auf?" }
               - { stufe: 2, name: Beleg, frage: Wo steht es? }
               - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
               - { stufe: 4, name: Hypothese, frage: Worum geht es in der ganzen Szene? }
