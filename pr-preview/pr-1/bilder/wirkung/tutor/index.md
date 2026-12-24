@@ -84,7 +84,7 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 - Aufgabe: Welcher Satz lässt das Warten länger wirken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich warte schon drei Stunden. – Die Zahl sagt, wie lang es ist. Sie lässt dich die Länge aber kaum spüren.
+  - ✗ Ich warte schon seit drei Stunden auf dich. – Die Zahl sagt, wie lang es ist. Sie lässt dich die Länge aber kaum spüren.
   - ✓ Ich warte und warte und warte. – Die Wiederholung dehnt den Satz. Du spürst das Warten beim Lesen.
   - ✗ Ich warte. – Kurz und knapp: Hier klingt das Warten nicht lang.
 - Lösung: Ich warte und warte und warte.
@@ -111,7 +111,7 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie betont, wie viel ihm fehlt oder wie überstürzt er geht. – Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt.
-  - ✗ Sie zeigt, dass er am Ende doch noch zurückkommt. – Davon steht nichts im Satz.
+  - ✗ Sie zeigt, dass er sich alles genau überlegt hat und bald zurückkommt. – Davon steht nichts im Satz.
   - ✗ Sie macht den Abschied lustig und leicht. – „Ohne Gruß“ klingt eher kalt.
   - ✗ Sie reimt die drei Teile und macht daraus ein Lied. – Die Teile reimen sich nicht.
 - Lösung: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
@@ -123,7 +123,7 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 - Aufgabe: „Gestern noch reich, heute bettelarm.“ Was bewirkt die Antithese?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie zählt auf, was jemand früher alles besaß. – Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber.
+  - ✗ Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr. – Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber.
   - ✓ Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist. – gestern – heute, reich – bettelarm: Der Sprung ist groß und geschieht an einem Tag.
   - ✗ Sie macht die Aussage unsicher. – Der Satz ist sehr bestimmt.
   - ✗ Sie lässt die Zeit langsam vergehen. – Im Gegenteil: Der Wechsel ist plötzlich.
@@ -136,7 +136,7 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 - Aufgabe: Eine Rede endet so: „Wollen wir wirklich noch länger zusehen?“ Was bewirkt die rhetorische Frage?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie sucht eine Antwort, weil die Redenden unsicher sind. – Die Antwort steht schon fest. Niemand erwartet eine Meldung.
+  - ✗ Sie fragt die Zuhörenden um Rat, weil die Redenden selbst noch unsicher sind. – Die Antwort steht schon fest. Niemand erwartet eine Meldung.
   - ✓ Sie fordert die Zuhörenden auf, selbst „Nein“ zu denken, ohne es zu befehlen. – Die Frage lässt nur eine Antwort zu. Wer mitdenkt, stimmt fast von selbst zu.
   - ✗ Sie beendet die Rede höflich mit einer Bitte um Ruhe. – Von Ruhe ist keine Rede.
   - ✗ Sie erklärt, warum bisher niemand etwas gesehen hat. – Ein Grund wird nicht genannt.

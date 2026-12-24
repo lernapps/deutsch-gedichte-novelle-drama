@@ -170,7 +170,7 @@ Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
 
 ### Aufgabe wort-muster
 
-- Aufgabe: Jedes dieser Wörter klingt wie ein Versfuß. Ordne zu.
+- Aufgabe: Jedes dieser Wörter hat ein Betonungsmuster. Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Gemüse – x X x; Zeitung – X x; Schmetterling – X x x; Elefant – x x X
 - Erklärung: Ge-MÜ-se, ZEI-tung, SCHMET-ter-ling, E-le-FANT. Sprich jedes Wort einzeln und klopf beim lauten Stück.
@@ -277,7 +277,7 @@ Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen. – SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter.
-  - ✗ Der Trochäus klingt immer traurig, deshalb ist die Zeile ein Klagelied. – Ein Versfuß hat keine feste Stimmung. Die Wirkung entsteht erst mit den Wörtern zusammen.
+  - ✗ Der Trochäus klingt in jedem Gedicht traurig, deshalb ist die zweite Zeile ganz klar als Klagelied gemeint. – Ein Versfuß hat keine feste Stimmung. Die Wirkung entsteht erst mit den Wörtern zusammen.
   - ✗ Der Takt bleibt gleich wie vorher, deshalb ändert sich an der Wirkung nichts. – Sprich beide Zeilen und klopf mit: Erst liegen zwei unbetonte Silben zwischen den Schlägen, dann nur eine.
 - Lösung: Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen.
 - Erklärung: Der Dichter wechselt den Takt. Die Wirkung erklärt man immer mit Takt und Wortsinn zusammen.

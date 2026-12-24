@@ -65,7 +65,9 @@ Ein Zitat hinschreiben und nicht sagen, was es zeigt.
 
 ### Übung
 
-Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang.
+Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang, *in Ermangelung* heißt
+„weil er keine hatte“. Später nennt der Meister ihn *Wasserpolacke*: ein altes Schimpfwort für Menschen aus
+Schlesien. Bei Storm heißt *kund geworden* „erfahren“.
 
 - Aufgabe `anfang-markieren` (unten)
 
@@ -83,8 +85,8 @@ Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Er stellt jemanden vor, der erzählt, wie er an die Geschichte kam. – „Kund geworden“ heißt: erfahren. So beginnt ein Rahmen.
-  - ✗ Er beginnt mitten in der Handlung. – Hier handelt noch niemand in der Geschichte.
-  - ✗ Er nennt den Wendepunkt. – Ein Wendepunkt kommt erst viel später.
+  - ✗ Er beginnt ohne jede Einleitung mitten in einer spannenden Handlung, bei der gerade jemand handelt. – Hier handelt noch niemand in der Geschichte.
+  - ✗ Er nennt gleich am Anfang den Wendepunkt der Geschichte. – Ein Wendepunkt kommt erst viel später.
 - Lösung: Er stellt jemanden vor, der erzählt, wie er an die Geschichte kam.
 - Erklärung: Wer so anfängt, baut eine äußere Erzählung.
 - Link: [../?via=tutor#erster-satz](../?via=tutor#erster-satz)
@@ -133,10 +135,10 @@ Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang
 - Aufgabe: Storm schreibt: „– so begann der damalige Erzähler – als ich bei starkem Unwetter auf einem nordfriesischen Deich entlang ritt.“ Welches Merkmal zeigt der Einschub?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein offenes Ende – Der Satz steht am Anfang.
+  - ✗ Ein offenes Ende, weil der Satz abbricht – Der Satz steht am Anfang.
   - ✓ Eine weitere Erzählebene, also einen Rahmen – Jetzt spricht nicht mehr der erste, sondern ein anderer Erzähler.
-  - ✗ Ein Dingsymbol – Hier ist kein Gegenstand, der wiederkehrt.
-  - ✗ Eine Klimax – Hier steigert sich nichts.
+  - ✗ Ein Dingsymbol, nämlich den Deich – Ob der Deich wiederkehrt, zeigt der Einschub nicht. Er sagt, wer spricht.
+  - ✗ Eine Klimax, weil das Wetter von Wort zu Wort schlimmer wird – Hier steigert sich nichts.
 - Lösung: Eine weitere Erzählebene, also einen Rahmen
 - Erklärung: Der Einschub markiert den Wechsel des Erzählers.
 - Link: [../?via=tutor#merkmal-zu-zitat](../?via=tutor#merkmal-zu-zitat)
@@ -150,6 +152,6 @@ Kellers Novelle beginnt mit dem Schneider. Ein *Radmantel* ist ein weiter Umhang
   - P2 (Inhalt) Zu jedem Merkmal gibt es eine Stelle aus dem Text oder der Handlung. Quelle: [/novelle/am-werk/#regel](../../../novelle/am-werk/#regel)
   - P3 (Inhalt) Du verwechselst den Wendepunkt nicht mit der spannendsten Stelle. Quelle: [/novelle/wendepunkt-und-rahmen/#regel](../../../novelle/wendepunkt-und-rahmen/#regel)
   - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: Ja, denn es geht um eine **unerhörte Begebenheit**: Ein armer Schneider wird für einen Grafen gehalten und verlobt sich so. Außerdem gibt es einen **deutlichen Wendepunkt**: Bei der Schlittenfahrt ruft der alte Meister „Der mir aus der Arbeit gelaufen ist“, und damit kippt alles. Der **Radmantel** verbindet Anfang und Ende als Zeichen dafür, was man für Kleider hält.
+- Musterantwort: Ja, denn es geht um eine **unerhörte Begebenheit**: Ein armer Schneider wird für einen Grafen gehalten und verlobt sich so. Außerdem gibt es einen **deutlichen Wendepunkt**: Bei der Schlittenfahrt ruft der alte Meister „Der mir aus der Arbeit gelaufen ist“, und damit kippt alles. Der **Radmantel** prägt den Anfang und macht die Verwechslung erst möglich.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#novelle-begruenden](../?via=tutor#novelle-begruenden)

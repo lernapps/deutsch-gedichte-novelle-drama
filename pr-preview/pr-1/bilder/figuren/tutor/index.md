@@ -190,9 +190,9 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
 - Aufgabe: Welcher Satz ist eine Klimax?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Im Korb liegen Äpfel, Birnen und Pflaumen. – Eine Aufzählung. Nichts wird stärker oder größer.
+  - ✗ Im Korb liegen Äpfel, Birnen, Pflaumen und ein paar Kirschen vom Baum. – Eine Aufzählung. Nichts wird stärker oder größer.
   - ✓ Erst lächelte er, dann lachte er, schließlich brüllte er vor Lachen. – Lächeln, lachen, brüllen: Jeder Schritt ist stärker als der vorige.
-  - ✗ Er lacht am Montag, am Mittwoch und am Freitag. – Die Tage folgen aufeinander, aber nichts wird stärker.
+  - ✗ Er lacht am Montag im Bus, am Mittwoch im Garten und am Freitag beim Essen. – Die Tage folgen aufeinander, aber nichts wird stärker.
   - ✗ Lachen ist gesund, das weiß doch jeder. – Ein Satz mit einem Urteil, ohne Stufen.
 - Lösung: Erst lächelte er, dann lachte er, schließlich brüllte er vor Lachen.
 - Erklärung: Eine Klimax braucht Stufen, die immer stärker werden. Eine Aufzählung allein reicht nicht.

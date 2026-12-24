@@ -85,8 +85,8 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Für einen Weg, der ihr versperrt ist – Das Tor ist wirklich da und bedeutet zugleich: Hier kommt sie nicht weiter.
-  - ✗ Für das Wetter am Abend – Ein verschlossenes Tor sagt nichts über das Wetter.
-  - ✗ Für nichts, ein Tor ist immer nur ein Tor. – Manchmal ja. Hier bleibt sie aber lange davor stehen, das macht es bedeutsam.
+  - ✗ Für die Müdigkeit, die sie am Abend spürt – Ein verschlossenes Tor sagt nichts über das Wetter.
+  - ✗ Für das Haus dahinter, in dem sie wohnt – Manchmal ja. Hier bleibt sie aber lange davor stehen, das macht es bedeutsam.
 - Lösung: Für einen Weg, der ihr versperrt ist
 - Erklärung: Ein Ding, das auffällig oft oder lange vorkommt, kann für mehr stehen.
 - Link: [../?via=tutor#tor](../?via=tutor#tor)
@@ -162,7 +162,7 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 9: „Begehrt eins zu hasten,“ - Z. 11: „Verlangt eins zu rasten,“
   - Nr. 2: Markiere das Wort, das das zweite Segel zum Gefährten des ersten macht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 12: „Gesell.“
-  - Nr. 3: Markiere das Wort, das von Gefühlen spricht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 7: „Empfinden“
+  - Nr. 3: Markiere das Nomen, das von Gefühlen spricht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 7: „Empfinden“
 
 ### Aufgabe segel-da
 

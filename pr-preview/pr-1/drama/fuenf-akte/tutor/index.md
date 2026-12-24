@@ -50,6 +50,7 @@ Die fünf Teile eines geschlossenen Dramas und das retardierende Moment erkennen
 ### Die fünf Teile
 
 Ich kann die fünf Teile eines geschlossenen Dramas benennen und das retardierende Moment erkennen.
+„Geschlossen“ heißt: eine Handlung, die auf ein Ende zuläuft.
 
 Die fünf Teile eines geschlossenen Dramas.:
 - Teil | Was geschieht
@@ -86,9 +87,9 @@ Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
 - Aufgabe: In einem Film ist kurz vor dem Ende alles verloren. Dann taucht eine Chance auf, und man hofft noch einmal. Wozu dient das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es beendet die Handlung. – Danach geht es weiter.
+  - ✗ Es löst den Konflikt endgültig auf und nimmt dem Ende jede Spannung. – Danach geht es weiter.
   - ✓ Es zögert das Ende hinaus und erhöht die Spannung. – Die Hoffnung macht das Ende nachher umso schärfer.
-  - ✗ Es erklärt, wer die Figuren sind. – Das geschieht am Anfang.
+  - ✗ Es stellt noch einmal vor, wer die Figuren sind. – Das geschieht am Anfang.
 - Lösung: Es zögert das Ende hinaus und erhöht die Spannung.
 - Erklärung: Eine letzte Hoffnung verzögert den Ausgang. Im Drama heißt das retardierendes Moment.
 - Link: [../?via=tutor#hoffnung](../?via=tutor#hoffnung)
@@ -163,10 +164,10 @@ Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
 - Aufgabe: Kurz vor dem Ende erfährt die Figur: Es gäbe noch einen Ausweg. Sie greift nicht danach. Was ist das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Höhepunkt – Der Höhepunkt wendet die Handlung. Hier bleibt die Richtung gleich.
+  - ✗ Der Höhepunkt der Handlung – Der Höhepunkt wendet die Handlung. Hier bleibt die Richtung gleich.
   - ✓ Das retardierende Moment – Eine kurze Hoffnung, die nur verzögert.
-  - ✗ Die Exposition – Sie steht am Anfang.
-  - ✗ Die Katastrophe – Die kommt erst danach.
+  - ✗ Die Exposition am Anfang – Sie steht am Anfang.
+  - ✗ Die Katastrophe am Ende – Die kommt erst danach.
 - Lösung: Das retardierende Moment
 - Erklärung: Verzögert es, ohne die Richtung zu ändern, ist es das retardierende Moment.
 - Link: [../?via=tutor#retard-oder-hoehepunkt](../?via=tutor#retard-oder-hoehepunkt)
@@ -177,9 +178,9 @@ Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird. – Ohne Vorwissen über Figuren und Lage kann man den Konflikt nicht einordnen.
-  - ✗ Damit das Ende vorweggenommen wird. – Vom Ende ist am Anfang noch nichts bekannt.
-  - ✗ Damit die Spannung am Anfang am größten ist. – Die Spannung steigt erst danach.
-  - ✗ Damit die Figuren Pause machen. – Pausen sind nicht ihr Zweck.
+  - ✗ Damit das Publikum schon am Anfang genau weiß, wie das ganze Stück ausgehen wird. – Vom Ende ist am Anfang noch nichts bekannt.
+  - ✗ Damit die größte Spannung gleich zu Beginn erreicht wird. – Die Spannung steigt erst danach.
+  - ✗ Damit sich die Handlung vor dem Ende noch einmal verzögert. – Das tut das retardierende Moment, nicht die Exposition.
 - Lösung: Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird.
 - Erklärung: Die Exposition legt den Grund für alles, was folgt.
 - Link: [../?via=tutor#exposition-wozu](../?via=tutor#exposition-wozu)
