@@ -156,15 +156,15 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 
 ### Aufgabe niemand-fragt
 
-- Aufgabe: In „Emilia Galotti“ sagt Marinelli: „Sie scherzen, Herr Graf.“ Appiani antwortet: „Mit Ihnen?“ Was bewirkt diese Frage?
+- Aufgabe: Im Drama verachtet Graf Appiani den Höfling Marinelli. Marinelli sagt: „Sie scherzen, Herr Graf.“ Appiani: „Mit Ihnen?“ Was bewirkt diese Frage?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er will wirklich wissen, mit wem Marinelli gerade scherzt. – Nur die beiden sind da. Er erwartet keine Auskunft.
-  - ✓ Er sagt spöttisch: Mit dir würde ich niemals scherzen. – Nur „Nein“ passt, das ist eine Abfuhr.
+  - ✗ Er will wirklich wissen, mit wem Marinelli gerade scherzt. – Er erwartet keine Auskunft.
+  - ✓ Er sagt spöttisch: Mit dir würde ich niemals scherzen. – Die Antwort ist klar „Nein“. So weist er Marinelli ab.
   - ✗ Er bittet Marinelli freundlich, noch einen Witz zu erzählen. – Der Ton ist scharf, von Witzen keine Rede.
   - ✗ Er zeigt, dass er Marinellis Worte nicht verstanden hat. – Er hat verstanden und weist es zurück.
 - Lösung: Er sagt spöttisch: Mit dir würde ich niemals scherzen.
-- Erklärung: Sie behauptet etwas in Frageform.
+- Erklärung: Die Frage sagt in Wahrheit: Mit Ihnen scherze ich nicht.
 - Link: [../?via=tutor#niemand-fragt](../?via=tutor#niemand-fragt)
 
 ### Aufgabe klimax-wirkung
@@ -172,12 +172,12 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Aufgabe: „Erst rief er, dann schrie er, schließlich brüllte er.“ Was bewirkt die Klimax?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst. – Jede Stufe ist lauter.
+  - ✓ Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst. – Jedes Wort ist lauter als das davor.
   - ✗ Sie betont die Gegensätze zwischen seinen drei Stimmungen. – Die Wörter sind keine Gegensätze.
   - ✗ Sie macht den Satz ruhig, weil alles der Reihe nach geschieht. – Es wird immer heftiger.
-  - ✗ Sie klingt feierlich, weil dreimal etwas aufgezählt wird. – Ohne Bezug zum Inhalt.
+  - ✗ Sie klingt feierlich, weil dreimal etwas aufgezählt wird. – Das passt nicht zum Inhalt.
 - Lösung: Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst.
-- Erklärung: Figur, Stelle, Wirkung im Inhalt.
+- Erklärung: Frag, was die Figur bewirkt.
 - Link: [../?via=tutor#klimax-wirkung](../?via=tutor#klimax-wirkung)
 
 ### Aufgabe alliteration-wirkung

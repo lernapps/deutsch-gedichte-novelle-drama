@@ -155,15 +155,15 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 
 ### Aufgabe segel-ding
 
-- Aufgabe: Lies das Gedicht unten. Welches Ding könnte hier ein Symbol sein, das für mehr steht als sich selbst?
+- Aufgabe: Lies das Gedicht unten. Woran merkt man, dass die Segel mehr sein könnten als Stoff am Mast?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ die beiden Segel – Sie stehen im Titel, sind wirklich da und verhalten sich wie Menschen.
-  - ✗ die tiefblaue Bucht – Sie ist der Ort. Ihr wird nichts Menschliches zugeschrieben.
-  - ✗ die Winde – Sie bewegen die Segel, um sie geht es aber nicht.
-  - ✗ die blaue Farbe – Eine Farbe ist hier kein Ding, das etwas begehrt oder verlangt.
-- Lösung: die beiden Segel
-- Erklärung: Ein Symbol fällt auf: Es steht an wichtiger Stelle und bekommt mehr Bedeutung, als ein Ding sonst hat.
+  - ✓ Ihnen werden Wünsche und Gefühle zugeschrieben. – „Begehrt“, „verlangt“, „Empfinden“: So spricht man von Menschen.
+  - ✗ Sie werden vor einer blauen Bucht gesehen. – Ein Hintergrund allein gibt einem Ding keine weitere Bedeutung.
+  - ✗ Sie werden vom Wind gefüllt und gewölbt. – Das tut jedes Segel. Das ist noch nichts Besonderes.
+  - ✗ Sie kommen in jeder Strophe vor. – Wie oft etwas vorkommt, sagt noch nicht, wofür es steht.
+- Lösung: Ihnen werden Wünsche und Gefühle zugeschrieben.
+- Erklärung: Fällt ein Ding so auf, prüfe, ob es für mehr steht.
 - Link: [../?via=tutor#segel-ding](../?via=tutor#segel-ding)
 
 ### Aufgabe segel-markieren
@@ -177,8 +177,7 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 - Link zu Nummer n: `../?segel-markieren=n&via=tutor#segel-markieren`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 9: „Begehrt eins zu hasten,“ - Z. 11: „Verlangt eins zu rasten,“
-  - Nr. 2: Markiere das Wort, das das zweite Segel zum Gefährten des ersten macht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 12: „Gesell.“
-  - Nr. 3: Markiere das Nomen, das von Gefühlen spricht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 7: „Empfinden“
+  - Nr. 2: Markiere das Nomen, das von Gefühlen spricht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 7: „Empfinden“
 
 ### Aufgabe segel-da
 
