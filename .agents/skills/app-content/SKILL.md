@@ -5,59 +5,59 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutsch am Gymnasium, Richtstufe 9-10 (nur intern; Texte der App nennen keine Klasse). Orientierung: Lernlandkarte
+Deutsch von lernapps.net (KMK-Bildungsstandards). Auftrag: lernapps/apps#1506, gemeinsame Regeln des Epics in #488.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Baustein | Seiten |
+|---|---|---|
+| metrum | `metrum` | versfuss, umbauen-und-brechen |
+| bilder | `rhetorische-figuren`, `symbol` | figuren, wirkung, symbol |
+| gedicht | `gedicht-form-und-inhalt`, `gedichte-vergleichen` | treppe, vergleich |
+| novelle | `novelle` | merkmale, wendepunkt-und-rahmen, am-werk |
+| drama | `geschlossenes-drama` | fuenf-akte, emilia-galotti |
+| dialog | `dialog-analysieren` | verlauf-und-absicht, beziehung |
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jedes Kapitel beginnt mit „Das brauchst du hier“ (`recap`), wo es Vorwissen von außen braucht. Seite: Abschnitt
+`einstieg` (eine Frage zum Probieren vor der Erklärung), `regel` (Ich-Satz, Regel, Beispiel, typischer Fehler),
+`uebung` (leicht zu schwer). Jede Seite hat eine Frage der Laufzeit, mindestens vier Übungen und höchstens 350 Wörter
+Erklärtext. Jedes Kapitel endet mit einer offenen Aufgabe mit Prüfpunkten und Musterlösung.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+Du-Anrede. „betont“ (X), „unbetont“ (x); Versfuß, Versmaß, Jambus, Trochäus, Daktylus, Anapäst. Ein Vers ist eine
+Zeile. Figuren: Anapher, Alliteration, Klimax, Antithese, rhetorische Frage. „Symbol“ gegen „Metapher“. Drama:
+Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit retardierendem Moment, Katastrophe.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- `Versmass` (metrum): `wort` (betonte Silbe, `data/woerter.yaml`), `vers` (generiert, `components/Versbaukasten.ts`),
+  `gedicht` (echte Verse, `data/verse-echt.yaml`), `umbau` (vier Fassungen). Meldungen: `data/versmass-texte.yaml`.
+  Neue Wörter nur mit geprüfter Betonung (Lautschrift); Silben mit „-“, Ton mit „*“; alle Angebote eines Platzes
+  gleich betont (Test). Einsilbige Nomen und Verben nur betont, Artikel und Präpositionen nur unbetont.
+- Weitere Muster (Stilfigur, Deutungstreppe, Steckbrief, Erzählkurve, Handlungstreppe, Figurenkarte, Konstellation,
+  Markierübung) kommen mit ihren Kapiteln; Kopien nennen ihre Herkunft im Dateikopf.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Tabellen und die Komponenten; Aussehen der Laufzeit. Gewählt heißt Rahmen, nie „✓“.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte Deutsch; Wiktionary-Lautschrift für Betonungen; Gedichte und Dramen nur gemeinfrei, Wortlaut an
+Wikisource oder Zeno.org (Werkausgaben) geprüft, Quelle auf der Seite und in `app.yaml`. Nichts aus Schulbüchern.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+Ordner mit `chapter.yaml` und Seiten, Eintrag in `app.yaml`; `competencies` je Seite; Daten in `src/data/`, Texte in
+`src/texts/`; dann `npx vp check --fix` und `npx --no -- lernapps check`.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Beispielverse in der Erklärung dürfen nicht im Aufgabenvorrat stehen, sonst liest man die Lösung ab.
+- Einsilbige Verben (lief, sang, sitzt) nie auf unbetonte Plätze setzen.

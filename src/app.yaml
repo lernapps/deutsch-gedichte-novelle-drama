@@ -1,10 +1,30 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: deutsch/texte-medien
+title: Gedichte, Novelle, Drama
+intro: |
+  Wie ist ein Gedicht, eine Novelle oder ein Drama gebaut, und was bewirkt der Bau? Du hörst den Takt eines Verses,
+  findest Bilder und Figuren der Sprache, steigst die Deutungstreppe hinauf und siehst, wie ein Drama in fünf Akten
+  seinem Ende zusteuert.
 languages: [de]
-chapters: [thema]
+chapters: [metrum]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+  - title: Joseph von Eichendorff, „Mondnacht“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Mondnacht
+  - title: Friedrich Schiller, „Würde der Frauen“ (Wikisource)
+    url: https://de.wikisource.org/wiki/W%C3%BCrde_der_Frauen
+  - title: Friedrich Schiller, „An die Freude“ (Zeno.org)
+    url: http://www.zeno.org/Literatur/M/Schiller,+Friedrich/Gedichte/Gedichte+(1776-1788)/An+die+Freude
+  - title: Friedrich Schiller, „Der Taucher“ (Zeno.org)
+    url: http://www.zeno.org/Literatur/M/Schiller,+Friedrich/Gedichte/Gedichte+(1789-1805)/Der+Taucher
+scope:
+  text: |
+    Die App erklärt den Bau von Gedichten, Novellen und geschlossenen Dramen und wie die Form die Aussage trägt.
+    Alle Lesetexte sind gemeinfrei, die Übungssätze sind für die App geschrieben.
+  out:
+    - Vers, Strophe, Reim, Vergleich und Metapher (nur wiederholt)
+    - lyrisches Ich, Motive, Kurzgeschichte (nur wiederholt)
+    - Reden und Werbung
+    - Deuten von Erzähltexten und die schriftliche Interpretation

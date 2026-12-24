@@ -1,0 +1,135 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Takt im Vers
+description: Betonte Silben hören und das Versmaß bestimmen.
+competencies: [metrum]
+scope: |
+  Silben sind betont oder unbetont. Ein Versfuß ist eine kleine Gruppe davon: Jambus (x X), Trochäus (X x),
+  Daktylus (X x x), Anapäst (x x X). Das Versmaß ist der Versfuß, der sich im Vers wiederholt. Am Versende darf
+  eine Silbe überstehen oder fehlen. Die Betonung richtet sich nach dem natürlichen Sprechen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Hör genau hin
+    blocks:
+      - type: single-choice
+        id: banane
+        text: Sprich „Banane“ laut. Welche Silbe klingt am lautesten und längsten?
+        options:
+          - text: Ba
+            correct: false
+            info: "Sag einmal BA-nane. Das klingt fremd. Ganz normal sprichst du Ba-NA-ne."
+          - text: na
+            correct: true
+            info: "Ba-NA-ne. Diese Silbe ist betont, die anderen sind unbetont."
+          - text: ne
+            correct: false
+            info: "Sag einmal Bana-NE. So spricht niemand. Das lauteste Stück ist in der Mitte."
+        explanation: In jedem Wort hat eine Silbe den Ton. Deshalb beginnt der Takt eines Verses beim Sprechen.
+  - type: section
+    id: regel
+    title: Betont und unbetont
+    blocks:
+      - type: text
+        text: |
+          Ich kann das Versmaß eines Gedichts bestimmen.
+
+          Beim Sprechen tragen manche Silben den Ton. Wir schreiben **X** für eine **betonte** und **x** für eine
+          **unbetonte** Silbe. Meist ist die Sache klar:
+
+          - In einem Wort mit mehreren Silben sprichst du eine lauter: GUR-ke, Pa-PIER.
+          - Ein Nomen oder Verb mit einer Silbe ist betont: **HUND**, **SINGT**.
+          - Ein Artikel, eine Präposition, „und“ oder „es“ ist meist unbetont: die, in, und.
+
+          **Die Probe:** Sprich das Wort allein und übertreibe den Ton einmal falsch. Klingt es seltsam, war es die
+          falsche Silbe.
+      - type: definition
+        term: Versfuß
+        explanation: Eine kleine Gruppe aus betonten und unbetonten Silben, die sich im Vers wiederholt.
+      - type: definition
+        term: Versmaß
+        explanation: Der Versfuß, der sich durch den Vers zieht.
+      - type: table
+        caption: Die vier Versfüße, je mit einem echten Vers
+        header: [Versfuß, Beispiel]
+        rows:
+          - ["**Jambus** x X", "Es war, als hätt’ der Himmel (Eichendorff)"]
+          - ["**Trochäus** X x", "Freude, schöner Götterfunken (Schiller)"]
+          - ["**Daktylus** X x x", "Ehret die Frauen! Sie flechten und weben (Schiller)"]
+          - ["**Anapäst** x x X", "Und es wallet und siedet und brauset und zischt (Schiller)"]
+      - type: example
+        title: So gehst du vor
+        blocks:
+          - type: text
+            text: |
+              Vers: „Die Katze malt ein buntes Bild.“
+
+              1. Silben: Die·Kat·ze·malt·ein·bun·tes·Bild
+              2. Betonung: x X x X x X x X
+              3. Gruppen: x X | x X | x X | x X. Immer unbetont, dann betont: ein **Jambus**.
+
+              Am Ende darf eine Silbe überstehen oder fehlen. In „Ehret die Frauen! Sie flechten und weben“ fehlt am
+              Ende eine unbetonte Silbe. Trotzdem ist es ein Daktylus.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Wer einfach abwechselnd x X x X setzt, ohne zu sprechen, liegt oft daneben. Ein Daktylus hat **zwei**
+              unbetonte Silben zwischen den Schlägen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Zuerst einzelne Wörter. Finde die betonte Silbe.
+      - type: vue-component
+        id: wort-betonen
+        component: Versmass
+        props:
+          modus: wort
+          woerter: { data: woerter }
+          texte: { data: versmass-texte }
+        examples:
+          accepted: [{ seed: 1, answer: { marken: [X, x] } }]
+          rejected: [{ seed: 1, answer: { marken: [x, X] } }]
+      - type: single-choice
+        id: fuss-muster
+        text: "Ein Vers hat das Muster X x x X x x X x x X. Welcher Versfuß ist das?"
+        options:
+          - text: Jambus
+            correct: false
+            info: "Beim Jambus wechselt x X. Hier stehen zwei unbetonte Silben zwischen den X."
+          - text: Anapäst
+            correct: false
+            info: "Der Anapäst beginnt mit zwei x: x x X. Dieser Vers beginnt mit X."
+          - text: Daktylus
+            correct: true
+            info: "X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Am Ende fehlt ein Stück."
+          - text: Trochäus
+            correct: false
+            info: "Beim Trochäus steht nur eine unbetonte Silbe zwischen zwei X."
+        explanation: Teile die Silben in Gruppen und zähle, wie viele unbetonte Silben zu einem X gehören und wo der Vers beginnt.
+      - type: text
+        text: Jetzt ganze Verse. Sprich jeden laut, bevor du markierst. Mit „Neue Aufgabe“ kommt der nächste.
+      - type: vue-component
+        id: vers-markieren
+        component: Versmass
+        props:
+          modus: vers
+          texte: { data: versmass-texte }
+        examples:
+          accepted: [{ seed: 1, answer: { marken: [X, x, x, X, x, x, X, x, x, X, x], fuss: daktylus } }]
+          rejected: [{ answer: { marken: [X, X], fuss: jambus } }]
+      - type: text
+        text: Zum Schluss echte Verse aus Gedichten. Hier hörst du, wie Dichter den Takt nutzen.
+      - type: vue-component
+        id: vers-echt
+        component: Versmass
+        props:
+          modus: gedicht
+          verse: { data: verse-echt }
+          texte: { data: versmass-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: { marken: [x, X, x, X, x, X], fuss: jambus } }
+          rejected: [{ seed: 1, answer: { marken: [x, X, x, X, x, X], fuss: trochaeus } }]
