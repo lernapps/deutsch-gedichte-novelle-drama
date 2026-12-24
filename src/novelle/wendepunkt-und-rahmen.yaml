@@ -1,0 +1,225 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wendepunkt und Rahmen
+description: Den Wendepunkt einer Novelle finden und Rahmen- und Binnenhandlung unterscheiden.
+competencies: [novelle]
+scope: |
+  Am Wendepunkt kippt die Lage. Bei einer Rahmenerzählung steht eine äußere Erzählung um eine innere, die
+  Binnenhandlung.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo kippt es?
+    blocks:
+      - type: single-choice
+        id: kippen
+        text: "Ein Junge gibt sich als Sportprofi aus. Alle glauben ihm. Dann steht sein alter Trainer vor ihm und sagt seinen Namen. Wo kippt die Lage?"
+        options:
+          - text: Als der Junge zum ersten Mal erzählt, er sei Profi.
+            correct: false
+            info: "Da beginnt die Lüge. Die Lage wird erst spannend."
+          - text: Als der Trainer seinen Namen sagt.
+            correct: true
+            info: "Jetzt ist alles anders, die Lüge ist offen."
+          - text: Als die anderen ihm glauben.
+            correct: false
+            info: "Sie glauben ihm noch, nichts kippt."
+        explanation: Am Wendepunkt ändert sich die Richtung der Handlung auf einen Schlag.
+  - type: section
+    id: regel
+    title: Wendepunkt und Rahmen
+    blocks:
+      - type: text
+        text: |
+          Ich kann den Wendepunkt einer Novelle finden und Rahmen und Binnenhandlung unterscheiden.
+
+          Der **Wendepunkt** kippt die Lage. Vorher steigt die Spannung, danach läuft die Handlung auf das Ende zu.
+
+          Beim **Rahmen** erzählt jemand, wie er an eine Geschichte kam. Die Geschichte selbst ist die **Binnenhandlung**.
+      - type: example
+        title: So gehst du vor
+        blocks:
+          - type: text
+            text: |
+              1. Wer erzählt, und wann spielt sein Erzählen?
+              2. Beginnt danach eine **zweite** Geschichte mit anderen Figuren und einer anderen Zeit? Dann hast du einen
+              Rahmen.
+              3. In der Geschichte: Wo ändert sich die Richtung?
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Die spannendste Stelle mit dem Wendepunkt verwechseln. Frag: Ändert sich hier, wie es weitergeht?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Zuerst Gottfried Kellers „Kleider machen Leute“. Lege die Sätze auf die Kurve.
+      - type: vue-component
+        id: kurve-keller
+        component: Erzaehlkurve
+        props:
+          modus: legen
+          geschichten: { data: erzaehlkurve-keller }
+          texte:
+            aufgabe: "Lege die Sätze zu „{titel}“ auf die Kurve."
+            zonen:
+              - { id: einleitung, name: Einleitung, frage: Wer wird vorgestellt? }
+              - { id: spannungsaufbau, name: Spannung, frage: Wo wird es enger? }
+              - { id: hoehepunkt, name: Wendepunkt, frage: Wo kippt die Lage? }
+              - { id: schluss, name: Schluss, frage: Wie geht es aus? }
+            vorrat: Sätze
+            zone: "Teil {n}, {zone}, {anzahl} Sätze"
+            platz: "Platz {platz} von {von}"
+            hoch: hoch
+            runter: runter
+            leer: noch leer
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Sätzen."
+            falschZone: "„{abschnitt}“ passt nicht zu „{gewaehlt}“. {grund}"
+            falschFolge: "Die Reihenfolge stimmt noch nicht. Schau auf „{abschnitt}“. {grund}"
+            leereZone: "Bei {zone} fehlt noch ein Satz. {frage}"
+            einHoehepunkt: Genau ein Satz gehört zum Wendepunkt.
+            unbeantwortet: Lege zuerst alle Sätze.
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "zonen":
+                      {
+                        "e": "einleitung",
+                        "s1": "spannungsaufbau",
+                        "s2": "spannungsaufbau",
+                        "h": "hoehepunkt",
+                        "z": "schluss",
+                      },
+                    "folge": ["s1", "s2"],
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "zonen":
+                      {
+                        "e": "einleitung",
+                        "s1": "schluss",
+                        "s2": "spannungsaufbau",
+                        "h": "hoehepunkt",
+                        "z": "schluss",
+                      },
+                    "folge": ["s2"],
+                  },
+              },
+            ]
+      - type: text
+        text: Jetzt Theodor Storms „Der Schimmelreiter“. Er hat einen Rahmen. Baue beide Treppen.
+      - type: vue-component
+        id: treppe-rahmen
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: { data: handlungen }
+          auswahl: rahmen
+          texte: &treppen
+            aufgabe: "Ordne die Schritte: {titel}."
+            stufe: "Stufe {n} von {von}: {name}"
+            ablegen: hier ablegen
+            vorrat: Schritte
+            hoch: hoch
+            runter: runter
+            hoehepunkt: Höhepunkt
+            fuss: Rahmen
+            ort: Ort
+            zeit: Zeit
+            bitteWaehlen: bitte wählen
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            lehre: Lehre
+            gelegt: "Liegt jetzt: {karte}"
+            zurueck: "Wieder im Vorrat: {karte}"
+            falschFolge: "„{schritt}“ steht noch nicht richtig. {grund}"
+            falschHoehepunkt: "{grund}"
+            falschFuss: "Prüfe {was}."
+            falschLehre: "{grund}"
+            unbeantwortet: Lege zuerst alle Schritte.
+        examples:
+          accepted: [{ seed: 1, answer: { "folge": ["r1", "r2", "r3", "r4"] } }]
+          rejected: [{ seed: 1, answer: { "folge": ["r2", "r1", "r3", "r4"] } }]
+      - type: vue-component
+        id: treppe-binnen
+        component: Handlungstreppe
+        props:
+          modus: ordnen
+          geschichten: { data: handlungen }
+          auswahl: binnen
+          texte: *treppen
+        examples:
+          accepted: [{ seed: 1, answer: { "folge": ["b1", "b2", "b3", "b4"] } }]
+          rejected: [{ seed: 1, answer: { "folge": ["b2", "b1", "b3", "b4"] } }]
+      - type: vue-component
+        id: rahmen-oder-binnen
+        component: Sortieren
+        props:
+          runden: { data: sortieren-rahmen }
+          anzahl: 6
+          texte:
+            karte: Rahmen oder Binnenhandlung?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Dieser Satz war knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "ritt": "rahmen",
+                    "hauke": "binnen",
+                    "schimmel": "binnen",
+                    "wirt": "rahmen",
+                    "deich": "binnen",
+                    "elke": "binnen",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "ritt": "binnen",
+                    "hauke": "binnen",
+                    "schimmel": "binnen",
+                    "wirt": "rahmen",
+                    "deich": "binnen",
+                    "elke": "binnen",
+                  },
+              },
+            ]
+      - type: single-choice
+        id: wende-keller
+        text: Warum ist die Schlittenfahrt der Wendepunkt in „Kleider machen Leute“?
+        options:
+          - text: Weil dort das Essen am besten ist.
+            correct: false
+            info: "Vom Essen hängt die Handlung nicht ab."
+          - text: Weil sich dort die Verlobung als möglich erweist.
+            correct: false
+            info: "Verlobt sind sie schon vorher."
+          - text: Weil die Verkleidung aufgedeckt wird und von da an alles anders läuft.
+            correct: true
+            info: "Vorher trägt die Verwechslung, danach muss er sich als Schneider behaupten."
+          - text: Weil es der letzte Satz der Novelle ist.
+            correct: false
+            info: "Danach geht die Handlung noch weiter."
+        explanation: Am Wendepunkt kippt, was vorher galt.

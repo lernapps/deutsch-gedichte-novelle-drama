@@ -1,0 +1,55 @@
+# Theodor Storm, „Der Schimmelreiter“ (1888), in eigenen Worten: Rahmen und Binnenhandlung als zwei Treppen.
+- {
+    "id": "rahmen",
+    "titel": "Der Rahmen",
+    "schritte":
+      [
+        {
+          "id": "r1",
+          "text": "Jemand erinnert sich, als Kind eine Geschichte in einem Zeitschriftenheft gelesen zu haben.",
+          "grund": "Das ist die äußerste Erzählebene, sie steht zuerst.",
+        },
+        {
+          "id": "r2",
+          "text": "Der Erzähler der gelesenen Geschichte reitet im Sturm über einen Deich und sieht einen Reiter auf einem Schimmel.",
+          "grund": "Erst nach der Erinnerung beginnt sein Ritt.",
+        },
+        {
+          "id": "r3",
+          "text": "Er findet Zuflucht in einem Wirtshaus, wo ein Schulmeister erzählen will.",
+          "grund": "Nach dem Ritt kommt er ins Haus.",
+        },
+        {
+          "id": "r4",
+          "text": "Nach der Erzählung endet die Nacht, und der Gast reist weiter.",
+          "grund": "Der Rahmen schließt sich nach der Binnengeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "binnen",
+    "titel": "Die Binnenhandlung über Hauke Haien",
+    "schritte":
+      [
+        {
+          "id": "b1",
+          "text": "Der junge Hauke Haien lernt, wie Deiche gebaut werden.",
+          "grund": "So beginnt die Geschichte im Inneren.",
+        },
+        {
+          "id": "b2",
+          "text": "Er wird Deichgraf und heiratet Elke.",
+          "grund": "Erst lernt er, dann bekommt er das Amt.",
+        },
+        {
+          "id": "b3",
+          "text": "Er lässt einen neuen, flacheren Deich bauen und reitet auf einem Schimmel.",
+          "grund": "Als Deichgraf setzt er seine Pläne um.",
+        },
+        {
+          "id": "b4",
+          "text": "In einer Sturmflut bricht der alte Deich, Elke und das Kind ertrinken, und Hauke stürzt sich in die Flut.",
+          "grund": "Das Ende der Binnengeschichte.",
+        },
+      ],
+  }

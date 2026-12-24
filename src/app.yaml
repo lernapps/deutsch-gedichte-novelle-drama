@@ -7,7 +7,7 @@ intro: |
   findest Bilder und Figuren der Sprache, steigst die Deutungstreppe hinauf und siehst, wie ein Drama in fünf Akten
   seinem Ende zusteuert.
 languages: [de]
-chapters: [metrum, bilder, gedicht]
+chapters: [metrum, bilder, gedicht, novelle, drama]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -29,6 +29,12 @@ sources:
     url: https://de.wikisource.org/wiki/Die_Stadt_(Storm)
   - title: Alfred Wolfenstein, „Städter“, Die gottlosen Jahre 1914 (Scan bei archive.org)
     url: https://archive.org/details/3322503
+  - title: Gottfried Keller, „Kleider machen Leute“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Kleider_machen_Leute
+  - title: Theodor Storm, „Der Schimmelreiter“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Der_Schimmelreiter
+  - title: Gotthold Ephraim Lessing, „Emilia Galotti“ (Wikisource)
+    url: https://de.wikisource.org/wiki/Emilia_Galotti
 scope:
   text: |
     Die App erklärt den Bau von Gedichten, Novellen und geschlossenen Dramen und wie die Form die Aussage trägt.

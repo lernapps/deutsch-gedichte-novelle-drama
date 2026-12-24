@@ -1,0 +1,118 @@
+# Karten zu den Steckbriefen.
+- {
+    "id": "k-begebenheit",
+    "art": "merkmal",
+    "text": "Im Mittelpunkt steht etwas Unerhörtes, noch nie Dagewesenes.",
+    "unterschied": "In der Kurzgeschichte ist es meist ein gewöhnlicher Alltagsmoment.",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "begebenheit", "grund": "„Unerhört“ heißt: außergewöhnlich." }],
+  }
+- {
+    "id": "k-rahmen",
+    "art": "merkmal",
+    "text": "Eine Erzählung rahmt eine zweite Geschichte ein.",
+    "unterschied": "Die Kurzgeschichte kommt ohne Rahmen aus und beginnt mitten im Geschehen.",
+    "zeigt":
+      [
+        {
+          "gattung": "novelle",
+          "merkmal": "rahmen",
+          "grund": "Rahmen und Binnenhandlung sind typisch für viele Novellen.",
+        },
+      ],
+  }
+- {
+    "id": "k-dingsymbol",
+    "art": "merkmal",
+    "text": "Ein auffälliger Gegenstand taucht mehrmals auf und bekommt besondere Bedeutung.",
+    "unterschied": "In der Novelle heißt das Dingsymbol, es hält die Geschichte zusammen.",
+    "zeigt": [{ "gattung": "novelle", "merkmal": "aufbau", "grund": "Das „Dingsymbol“ gehört zum straffen Bau." }],
+  }
+- {
+    "id": "k-offen",
+    "art": "merkmal",
+    "text": "Das Ende bleibt offen und wird nicht erklärt.",
+    "unterschied": "Eine Novelle führt die Begebenheit meist zu einem Abschluss.",
+    "zeigt":
+      [
+        {
+          "gattung": "kurzgeschichte",
+          "merkmal": "anfang",
+          "grund": "Das offene Ende ist typisch für die Kurzgeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "k-alltag",
+    "art": "merkmal",
+    "text": "Ein kurzer Ausschnitt aus dem Alltag wird gezeigt.",
+    "unterschied": "Die Novelle erzählt ein außergewöhnliches Ereignis.",
+    "zeigt":
+      [{ "gattung": "kurzgeschichte", "merkmal": "ausschnitt", "grund": "Der „Ausschnitt“ passt zur Kurzgeschichte." }],
+  }
+- {
+    "id": "k-sofort",
+    "art": "merkmal",
+    "text": "Die Geschichte beginnt ohne Einleitung mitten im Geschehen.",
+    "unterschied": "Die Novelle stellt Ort und Figuren meist erst vor.",
+    "zeigt": [{ "gattung": "kurzgeschichte", "merkmal": "anfang", "grund": "Der plötzliche Anfang ist typisch." }],
+  }
+- {
+    "id": "k-wende",
+    "art": "merkmal",
+    "text": "Die Handlung nimmt an einer Stelle eine deutliche Wende.",
+    "unterschied": "Beide haben einen Wendepunkt. In der Novelle gehört er zum Ereignis, das alles verändert.",
+    "zeigt":
+      [
+        { "gattung": "novelle", "merkmal": "wendepunkt", "grund": "Eine „Wende“ gehört zur Novelle." },
+        {
+          "gattung": "kurzgeschichte",
+          "merkmal": "wendepunkt",
+          "grund": "Eine „Wende“ gibt es oft auch in der Kurzgeschichte.",
+        },
+      ],
+  }
+- {
+    "id": "k-figuren",
+    "art": "merkmal",
+    "text": "Es wird von wenigen Figuren erzählt.",
+    "unterschied": "Beide Gattungen kommen mit wenigen Figuren aus.",
+    "zeigt":
+      [
+        { "gattung": "novelle", "merkmal": "aufbau", "grund": "Der straffe Bau braucht wenige Figuren." },
+        { "gattung": "kurzgeschichte", "merkmal": "ausschnitt", "grund": "Ein Ausschnitt zeigt wenige Figuren." },
+      ],
+  }
+- {
+    "id": "k-lesen",
+    "art": "merkmal",
+    "text": "Man kann die Geschichte in einem Zug lesen, meist in wenigen Minuten.",
+    "unterschied": "Eine Novelle ist deutlich länger.",
+    "zeigt":
+      [{ "gattung": "kurzgeschichte", "merkmal": "umfang", "grund": "Kürze ist ein Merkmal der Kurzgeschichte." }],
+  }
+- {
+    "id": "d-akte",
+    "text": "Das Stück ist in fünf Aufzüge eingeteilt.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "akte", "grund": "„Aufzüge“ sind Akte." }],
+  }
+- {
+    "id": "d-handlung",
+    "text": "Alles läuft auf ein einziges Ziel zu; eine Nebenhandlung fehlt.",
+    "zeigt":
+      [{ "gattung": "drama", "merkmal": "handlung", "grund": "„Ein einziges Ziel“: die einheitliche Handlung." }],
+  }
+- {
+    "id": "d-orte",
+    "text": "Die Szenen spielen im Stadtschloss des Prinzen, im Haus der Familie und in einem Lustschloss.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "orte", "grund": "Nur wenige „Orte“." }],
+  }
+- {
+    "id": "d-zeit",
+    "text": "Vom Morgen der Hochzeit bis zum Abend geschieht alles.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "zeit", "grund": "„Vom Morgen bis zum Abend“: ein Tag." }],
+  }
+- {
+    "id": "d-sprache",
+    "text": "Die Figuren reden gewählt, in geschliffenen Sätzen.",
+    "zeigt": [{ "gattung": "drama", "merkmal": "sprache", "grund": "„Gewählt“ heißt gehoben." }],
+  }

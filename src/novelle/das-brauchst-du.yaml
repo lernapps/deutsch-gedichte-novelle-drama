@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung zur Kurzgeschichte.
+recap: deutsch/kurzgeschichte
+recapTitles: { deutsch/kurzgeschichte: Kurzgeschichte }
+scope: |
+  Wiederholung: Merkmale der Kurzgeschichte.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann eine Kurzgeschichte erkennen.
+
+      - Sie ist **kurz** und zeigt einen Ausschnitt aus dem Alltag.
+      - Sie beginnt **plötzlich**, ohne Einleitung.
+      - Das **Ende** bleibt oft **offen**.
+
+      In diesem Kapitel lernst du ihre ältere Verwandte kennen: die Novelle.

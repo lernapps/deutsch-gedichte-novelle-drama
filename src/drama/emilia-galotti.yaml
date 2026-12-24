@@ -1,0 +1,213 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Emilia Galotti
+description: Lessings Trauerspiel auf die Kurve legen und als geschlossenes Drama erkennen.
+competencies: [geschlossenes-drama]
+scope: |
+  Gotthold Ephraim Lessing, „Emilia Galotti“ (1772): ein geschlossenes Drama in fünf Aufzügen über Willkür am Hof und
+  Tugend. Die Katastrophe wird knapp genannt und nach ihrer Funktion gefragt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Macht gegen Recht
+    blocks:
+      - type: single-choice
+        id: macht
+        text: "Ein Fürst will eine Frau, die einen anderen heiraten soll. Niemand darf ihm widersprechen. Was ist der Konflikt?"
+        options:
+          - text: Macht und Willkür stehen gegen das Recht und die Selbstbestimmung.
+            correct: true
+            info: "Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren."
+          - text: Zwei Familien streiten um ein Haus.
+            correct: false
+            info: "Von einem Haus ist nicht die Rede."
+          - text: Ein Fest wird falsch geplant.
+            correct: false
+            info: "Es geht nicht um die Planung."
+        explanation: In „Emilia Galotti“ steht die Willkür eines Hofes gegen die Tugend einer Familie.
+  - type: section
+    id: regel
+    title: Das Stück und sein Bau
+    blocks:
+      - type: text
+        text: |
+          Ich kann ein geschlossenes Drama an seinem Bau erkennen.
+
+          Lessings Trauerspiel (1772) spielt an einem Tag an wenigen Orten. **Figuren:** Prinz Hettore Gonzaga, sein
+          Kammerherr Marinelli, Emilia, ihre Eltern Odoardo und Claudia, Graf Appiani und die Gräfin Orsina, die frühere
+          Geliebte des Prinzen.
+      - type: table
+        caption: Woran du ein geschlossenes Drama erkennst.
+        header: [Merkmal, Geschlossenes Drama]
+        rows:
+          - ["Aufbau", "meist fünf Akte, einheitliche Handlung"]
+          - ["Orte und Zeit", "wenige Orte, kurze Zeit"]
+          - ["Sprache", "gehoben, klar gebaut"]
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Fünf Akte“ allein genügt nicht. Prüfe Handlung, Orte, Zeit und Sprache.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: kurve-emilia
+        component: Erzaehlkurve
+        props:
+          modus: legen
+          geschichten: { data: erzaehlkurve-drama }
+          auswahl: emilia
+          texte:
+            aufgabe: "Lege die Ereignisse aus „{titel}“ auf die Kurve. Markiere dann das retardierende Moment."
+            zonen:
+              - { id: einleitung, name: Exposition, frage: Wer und was wird vorgestellt? }
+              - { id: spannungsaufbau, name: Steigende Handlung, frage: Wo wird der Konflikt größer? }
+              - { id: hoehepunkt, name: Höhepunkt, frage: Wo wendet sich die Handlung? }
+              - { id: fallend, name: Fallende Handlung, frage: Welche Folgen laufen ab? }
+              - { id: schluss, name: Katastrophe, frage: Wie endet es? }
+            vorrat: Ereignisse
+            zone: "Teil {n}, {zone}, {anzahl} Ereignisse"
+            platz: "Platz {platz} von {von}"
+            hoch: hoch
+            runter: runter
+            leer: noch leer
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Ereignissen."
+            falschZone: "„{abschnitt}“ passt nicht zu „{gewaehlt}“. {grund}"
+            falschFolge: "Die Reihenfolge stimmt noch nicht. Schau auf „{abschnitt}“. {grund}"
+            leereZone: "Bei {zone} fehlt noch ein Ereignis. {frage}"
+            einHoehepunkt: Genau ein Ereignis gehört zum Höhepunkt.
+            unbeantwortet: Lege zuerst alle Ereignisse und markiere das retardierende Moment.
+            retardKnopf: retardierendes Moment
+            falschRetard: "„{abschnitt}“ ist nicht das retardierende Moment. Frag dich: Gibt es hier noch einmal Hoffnung auf einen anderen Ausgang?"
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "zonen":
+                      {
+                        "e": "einleitung",
+                        "s1": "spannungsaufbau",
+                        "h": "hoehepunkt",
+                        "f1": "fallend",
+                        "f2": "fallend",
+                        "z": "schluss",
+                      },
+                    "folge": ["s1"],
+                    "retardierend": "f2",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "zonen":
+                      {
+                        "e": "einleitung",
+                        "s1": "schluss",
+                        "h": "hoehepunkt",
+                        "f1": "fallend",
+                        "f2": "fallend",
+                        "z": "schluss",
+                      },
+                    "folge": [],
+                    "retardierend": "f2",
+                  },
+              },
+            ]
+      - type: vue-component
+        id: merkmale-drama
+        component: Steckbrief
+        props:
+          modus: stelle-merkmal
+          gattungen: { data: steckbriefe }
+          karten: { data: steckbrief-karten }
+          gattung: drama
+          anzahl: 5
+          texte:
+            aufgabe: "Ordne die Aussagen über Lessings Stück den Feldern im Steckbrief ({a}) zu."
+            beide: beide
+            ablegen: hier ablegen
+            vorrat: Aussagen
+            feld: "{ziel}, {n} Aussagen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Aussagen."
+            falschMerkmal: "„{karte}“ passt nicht zu „{gewaehlt}“. Achte auf {signal}."
+            falschGattung: "{karte}"
+            unbeantwortet: Lege zuerst jede Aussage auf ein Feld.
+            weitere: "Insgesamt liegen {n} Aussagen noch falsch."
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "d-sprache": "sprache",
+                    "d-akte": "akte",
+                    "d-orte": "orte",
+                    "d-handlung": "handlung",
+                    "d-zeit": "zeit",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "d-sprache": "akte",
+                    "d-akte": "akte",
+                    "d-orte": "orte",
+                    "d-handlung": "handlung",
+                    "d-zeit": "zeit",
+                  },
+              },
+            ]
+      - type: single-choice
+        id: katastrophe-wozu
+        text: Das Stück endet damit, dass Emilia durch die Hand ihres Vaters stirbt. Welche Funktion hat dieses Ende?
+        options:
+          - text: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
+            correct: true
+            info: "Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an."
+          - text: Es belohnt den Prinzen für seine Hartnäckigkeit.
+            correct: false
+            info: "Der Prinz verliert Emilia. Das Stück stellt ihn bloß."
+          - text: Es zeigt, dass Liebe immer siegt.
+            correct: false
+            info: "Hier siegt nichts davon."
+          - text: Es beendet das Stück möglichst heiter.
+            correct: false
+            info: "Ein Trauerspiel endet unglücklich."
+        explanation: Man fragt, was das Ende über den Konflikt sagt, nicht nur, was passiert.
+      - type: open-task
+        id: konflikt-erklaeren
+        task: |
+          Erkläre in drei bis fünf Sätzen, warum „Emilia Galotti“ ein geschlossenes Drama ist, und was der Konflikt
+          zwischen Hof und Familie bedeutet.
+        points:
+          - { text: Du nennst zwei Merkmale des geschlossenen Dramas., source: /drama/emilia-galotti/#regel }
+          - {
+              text: "Du beschreibst den Konflikt zwischen Macht des Hofes und Tugend.",
+              source: /drama/emilia-galotti/#einstieg,
+            }
+          - {
+              text: "Du verwechselst das retardierende Moment nicht mit dem Höhepunkt.",
+              source: /drama/fuenf-akte/#regel,
+            }
+          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+        solution: |
+          „Emilia Galotti“ ist ein geschlossenes Drama, weil eine einheitliche Handlung in fünf Aufzügen an wenigen
+          Orten und an einem Tag abläuft. Der Konflikt: Der Prinz setzt seine Wünsche mit Gewalt durch, und die
+          Familie kann sich nur auf ihre Tugend berufen. So zeigt das Stück, wie schutzlos Menschen gegenüber
+          unbeschränkter Macht sind.

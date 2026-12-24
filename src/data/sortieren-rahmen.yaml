@@ -1,0 +1,46 @@
+# Sätze aus dem „Schimmelreiter“-Inhalt: Rahmen oder Binnenhandlung?
+- id: rahmen
+  auftrag: "Storms „Schimmelreiter“ hat einen Rahmen und eine Geschichte im Inneren. Was gehört wozu?"
+  faecher:
+    - { id: rahmen, name: Rahmen }
+    - { id: binnen, name: Binnenhandlung }
+  karten:
+    - {
+        id: heft,
+        fach: rahmen,
+        text: Als Kind liest jemand die Geschichte in einem Zeitschriftenheft.,
+        hinweis: "Wird hier erzählt, wie man an die Geschichte kam?",
+      }
+    - {
+        id: ritt,
+        fach: rahmen,
+        text: Ein Reisender sieht im Sturm einen Reiter auf einem Schimmel.,
+        hinweis: "Wann begegnet ihm der Reiter: in der alten Geschichte oder auf seiner Reise?",
+      }
+    - {
+        id: wirt,
+        fach: rahmen,
+        text: Im Wirtshaus beginnt ein Schulmeister zu erzählen.,
+        hinweis: "Ist das schon die Geschichte von Hauke oder der Anlass dafür?",
+      }
+    - {
+        id: ende,
+        fach: rahmen,
+        text: Am Morgen reist der Gast weiter.,
+        hinweis: "Wer reist hier, eine Figur aus der alten Geschichte?",
+      }
+    - { id: hauke, fach: binnen, text: Hauke Haien lernt als Junge den Deichbau., hinweis: "Wer handelt hier?" }
+    - {
+        id: elke,
+        fach: binnen,
+        text: Er wird Deichgraf und heiratet Elke.,
+        hinweis: "Passiert das auf der Reise oder in der erzählten Geschichte?",
+      }
+    - { id: deich, fach: binnen, text: Ein neuer Deich wird gebaut., hinweis: "Steht hier Hauke im Mittelpunkt?" }
+    - {
+        id: schimmel,
+        fach: binnen,
+        text: Hauke reitet auf seinem Schimmel in die Flut.,
+        hinweis: "Ist das derselbe Augenblick wie der Ritt des Reisenden?",
+        grenzfall: "Der Schimmelreiter taucht im Rahmen als Erscheinung auf, Haukes Ritt in die Flut aber gehört zur erzählten Geschichte.",
+      }

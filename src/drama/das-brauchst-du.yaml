@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wiederholung zum Aufbau eines Dramas.
+recap: deutsch/drama-aufbau
+recapTitles: { deutsch/drama-aufbau: Aufbau eines Dramas }
+scope: |
+  Wiederholung: Bauteile eines Dramas.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann in einem Drama Akt, Szene, Dialog, Monolog und Regieanweisung unterscheiden.
+
+      - Ein Drama ist für die **Bühne** gemacht. Im **Dialog** sprechen mehrere, im **Monolog** spricht eine Figur allein.
+      - Es ist in **Akte** (Aufzüge) und **Szenen** (Auftritte) gegliedert.
+      - **Regieanweisungen** sagen, was man sieht und tut.
