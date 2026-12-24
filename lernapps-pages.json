@@ -1,0 +1,140 @@
+{
+  "format": 1,
+  "strand": "deutsch/texte-medien",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "metrum/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/vers-strophe-reim"
+    },
+    {
+      "path": "metrum/versfuss/",
+      "title": "Der Takt im Vers",
+      "competencies": [
+        "metrum"
+      ]
+    },
+    {
+      "path": "metrum/umbauen-und-brechen/",
+      "title": "Den Takt umbauen und brechen",
+      "competencies": [
+        "metrum"
+      ]
+    },
+    {
+      "path": "bilder/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/vergleich-und-metapher"
+    },
+    {
+      "path": "bilder/figuren/",
+      "title": "Rhetorische Figuren erkennen",
+      "competencies": [
+        "rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "bilder/wirkung/",
+      "title": "Was eine Figur bewirkt",
+      "competencies": [
+        "rhetorische-figuren"
+      ]
+    },
+    {
+      "path": "bilder/symbol/",
+      "title": "Symbole",
+      "competencies": [
+        "symbol"
+      ]
+    },
+    {
+      "path": "gedicht/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/lyrisches-ich"
+    },
+    {
+      "path": "gedicht/motiv/",
+      "title": "Und noch das Motiv",
+      "recap": "deutsch/motiv-erkennen"
+    },
+    {
+      "path": "gedicht/treppe/",
+      "title": "Vom Takt und Bild zur Deutung",
+      "competencies": [
+        "gedicht-form-und-inhalt"
+      ]
+    },
+    {
+      "path": "gedicht/vergleich/",
+      "title": "Zwei Städte vergleichen",
+      "competencies": [
+        "gedichte-vergleichen"
+      ]
+    },
+    {
+      "path": "novelle/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kurzgeschichte"
+    },
+    {
+      "path": "novelle/merkmale/",
+      "title": "Was macht eine Novelle aus?",
+      "competencies": [
+        "novelle"
+      ]
+    },
+    {
+      "path": "novelle/wendepunkt-und-rahmen/",
+      "title": "Wendepunkt und Rahmen",
+      "competencies": [
+        "novelle"
+      ]
+    },
+    {
+      "path": "novelle/am-werk/",
+      "title": "Am Text belegen",
+      "competencies": [
+        "novelle"
+      ]
+    },
+    {
+      "path": "drama/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/drama-aufbau"
+    },
+    {
+      "path": "drama/fuenf-akte/",
+      "title": "Fünf Teile auf der Kurve",
+      "competencies": [
+        "geschlossenes-drama"
+      ]
+    },
+    {
+      "path": "drama/emilia-galotti/",
+      "title": "Emilia Galotti",
+      "competencies": [
+        "geschlossenes-drama"
+      ]
+    },
+    {
+      "path": "dialog/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/figurenkonstellation"
+    },
+    {
+      "path": "dialog/verlauf-und-absicht/",
+      "title": "Verlauf und Absicht",
+      "competencies": [
+        "dialog-analysieren"
+      ]
+    },
+    {
+      "path": "dialog/beziehung/",
+      "title": "Die Beziehung der Figuren",
+      "competencies": [
+        "dialog-analysieren"
+      ]
+    }
+  ]
+}
