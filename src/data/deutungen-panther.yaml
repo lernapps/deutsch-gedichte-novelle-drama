@@ -1,0 +1,43 @@
+# Bausteine für die Deutungstreppe zu Rilkes „Der Panther“. Zeilen = Verse, ohne Leerzeilen gezählt.
+- { id: kaefig-b, kette: kaefig, stufe: 1, text: "Form: Das Wort „Stäbe“ kommt in der ersten Strophe mehrmals vor." }
+- { id: kaefig-e, kette: kaefig, stufe: 2, zitat: "als ob es tausend Stäbe gäbe", zeilen: [3] }
+- { id: kaefig-d1, kette: kaefig, stufe: 3, text: "Die Gitter füllen für den Panther die ganze Welt aus." }
+- { id: kaefig-d2, kette: kaefig, stufe: 3, text: "Der Käfig nimmt dem Tier den Blick auf alles andere." }
+- { id: kraft-b, kette: kraft, stufe: 1, text: "Bild: Der Gang wird mit einem Tanz verglichen." }
+- { id: kraft-e, kette: kraft, stufe: 2, zitat: "ist wie ein Tanz von Kraft um eine Mitte", zeilen: [7] }
+- { id: kraft-d1, kette: kraft, stufe: 3, text: "Die Kraft ist noch da, aber sie kann nur im Kreis gehen." }
+- { id: wille-b, kette: wille, stufe: 1, text: "Bild: In der Mitte des Kreises steht etwas, das betäubt ist." }
+- { id: wille-e, kette: wille, stufe: 2, zitat: "in der betäubt ein großer Wille steht", zeilen: [8] }
+- { id: wille-d1, kette: wille, stufe: 3, text: "Die Gefangenschaft hat den starken Willen lahmgelegt." }
+- { id: takt-b, kette: takt, stufe: 1, text: "Klang: Alle Verse sind Jamben, der letzte ist kürzer als die anderen." }
+- { id: takt-e, kette: takt, stufe: 2, zitat: "und hört im Herzen auf zu sein", zeilen: [12] }
+- {
+    id: takt-d1,
+    kette: takt,
+    stufe: 3,
+    text: "Das Bild, das eindringt, erlischt im Inneren, so plötzlich wie der Vers endet.",
+  }
+- {
+    id: h-gefangen,
+    stufe: 4,
+    ketten: [kaefig, kraft, wille, takt],
+    text: "Die Gefangenschaft trennt den Panther von der Welt und lähmt, was in ihm lebendig ist.",
+  }
+- { id: h-welt, stufe: 4, ketten: [kaefig, takt], text: "Von der Welt draußen kommt im Panther nichts mehr an." }
+- { id: h-kraft, stufe: 4, ketten: [kraft, wille], text: "Kraft und Wille sind noch da, finden aber kein Ziel." }
+- {
+    id: fehl-wirkung,
+    passt: false,
+    fehler: wirkung-ohne-beobachtung,
+    text: "Das Gedicht wirkt dadurch sehr spannend und schön.",
+  }
+- { id: fehl-frei, passt: false, fehler: ohne-grundlage, text: "Der Panther freut sich darauf, bald frei zu sein." }
+- {
+    id: fehl-zoo,
+    passt: false,
+    fehler: nacherzaehlung,
+    text: "Ein Panther läuft im Zoo herum und schaut manchmal hin.",
+  }
+- { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Das Gedicht handelt von den Augen eines Tieres." }
+- { id: blick-e, stufe: 2, zitat: "so müd geworden, daß er nichts mehr hält", zeilen: [2] }
+- { id: vorhang-e, stufe: 2, zitat: "Dann geht ein Bild hinein", zeilen: [10] }

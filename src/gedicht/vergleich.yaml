@@ -1,0 +1,273 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwei Städte vergleichen
+description: Storms „Die Stadt“ und Wolfensteins „Städter“ vergleichen.
+competencies: [gedichte-vergleichen]
+scope: |
+  Gedichte zum selben Motiv vergleicht man: gleiches Motiv, Unterschiede in Haltung und Form, immer mit Belegen aus
+  beiden. Ein Vergleichssatz nennt beide Gedichte und das, worin sie sich gleichen oder unterscheiden.
+blocks:
+  - type: section
+    id: einstieg
+    title: Stadt ist nicht gleich Stadt
+    blocks:
+      - type: single-choice
+        id: zwei-staedte
+        text: "Ein Gedicht heißt „Die Stadt“, das andere „Städter“. Was kannst du vor dem Lesen nur vermuten?"
+        options:
+          - text: Beide beschreiben Städte gleich.
+            correct: false
+            info: "Das Motiv kann gleich sein, die Haltung verschieden."
+          - text: Eines schaut auf den Ort, das andere auf die Menschen darin.
+            correct: true
+            info: "„Die Stadt“ nennt den Ort, „Städter“ die Menschen. Das prüfst du jetzt am Text."
+          - text: Beide sind fröhlich.
+            correct: false
+            info: "Darüber sagen die Titel nichts."
+        explanation: Titel geben eine Vermutung, der Text entscheidet.
+  - type: section
+    id: regel
+    title: So vergleichst du
+    blocks:
+      - type: text
+        text: |
+          Ich kann zwei Gedichte zum selben Motiv vergleichen.
+
+          1. Für **jedes** Gedicht eine Treppe: Beobachtung, Beleg, Deutung, Hypothese.
+          2. Dann nebeneinander: Was ist **gemeinsam**? Was ist **verschieden**? Haltung des lyrischen Ichs, Bilder, Form.
+          3. Ein **Vergleichssatz** nennt beide und das, worin sie sich unterscheiden.
+      - type: example
+        title: Ein Vergleichssatz
+        blocks:
+          - type: text
+            text: |
+              „Während das erste Gedicht den Wald als Ort der Ruhe zeigt (V. 2), wird er im zweiten zum Ort der Angst (V.
+              5).“
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              Zwei Nacherzählungen nebeneinander. Vergleiche Punkt für Punkt, sonst steht kein Vergleich da.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Lies zuerst „Städter“ und suche seine Vergleiche.
+      - type: vue-component
+        id: vergleiche-markieren
+        component: MarkingExercise
+        props:
+          text: { file: staedter }
+          credit: { file: staedter, as: credit }
+          tasks:
+            - task: "Markiere die drei Vergleiche mit „wie“: das, womit verglichen wird."
+              category: Vergleich
+              passages: ["wie Löcher eines Siebes", "wie Gewürgte", "wie Haut"]
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: [{ quote: "wie Löcher eines Siebes" }, { quote: "wie Gewürgte" }, { quote: "wie Haut" }],
+              }
+          rejected: [{ seed: 1, answer: [{ quote: "Fenster beieinander" }] }]
+      - type: text
+        text: Baue eine Treppe zu „Die Stadt“ und eine zu „Städter“.
+      - type: vue-component
+        id: treppe-stadt
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: die-stadt }
+          credit: { file: die-stadt, as: credit }
+          bausteine: { data: deutungen-stadt }
+          texte: &treppe
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese?
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: "Was fällt an Form, Klang, Bild auf?" }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es im ganzen Gedicht? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Das Gedicht zum Nachlesen
+            zeilen: Gedicht mit Versnummern
+            zeilename: "Vers {zeile}"
+            zeileKurz: "V. {zeile}"
+            zeilenKurz: "V. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt ein Beleg zu einer Deutung, wähle ihn aus.
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "„{baustein}“ sagt, was etwas bedeutet. Als Beobachtung darf nur stehen, was man im Gedicht sieht oder hört."
+              obenBeobachtung: "„{baustein}“ beschreibt nur, was da ist. Das ist noch keine Deutung. Schau um Vers {zeile}."
+              belegVerlegt: "„{baustein}“ ist ein Zitat. Auf welche Stufe gehören Zitate?"
+              keinBeleg: "„{baustein}“ ist kein Zitat. Auf der Stufe Beleg stehen nur Wörter aus dem Gedicht mit Vers."
+              deutungTief: "„{baustein}“ sagt, was es bedeutet, und gehört höher als {stufe}."
+              hypotheseTief: "„{baustein}“ spricht über das ganze Gedicht. Das ist nicht nur eine Stelle."
+              zuHoch: "„{baustein}“ liegt auf {stufe} zu hoch. Spricht der Satz über das ganze Gedicht?"
+              passtDoch: "„{baustein}“ passt doch in die Treppe. Sieh dir Vers {zeile} an."
+              belegAnderes: "„{baustein}“ belegt etwas anderes, als du meinst. Lies den Vers noch einmal."
+              ohneGrundlage: "Lies „{baustein}“ und frag: Welcher Vers sagt das? Findest du keinen, gehört der Satz nicht auf {stufe}."
+              nacherzaehlung: "„{baustein}“ erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "„{baustein}“ greift nur eine Stelle heraus. Erklärt es auch die anderen Verse?"
+              wirkungOhne: "„{baustein}“ behauptet eine Wirkung, ohne zu sagen, woran man sie im Text sieht."
+              fehltBeleg: "Unter „{baustein}“ fehlt noch der passende Beleg."
+              paarFalsch: "Lies den gewählten Beleg zu „{baustein}“ noch einmal. Zeigt er das wirklich?"
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    herz-b: 1,
+                    h-liebe: 4,
+                    herz-e: 2,
+                    herz-d1: 3,
+                    grau-b: 1,
+                    fehl-eng: 0,
+                    grau-d1: 3,
+                    grau-e: 2,
+                    "paar:grau-d1": grau-e,
+                    "paar:herz-d1": herz-e,
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    herz-b: 2,
+                    h-liebe: 4,
+                    herz-e: 2,
+                    herz-d1: 3,
+                    grau-b: 1,
+                    fehl-eng: 0,
+                    grau-d1: 3,
+                    grau-e: 2,
+                    "paar:grau-d1": grau-e,
+                    "paar:herz-d1": herz-e,
+                  },
+              },
+            ]
+      - type: vue-component
+        id: treppe-staedter
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: staedter }
+          credit: { file: staedter, as: credit }
+          bausteine: { data: deutungen-staedter }
+          texte: *treppe
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    allein-b: 1,
+                    h-einsam: 4,
+                    allein-e: 2,
+                    allein-d1: 3,
+                    eng-b: 1,
+                    fehl-eng: 0,
+                    eng-d1: 3,
+                    eng-e: 2,
+                    "paar:eng-d1": eng-e,
+                    "paar:allein-d1": allein-e,
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    allein-b: 2,
+                    h-einsam: 4,
+                    allein-e: 2,
+                    allein-d1: 3,
+                    eng-b: 1,
+                    fehl-eng: 0,
+                    eng-d1: 3,
+                    eng-e: 2,
+                    "paar:eng-d1": eng-e,
+                    "paar:allein-d1": allein-e,
+                  },
+              },
+            ]
+      - type: vue-component
+        id: gemeinsam-verschieden
+        component: Sortieren
+        props:
+          runden: { data: sortieren-vergleich }
+          anzahl: 6
+          texte:
+            karte: Für welches Gedicht gilt das?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diese Aussage an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jede Aussage zu.
+            grenzfall: Gut gelöst. Diese Aussagen waren knifflig
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    stille: beide,
+                    allein: wolfenstein,
+                    stadt: beide,
+                    liebe: storm,
+                    form: beide,
+                    vergleiche: wolfenstein,
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    stille: wolfenstein,
+                    allein: wolfenstein,
+                    stadt: beide,
+                    liebe: storm,
+                    form: beide,
+                    vergleiche: wolfenstein,
+                  },
+              },
+            ]
+      - type: open-task
+        id: vergleichssatz
+        task: |
+          Schreib einen Vergleich in drei bis fünf Sätzen: Wie zeigen Storm und Wolfenstein die Stadt? Nenne eine
+          Gemeinsamkeit und einen Unterschied und belege beides mit Versangaben.
+        points:
+          - { text: Du nennst beide Gedichte und beide Dichter., source: /gedicht/vergleich/#regel }
+          - {
+              text: "Du nennst eine Gemeinsamkeit und einen Unterschied, Punkt für Punkt.",
+              source: /gedicht/vergleich/#regel,
+            }
+          - { text: "Jede Aussage hat eine Versangabe aus dem richtigen Gedicht.", source: /gedicht/treppe/#regel }
+          - { text: "Du sagst auch, was die Form oder ein Bild bewirkt.", source: /gedicht/treppe/#regel }
+        solution: |
+          Beide Gedichte haben das Motiv Stadt und schildern eine bedrückende Seite: Bei Storm drückt „der Nebel“ die
+          „Dächer schwer“ (V. 3), bei Wolfenstein sehen die Straßen „wie Gewürgte“ aus (V. 4). Der Unterschied liegt in
+          der Haltung: Storms lyrisches Ich hängt „mit ganzem Herzen“ an seiner Stadt (V. 11), bei Wolfenstein fühlt sich
+          jeder „alleine“ (V. 14). Die wiederholte Anrede „auf dir, auf dir“ (V. 14) klingt warm, die Vergleiche bei
+          Wolfenstein dagegen kalt und bedrängend.

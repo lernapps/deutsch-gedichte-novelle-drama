@@ -182,7 +182,7 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Ja, die übrigen Seiten folgen diesem Muster. (Orchestrator) Zu 1: gebaute Sätze dürfen üben, belegen aber nichts. Zu 2: Betonungen vor Veröffentlichen belegen, sonst Wort aus dem Generator nehmen.
 - [x] Seite metrum/umbauen-und-brechen: Versmaß umbauen, Strophe aus Der Panther, offener Vers
-- [ ] Kapitel bilder: Stilfigur mit Generator, Wirkung, Symbol an Zwei Segel
+- [x] Kapitel bilder: Stilfigur mit Generator, Wirkung, Symbol an Zwei Segel
 - [ ] Kapitel gedicht: Deutungstreppe am Panther, Vergleich Die Stadt und Städter
 - [ ] Kapitel novelle: Steckbrief, Erzählkurve mit Wendepunkt, Rahmen und Binnenhandlung, Auszüge
 - [ ] Kapitel drama: fünf Akte auf der Kurve, Steckbrief, Emilia Galotti

@@ -7,7 +7,7 @@ intro: |
   findest Bilder und Figuren der Sprache, steigst die Deutungstreppe hinauf und siehst, wie ein Drama in fünf Akten
   seinem Ende zusteuert.
 languages: [de]
-chapters: [metrum, bilder]
+chapters: [metrum, bilder, gedicht]
 sources:
   - title: Lernlandkarte Deutsch (lernapps.net)
     url: https://lernapps.net/apps/map/deutsch/
@@ -25,6 +25,10 @@ sources:
     url: https://de.wikisource.org/wiki/Der_Panther
   - title: Conrad Ferdinand Meyer, „Zwei Segel“, Gedichte 1882 (Wikisource)
     url: https://de.wikisource.org/wiki/Zwei_Segel
+  - title: Theodor Storm, „Die Stadt“, Gedichte 1889 (Wikisource)
+    url: https://de.wikisource.org/wiki/Die_Stadt_(Storm)
+  - title: Alfred Wolfenstein, „Städter“, Die gottlosen Jahre 1914 (Scan bei archive.org)
+    url: https://archive.org/details/3322503
 scope:
   text: |
     Die App erklärt den Bau von Gedichten, Novellen und geschlossenen Dramen und wie die Form die Aussage trägt.

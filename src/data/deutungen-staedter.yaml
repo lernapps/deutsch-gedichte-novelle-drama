@@ -1,0 +1,22 @@
+# Bausteine zu Wolfensteins „Städter“. Verse ohne Leerzeilen gezählt.
+- { id: eng-b, kette: eng, stufe: 1, text: "Bild: Häuser werden beschrieben, als könnten sie greifen und würgen." }
+- { id: eng-e, kette: eng, stufe: 2, zitat: "drängend fassen", zeilen: [2] }
+- { id: eng-d1, kette: eng, stufe: 3, text: "Die Stadt ist bedrängend eng, als wäre sie lebendig und feindlich." }
+- { id: allein-b, kette: allein, stufe: 1, text: "Am Ende steht das Wort „alleine“ für sich, nach einem Doppelpunkt." }
+- { id: allein-e, kette: allein, stufe: 2, zitat: "Steht ein jeder fern und fühlt: alleine", zeilen: [14] }
+- { id: allein-d1, kette: allein, stufe: 3, text: "Trotz aller Nähe bleibt jeder einsam." }
+- {
+    id: h-einsam,
+    stufe: 4,
+    ketten: [eng, allein],
+    text: "In der Großstadt sind die Menschen eng zusammengedrängt und dennoch jeder für sich allein.",
+  }
+- { id: fehl-wirkung, passt: false, fehler: wirkung-ohne-beobachtung, text: "Das Gedicht wirkt sehr eindrucksvoll." }
+- { id: fehl-freunde, passt: false, fehler: ohne-grundlage, text: "Die Städter sind gute Freunde und helfen einander." }
+- {
+    id: fehl-nach,
+    passt: false,
+    fehler: nacherzaehlung,
+    text: "Menschen fahren mit der Straßenbahn und unterhalten sich.",
+  }
+- { id: fehl-eng, passt: false, fehler: hypothese-eng, text: "Das Gedicht handelt von dünnen Wänden." }

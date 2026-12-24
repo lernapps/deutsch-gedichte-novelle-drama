@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vom Takt und Bild zur Deutung
+description: Mit Beobachtung, Beleg, Deutung und Hypothese zeigen, wie die Form die Aussage trägt.
+competencies: [gedicht-form-und-inhalt]
+scope: |
+  Eine Deutung beginnt mit einer Beobachtung an Form, Klang oder Bild, belegt sie mit Versangabe und sagt dann, was sie
+  bedeutet. Die Hypothese fasst das ganze Gedicht zusammen und wird an den Belegen geprüft.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist mehr wert?
+    blocks:
+      - type: single-choice
+        id: zwei-saetze
+        text: "Zwei Schüler schreiben über ein Gedicht. Welcher Satz zeigt, woher die Deutung kommt?"
+        options:
+          - text: Das Gedicht wirkt traurig.
+            correct: false
+            info: "Kein Wort sagt, woran man das merkt."
+          - text: "Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist."
+            correct: true
+            info: "Beobachtung (Wiederholung), Beleg (V. 1, 3, 4) und Deutung (eng) stehen zusammen."
+          - text: Das Gedicht ist gut, weil es sich reimt.
+            correct: false
+            info: "Ein Urteil über die Qualität ist keine Deutung."
+        explanation: Eine Deutung braucht eine Beobachtung, die man am Text zeigen kann.
+  - type: section
+    id: regel
+    title: Die Deutungstreppe
+    blocks:
+      - type: text
+        text: |
+          Ich kann zeigen, wie die Form eines Gedichts seine Aussage trägt.
+
+          Du steigst vier Stufen: **Beobachtung** (Form, Klang oder Bild), **Beleg** (Zitat mit Vers, „V.“), **Deutung** (was
+          bedeutet es?), **Hypothese** (worum geht es im ganzen Gedicht?).
+
+          **Prüfen:** Widerspricht ein Vers deiner Hypothese, änderst du sie, oder du verwirfst sie, wenn nichts sie stützt.
+      - type: example
+        title: Eine Kette an zwei Versen
+        blocks:
+          - type: text
+            text: |
+              Verse: „Der Morgen kam, der Morgen ging, / und niemand kam.“
+
+              1. Beobachtung: „kam“ steht in beiden Versen.
+              2. Beleg: „und niemand kam“ (V. 2)
+              3. Deutung: Die Zeit vergeht, aber das Erwartete bleibt aus.
+      - type: note
+        title: Der typische Fehler
+        blocks:
+          - type: text
+            text: |
+              **Wirkung ohne Beobachtung:** „Das klingt schön und spannend.“ Frag bei jeder Deutung: Woran im Text sehe
+              ich das?
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Erst eine Kette, dann zwei. Tippe einen Baustein an, dann die Stufe.
+      - type: vue-component
+        id: eine-kette
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 1
+          text: { file: der-panther }
+          credit: { file: der-panther, as: credit }
+          bausteine: { data: deutungen-panther }
+          texte: &treppe
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: "Was fällt an Form, Klang, Bild auf?" }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+              - { stufe: 4, name: Hypothese, frage: Worum geht es im ganzen Gedicht? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Das Gedicht zum Nachlesen
+            zeilen: Gedicht mit Versnummern
+            zeilename: "Vers {zeile}"
+            zeileKurz: "V. {zeile}"
+            zeilenKurz: "V. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt ein Beleg zu einer Deutung, wähle ihn aus.
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "„{baustein}“ sagt, was etwas bedeutet. Als Beobachtung darf nur stehen, was man im Gedicht sieht oder hört."
+              obenBeobachtung: "„{baustein}“ beschreibt nur, was da ist. Das ist noch keine Deutung. Schau um Vers {zeile}."
+              belegVerlegt: "„{baustein}“ ist ein Zitat. Auf welche Stufe gehören Zitate?"
+              keinBeleg: "„{baustein}“ ist kein Zitat. Auf der Stufe Beleg stehen nur Wörter aus dem Gedicht mit Vers."
+              deutungTief: "„{baustein}“ sagt, was es bedeutet, und gehört höher als {stufe}."
+              hypotheseTief: "„{baustein}“ spricht über das ganze Gedicht. Das ist nicht nur eine Stelle."
+              zuHoch: "„{baustein}“ liegt auf {stufe} zu hoch. Spricht der Satz über das ganze Gedicht?"
+              passtDoch: "„{baustein}“ passt doch in die Treppe. Sieh dir Vers {zeile} an."
+              belegAnderes: "„{baustein}“ belegt etwas anderes, als du meinst. Lies den Vers noch einmal."
+              ohneGrundlage: "Lies „{baustein}“ und frag: Welcher Vers sagt das? Findest du keinen, gehört der Satz nicht auf {stufe}."
+              nacherzaehlung: "„{baustein}“ erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "„{baustein}“ greift nur eine Stelle heraus. Erklärt es auch die anderen Verse?"
+              wirkungOhne: "„{baustein}“ behauptet eine Wirkung, ohne zu sagen, woran man sie im Text sieht."
+              fehltBeleg: "Unter „{baustein}“ fehlt noch der passende Beleg."
+              paarFalsch: "Lies den gewählten Beleg zu „{baustein}“ noch einmal. Zeigt er das wirklich?"
+            hypotheseKopf: "Hypothese:"
+            urteile:
+              - { id: stuetzt, name: stützt }
+              - { id: widerspricht, name: widerspricht }
+              - { id: nichts, name: sagt nichts dazu }
+            entscheidungName: Was machst du mit der Hypothese?
+            entscheidungen:
+              - { id: halten, name: halten }
+              - { id: aendern, name: ändern }
+              - { id: verwerfen, name: verwerfen }
+            falschUrteil: "{zeile}: {grund}"
+            aendernOderVerwerfen: "Es gibt einen Widerspruch. Stützt trotzdem ein anderer Vers die Hypothese? Danach entscheidet sich: ändern oder verwerfen."
+            widerspruch: "{zeile} passt nicht zur Hypothese. Darfst du sie dann so lassen?"
+            unnoetig: "Kein Vers widerspricht. Musst du dann etwas ändern?"
+        examples:
+          accepted: [{ seed: 1, answer: { kraft-d1: 3, h-kraft: 4, fehl-zoo: 0, kraft-b: 1, kraft-e: 2 } }]
+          rejected: [{ seed: 1, answer: { kraft-d1: 1, h-kraft: 4, fehl-zoo: 0, kraft-b: 1, kraft-e: 2 } }]
+      - type: vue-component
+        id: zwei-ketten
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 4
+          ketten: 2
+          text: { file: der-panther }
+          credit: { file: der-panther, as: credit }
+          bausteine: { data: deutungen-panther }
+          texte: *treppe
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    kraft-e: 2,
+                    fehl-zoo: 0,
+                    kraft-b: 1,
+                    kraft-d1: 3,
+                    kaefig-b: 1,
+                    kaefig-e: 2,
+                    kaefig-d1: 3,
+                    h-gefangen: 4,
+                    "paar:kaefig-d1": kaefig-e,
+                    "paar:kraft-d1": kraft-e,
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    kraft-e: 1,
+                    fehl-zoo: 0,
+                    kraft-b: 1,
+                    kraft-d1: 3,
+                    kaefig-b: 1,
+                    kaefig-e: 2,
+                    kaefig-d1: 3,
+                    h-gefangen: 4,
+                    "paar:kaefig-d1": kaefig-e,
+                    "paar:kraft-d1": kraft-e,
+                  },
+              },
+            ]
+      - type: text
+        text: Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
+      - type: vue-component
+        id: pruefen
+        component: Deutungstreppe
+        props:
+          modus: pruefen
+          stufen: 4
+          text: { file: der-panther }
+          credit: { file: der-panther, as: credit }
+          bausteine: { data: deutungen-panther }
+          hypothesen: { data: hypothesen-panther }
+          texte: *treppe
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    urteile: { wille-e: widerspricht, blick-e: widerspricht, kraft-e: stuetzt },
+                    entscheidung: aendern,
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  { urteile: { wille-e: widerspricht, blick-e: widerspricht, kraft-e: stuetzt }, entscheidung: halten },
+              },
+            ]
+      - type: single-choice
+        id: form-inhalt
+        text: Der letzte Vers des Gedichts ist kürzer als die anderen. Welche Deutung stützt sich auf diese Beobachtung?
+        options:
+          - text: "Das Bild erlischt im Tier, so plötzlich wie der Vers endet (V. 12)."
+            correct: true
+            info: "Die Form (kurzer Vers) und der Inhalt („hört auf zu sein“) sagen dasselbe."
+          - text: "Der Panther läuft schneller, weil der Vers kurz ist."
+            correct: false
+            info: "Vom Laufen steht dort nichts."
+          - text: "Der Vers ist kürzer, weil dem Dichter kein Wort mehr einfiel."
+            correct: false
+            info: "Das erklärt nichts am Gedicht."
+          - text: "Der Vers ist kurz und darum besonders schön."
+            correct: false
+            info: "Ein Urteil, keine Deutung."
+        explanation: Eine gute Deutung verbindet die Form mit dem, was dort steht.
