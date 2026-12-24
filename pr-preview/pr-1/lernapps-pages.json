@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "strand": "deutsch/texte-medien",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "metrum/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/vers-strophe-reim"
+    },
+    {
+      "path": "metrum/versfuss/",
+      "title": "Der Takt im Vers",
+      "competencies": [
+        "metrum"
+      ]
+    }
+  ]
+}
