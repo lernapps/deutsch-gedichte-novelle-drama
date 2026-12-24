@@ -71,13 +71,23 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 
 - Aufgabe `stelle-zeigen` (unten)
 
+Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
+
+- Aufgabe `stadt-markieren` (unten)
+
 - Aufgabe `ohne-gruss` (unten)
 
 - Aufgabe `gestern-heute` (unten)
 
 - Aufgabe `niemand-fragt` (unten)
 
+- Aufgabe `klimax-wirkung` (unten)
+
+- Aufgabe `alliteration-wirkung` (unten)
+
 - Aufgabe `wirkung-zuordnen` (unten)
+
+- Aufgabe `wirkung-erklaeren` (unten)
 
 ### Aufgabe warten
 
@@ -105,6 +115,19 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
   - Nr. 2: Die zweite Zeile ist eine Anapher. Markiere die drei Satzteile, die mit dem gleichen Wort beginnen. Draußen Sturm, drinnen Stille. Nichts rührt sich, nichts atmet, nichts lebt. Er bat, er flehte, er schrie um Hilfe. → Lösung: - Z. 2: „Nichts rührt sich,“ - Z. 2: „nichts atmet,“ - Z. 2: „nichts lebt.“
   - Nr. 3: Die dritte Zeile ist eine Klimax. Markiere das Wort für die stärkste Stufe. Draußen Sturm, drinnen Stille. Nichts rührt sich, nichts atmet, nichts lebt. Er bat, er flehte, er schrie um Hilfe. → Lösung: - Z. 3: „schrie“
 
+### Aufgabe stadt-markieren
+
+- Was zu tun ist: Die Lernenden lesen einen Text und markieren die Stellen, die der Auftrag verlangt.
+- Antwortformat: Eine Liste von Markierungen, jede mit dem ersten und dem letzten Wort im Text.
+- Was als richtig zählt: Jede Lösungsstelle ist zum größten Teil markiert, und jede Markierung gehört zu einer Lösungsstelle. Die Ränder dürfen etwas abweichen.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Es fehlt mindestens eine Stelle: die Markierung ist zu kurz oder fehlt ganz.
+  - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
+- Link zu Nummer n: `../?stadt-markieren=n&via=tutor#stadt-markieren`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: In Vers 1 beginnen zwei Wortgruppen gleich (Anapher). Markiere beide. Am grauen Strand, am grauen Meer Und seitab liegt die Stadt; Der Nebel drückt die Dächer schwer, Und durch die Stille braust das Meer Eintönig um die Stadt. Es rauscht kein Wald, es schlägt im Mai Kein Vogel ohn’ Unterlaß; Die Wandergans mit hartem Schrei Nur fliegt in Herbstesnacht vorbei, Am Strande weht das Gras. Doch hängt mein ganzes Herz an dir, Du graue Stadt am Meer; Der Jugend Zauber für und für Ruht lächelnd doch auf dir, auf dir, Du graue Stadt am Meer. → Lösung: - Z. 1: „Am grauen Strand,“ - Z. 1: „am grauen Meer“
+  - Nr. 2: In der letzten Strophe wird eine Wendung sofort wiederholt. Markiere die ganze Wiederholung. Am grauen Strand, am grauen Meer Und seitab liegt die Stadt; Der Nebel drückt die Dächer schwer, Und durch die Stille braust das Meer Eintönig um die Stadt. Es rauscht kein Wald, es schlägt im Mai Kein Vogel ohn’ Unterlaß; Die Wandergans mit hartem Schrei Nur fliegt in Herbstesnacht vorbei, Am Strande weht das Gras. Doch hängt mein ganzes Herz an dir, Du graue Stadt am Meer; Der Jugend Zauber für und für Ruht lächelnd doch auf dir, auf dir, Du graue Stadt am Meer. → Lösung: - Z. 14: „auf dir, auf dir,“
+
 ### Aufgabe ohne-gruss
 
 - Aufgabe: „Er ging ohne Gruß, ohne Jacke, ohne Blick zurück.“ Was bewirkt die Anapher?
@@ -112,8 +135,8 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie betont, wie viel ihm fehlt oder wie überstürzt er geht. – Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt.
   - ✗ Sie zeigt, dass er sich alles genau überlegt hat und bald zurückkommt. – Davon steht nichts im Satz.
-  - ✗ Sie macht den Abschied lustig und leicht. – „Ohne Gruß“ klingt eher kalt.
-  - ✗ Sie reimt die drei Teile und macht daraus ein Lied. – Die Teile reimen sich nicht.
+  - ✗ Sie zeigt, dass der Abschied gründlich vorbereitet war. – Wer alles vorbereitet, lässt nicht Gruß, Jacke und Blick weg.
+  - ✗ Sie steigert die drei Teile von wenig zu viel. – Die Wiederholung von „ohne“ ist die Anapher. Ob es stärker wird, ist eine andere Figur.
 - Lösung: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
 - Erklärung: Die Wiederholung von „ohne“ hebt das Fehlende hervor.
 - Link: [../?via=tutor#ohne-gruss](../?via=tutor#ohne-gruss)
@@ -133,16 +156,42 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 
 ### Aufgabe niemand-fragt
 
-- Aufgabe: Eine Rede endet so: „Wollen wir wirklich noch länger zusehen?“ Was bewirkt die rhetorische Frage?
+- Aufgabe: In „Emilia Galotti“ sagt Marinelli: „Sie scherzen, Herr Graf.“ Appiani antwortet: „Mit Ihnen?“ Was bewirkt diese Frage?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie fragt die Zuhörenden um Rat, weil die Redenden selbst noch unsicher sind. – Die Antwort steht schon fest. Niemand erwartet eine Meldung.
-  - ✓ Sie fordert die Zuhörenden auf, selbst „Nein“ zu denken, ohne es zu befehlen. – Die Frage lässt nur eine Antwort zu. Wer mitdenkt, stimmt fast von selbst zu.
-  - ✗ Sie beendet die Rede höflich mit einer Bitte um Ruhe. – Von Ruhe ist keine Rede.
-  - ✗ Sie erklärt, warum bisher niemand etwas gesehen hat. – Ein Grund wird nicht genannt.
-- Lösung: Sie fordert die Zuhörenden auf, selbst „Nein“ zu denken, ohne es zu befehlen.
-- Erklärung: Die rhetorische Frage lenkt zur gewünschten Antwort.
+  - ✗ Er will wirklich wissen, mit wem Marinelli gerade scherzt. – Nur die beiden sind da. Er erwartet keine Auskunft.
+  - ✓ Er sagt spöttisch: Mit dir würde ich niemals scherzen. – Nur „Nein“ passt, das ist eine Abfuhr.
+  - ✗ Er bittet Marinelli freundlich, noch einen Witz zu erzählen. – Der Ton ist scharf, von Witzen keine Rede.
+  - ✗ Er zeigt, dass er Marinellis Worte nicht verstanden hat. – Er hat verstanden und weist es zurück.
+- Lösung: Er sagt spöttisch: Mit dir würde ich niemals scherzen.
+- Erklärung: Sie behauptet etwas in Frageform.
 - Link: [../?via=tutor#niemand-fragt](../?via=tutor#niemand-fragt)
+
+### Aufgabe klimax-wirkung
+
+- Aufgabe: „Erst rief er, dann schrie er, schließlich brüllte er.“ Was bewirkt die Klimax?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst. – Jede Stufe ist lauter.
+  - ✗ Sie betont die Gegensätze zwischen seinen drei Stimmungen. – Die Wörter sind keine Gegensätze.
+  - ✗ Sie macht den Satz ruhig, weil alles der Reihe nach geschieht. – Es wird immer heftiger.
+  - ✗ Sie klingt feierlich, weil dreimal etwas aufgezählt wird. – Ohne Bezug zum Inhalt.
+- Lösung: Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst.
+- Erklärung: Figur, Stelle, Wirkung im Inhalt.
+- Link: [../?via=tutor#klimax-wirkung](../?via=tutor#klimax-wirkung)
+
+### Aufgabe alliteration-wirkung
+
+- Aufgabe: „Wilde Wellen wiegen weiße Wracks.“ Was kann die Alliteration hier bewirken?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die vielen W binden die Wörter zusammen und lassen den Satz wogen. – Ein weicher Anlaut wie Welle auf Welle.
+  - ✗ Die vielen W zeigen, dass der Sturm gleich vorbei ist. – Davon steht nichts da.
+  - ✗ Die vielen W stellen zwei Dinge als Gegensatz gegenüber. – Gegensätze gibt es hier nicht.
+  - ✗ Die vielen W machen den Satz zu einer Frage an die Lesenden. – Der Satz ist eine Aussage.
+- Lösung: Die vielen W binden die Wörter zusammen und lassen den Satz wogen.
+- Erklärung: Klang wirkt mit dem Inhalt zusammen.
+- Link: [../?via=tutor#alliteration-wirkung](../?via=tutor#alliteration-wirkung)
 
 ### Aufgabe wirkung-zuordnen
 
@@ -151,3 +200,16 @@ Zeig zuerst, woran die Figur zu erkennen ist. Mit „Neue Aufgabe“ kommt der n
 - Lösung: „Ein Funke, ein Brand, ein Inferno.“ – Die Gefahr wächst von Wort zu Wort.; „Still und stumm stehen die Straßen.“ – Der gleiche Klang unterstreicht die Stille.; „Draußen Lärm, drinnen Frieden.“ – Der Schutz im Haus tritt hervor.
 - Erklärung: Klimax: Steigerung. Alliteration: gleicher Anlaut „st“. Antithese: Lärm gegen Frieden.
 - Link: [../?via=tutor#wirkung-zuordnen](../?via=tutor#wirkung-zuordnen)
+
+### Aufgabe wirkung-erklaeren
+
+- Aufgabe: Erkläre in drei Schritten (Figur, woran du sie erkennst, Wirkung) diesen Satz: „Kein Licht, kein Laut, kein Mensch, nur ich.“
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Du nennst die Figur. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
+  - P2 (Inhalt) Du zeigst am Wortlaut, woran du sie erkennst. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
+  - P3 (Inhalt) Die Wirkung passt zum Inhalt des Satzes. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
+  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
+- Musterantwort: Es ist eine **Anapher**, weil „kein“ dreimal am Anfang steht. Die Wiederholung nimmt Schritt für Schritt alles weg, Licht, Laut und Mensch. Dadurch wirkt das „nur ich“ am Ende umso einsamer.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#wirkung-erklaeren](../?via=tutor#wirkung-erklaeren)

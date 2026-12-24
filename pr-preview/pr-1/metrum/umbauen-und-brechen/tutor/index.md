@@ -81,6 +81,8 @@ Vier Fassungen desselben Gedankens. Finde die im verlangten Versmaß.
 
 - Aufgabe `versmass-umbau` (unten)
 
+- Aufgabe `umbau-schritt` (unten)
+
 Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig eines Zoos.
 
 > Nur manchmal schiebt der Vorhang der Pupille\
@@ -126,67 +128,80 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
   - Nr. 4: Vier Verse über die Ente am Ufer. Welcher ist ein Anapäst? - Und die Ente entkam in den Teich. - Morgens spazieren die Enten. - Die Ente schläft im Schilf. - Enten schwimmen leise weiter. → Lösung: Und die Ente entkam in den Teich.
   - Nr. 5: Vier Verse über den Abend am See. Welcher ist ein Jambus? - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. - Am Abend ruht der See. - In der Ruhe am See in der Nacht. → Lösung: Am Abend ruht der See.
   - Nr. 6: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - Abends am Ufer im Schatten. - In der Ruhe am See in der Nacht. - Abends ruht der stille Weiher. - Am Abend ruht der See. → Lösung: Abends ruht der stille Weiher.
-  - Nr. 7: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Und die Katze spaziert in den Park. - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Die Katze läuft im Garten. → Lösung: Lustige Katzen im Garten.
-  - Nr. 8: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Und die Katze spaziert in den Park. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. - Lustige Katzen im Garten. → Lösung: Und die Katze spaziert in den Park.
-  - Nr. 9: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. - Und die Katze spaziert in den Park. → Lösung: Die Katze läuft im Garten.
+  - Nr. 7: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Und die Katze spaziert in den Garten. - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Die Katze läuft im Garten. → Lösung: Lustige Katzen im Garten.
+  - Nr. 8: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Und die Katze spaziert in den Garten. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. - Lustige Katzen im Garten. → Lösung: Und die Katze spaziert in den Garten.
+  - Nr. 9: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. - Und die Katze spaziert in den Garten. → Lösung: Die Katze läuft im Garten.
   - Nr. 10: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - Abends am Ufer im Schatten. - Am Abend ruht der See. - In der Ruhe am See in der Nacht. - Abends ruht der stille Weiher. → Lösung: Abends ruht der stille Weiher.
   - Nr. 11: Vier Verse über den Abend am See. Welcher ist ein Daktylus? - Am Abend ruht der See. - In der Ruhe am See in der Nacht. - Abends ruht der stille Weiher. - Abends am Ufer im Schatten. → Lösung: Abends am Ufer im Schatten.
   - Nr. 12: Vier Verse über die Kinder im Regen. Welcher ist ein Anapäst? - Und die Kinder verschwanden im Haus. - Fröhliche Kinder im Regen. - Kinder spielen gerne draußen. - Die Kinder spielen froh. → Lösung: Und die Kinder verschwanden im Haus.
   - Nr. 13: Vier Verse über den Abend am See. Welcher ist ein Jambus? - In der Ruhe am See in der Nacht. - Abends am Ufer im Schatten. - Am Abend ruht der See. - Abends ruht der stille Weiher. → Lösung: Am Abend ruht der See.
   - Nr. 14: Vier Verse über die Kinder im Regen. Welcher ist ein Trochäus? - Fröhliche Kinder im Regen. - Die Kinder spielen froh. - Und die Kinder verschwanden im Haus. - Kinder spielen gerne draußen. → Lösung: Kinder spielen gerne draußen.
-  - Nr. 15: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Lustige Katzen im Garten. - Die Katze läuft im Garten. - Und die Katze spaziert in den Park. - Katzen laufen gern im Garten. → Lösung: Lustige Katzen im Garten.
+  - Nr. 15: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Lustige Katzen im Garten. - Die Katze läuft im Garten. - Und die Katze spaziert in den Garten. - Katzen laufen gern im Garten. → Lösung: Lustige Katzen im Garten.
   - Nr. 16: Vier Verse über den Abend am See. Welcher ist ein Anapäst? - Abends ruht der stille Weiher. - In der Ruhe am See in der Nacht. - Abends am Ufer im Schatten. - Am Abend ruht der See. → Lösung: In der Ruhe am See in der Nacht.
   - Nr. 17: Vier Verse über den Abend am See. Welcher ist ein Jambus? - Abends am Ufer im Schatten. - In der Ruhe am See in der Nacht. - Abends ruht der stille Weiher. - Am Abend ruht der See. → Lösung: Am Abend ruht der See.
   - Nr. 18: Vier Verse über die Kinder im Regen. Welcher ist ein Trochäus? - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. - Kinder spielen gerne draußen. - Fröhliche Kinder im Regen. → Lösung: Kinder spielen gerne draußen.
-  - Nr. 19: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. - Katzen laufen gern im Garten. → Lösung: Lustige Katzen im Garten.
+  - Nr. 19: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. - Katzen laufen gern im Garten. → Lösung: Lustige Katzen im Garten.
   - Nr. 20: Vier Verse über die Ente am Ufer. Welcher ist ein Anapäst? - Morgens spazieren die Enten. - Die Ente schläft im Schilf. - Und die Ente entkam in den Teich. - Enten schwimmen leise weiter. → Lösung: Und die Ente entkam in den Teich.
   - Nr. 21: Vier Verse über die Kinder im Regen. Welcher ist ein Jambus? - Und die Kinder verschwanden im Haus. - Fröhliche Kinder im Regen. - Die Kinder spielen froh. - Kinder spielen gerne draußen. → Lösung: Die Kinder spielen froh.
   - Nr. 22: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - Abends ruht der stille Weiher. - Abends am Ufer im Schatten. - In der Ruhe am See in der Nacht. - Am Abend ruht der See. → Lösung: Abends ruht der stille Weiher.
-  - Nr. 23: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. → Lösung: Lustige Katzen im Garten.
+  - Nr. 23: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. → Lösung: Lustige Katzen im Garten.
   - Nr. 24: Vier Verse über die Kinder im Regen. Welcher ist ein Anapäst? - Kinder spielen gerne draußen. - Fröhliche Kinder im Regen. - Die Kinder spielen froh. - Und die Kinder verschwanden im Haus. → Lösung: Und die Kinder verschwanden im Haus.
   - Nr. 25: Vier Verse über den Abend am See. Welcher ist ein Jambus? - Am Abend ruht der See. - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. - In der Ruhe am See in der Nacht. → Lösung: Am Abend ruht der See.
   - Nr. 26: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - In der Ruhe am See in der Nacht. - Am Abend ruht der See. - Abends ruht der stille Weiher. - Abends am Ufer im Schatten. → Lösung: Abends ruht der stille Weiher.
   - Nr. 27: Vier Verse über die Kinder im Regen. Welcher ist ein Daktylus? - Kinder spielen gerne draußen. - Fröhliche Kinder im Regen. - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. → Lösung: Fröhliche Kinder im Regen.
   - Nr. 28: Vier Verse über die Kinder im Regen. Welcher ist ein Anapäst? - Die Kinder spielen froh. - Kinder spielen gerne draußen. - Und die Kinder verschwanden im Haus. - Fröhliche Kinder im Regen. → Lösung: Und die Kinder verschwanden im Haus.
-  - Nr. 29: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. - Die Katze läuft im Garten. → Lösung: Die Katze läuft im Garten.
+  - Nr. 29: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. - Die Katze läuft im Garten. → Lösung: Die Katze läuft im Garten.
   - Nr. 30: Vier Verse über die Ente am Ufer. Welcher ist ein Trochäus? - Morgens spazieren die Enten. - Die Ente schläft im Schilf. - Enten schwimmen leise weiter. - Und die Ente entkam in den Teich. → Lösung: Enten schwimmen leise weiter.
   - Nr. 31: Vier Verse über den Abend am See. Welcher ist ein Daktylus? - Abends ruht der stille Weiher. - Am Abend ruht der See. - Abends am Ufer im Schatten. - In der Ruhe am See in der Nacht. → Lösung: Abends am Ufer im Schatten.
   - Nr. 32: Vier Verse über die Kinder im Regen. Welcher ist ein Anapäst? - Fröhliche Kinder im Regen. - Kinder spielen gerne draußen. - Die Kinder spielen froh. - Und die Kinder verschwanden im Haus. → Lösung: Und die Kinder verschwanden im Haus.
   - Nr. 33: Vier Verse über den Abend am See. Welcher ist ein Jambus? - In der Ruhe am See in der Nacht. - Am Abend ruht der See. - Abends ruht der stille Weiher. - Abends am Ufer im Schatten. → Lösung: Am Abend ruht der See.
   - Nr. 34: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - Abends ruht der stille Weiher. - Abends am Ufer im Schatten. - Am Abend ruht der See. - In der Ruhe am See in der Nacht. → Lösung: Abends ruht der stille Weiher.
-  - Nr. 35: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Die Katze läuft im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Park. - Lustige Katzen im Garten. → Lösung: Lustige Katzen im Garten.
+  - Nr. 35: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Die Katze läuft im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Garten. - Lustige Katzen im Garten. → Lösung: Lustige Katzen im Garten.
   - Nr. 36: Vier Verse über die Ente am Ufer. Welcher ist ein Anapäst? - Enten schwimmen leise weiter. - Morgens spazieren die Enten. - Die Ente schläft im Schilf. - Und die Ente entkam in den Teich. → Lösung: Und die Ente entkam in den Teich.
   - Nr. 37: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. - Am Abend ruht der See. - In der Ruhe am See in der Nacht. → Lösung: Abends ruht der stille Weiher.
-  - Nr. 38: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Lustige Katzen im Garten. - Die Katze läuft im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Park. → Lösung: Lustige Katzen im Garten.
+  - Nr. 38: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Lustige Katzen im Garten. - Die Katze läuft im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Garten. → Lösung: Lustige Katzen im Garten.
   - Nr. 39: Vier Verse über den Abend am See. Welcher ist ein Anapäst? - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. - Am Abend ruht der See. - In der Ruhe am See in der Nacht. → Lösung: In der Ruhe am See in der Nacht.
   - Nr. 40: Vier Verse über die Ente am Ufer. Welcher ist ein Jambus? - Die Ente schläft im Schilf. - Und die Ente entkam in den Teich. - Enten schwimmen leise weiter. - Morgens spazieren die Enten. → Lösung: Die Ente schläft im Schilf.
   - Nr. 41: Vier Verse über den Abend am See. Welcher ist ein Trochäus? - Am Abend ruht der See. - In der Ruhe am See in der Nacht. - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. → Lösung: Abends ruht der stille Weiher.
   - Nr. 42: Vier Verse über die Ente am Ufer. Welcher ist ein Daktylus? - Morgens spazieren die Enten. - Die Ente schläft im Schilf. - Und die Ente entkam in den Teich. - Enten schwimmen leise weiter. → Lösung: Morgens spazieren die Enten.
   - Nr. 43: Vier Verse über die Ente am Ufer. Welcher ist ein Anapäst? - Morgens spazieren die Enten. - Enten schwimmen leise weiter. - Und die Ente entkam in den Teich. - Die Ente schläft im Schilf. → Lösung: Und die Ente entkam in den Teich.
-  - Nr. 44: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Katzen laufen gern im Garten. - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. → Lösung: Die Katze läuft im Garten.
-  - Nr. 45: Vier Verse über die Katze im Garten. Welcher ist ein Trochäus? - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Park. → Lösung: Katzen laufen gern im Garten.
+  - Nr. 44: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Katzen laufen gern im Garten. - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. → Lösung: Die Katze läuft im Garten.
+  - Nr. 45: Vier Verse über die Katze im Garten. Welcher ist ein Trochäus? - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Garten. → Lösung: Katzen laufen gern im Garten.
   - Nr. 46: Vier Verse über den Abend am See. Welcher ist ein Daktylus? - In der Ruhe am See in der Nacht. - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. - Am Abend ruht der See. → Lösung: Abends am Ufer im Schatten.
   - Nr. 47: Vier Verse über die Ente am Ufer. Welcher ist ein Anapäst? - Enten schwimmen leise weiter. - Und die Ente entkam in den Teich. - Die Ente schläft im Schilf. - Morgens spazieren die Enten. → Lösung: Und die Ente entkam in den Teich.
   - Nr. 48: Vier Verse über die Kinder im Regen. Welcher ist ein Jambus? - Kinder spielen gerne draußen. - Die Kinder spielen froh. - Und die Kinder verschwanden im Haus. - Fröhliche Kinder im Regen. → Lösung: Die Kinder spielen froh.
-  - Nr. 49: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Und die Katze spaziert in den Park. - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. → Lösung: Und die Katze spaziert in den Park.
+  - Nr. 49: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Und die Katze spaziert in den Garten. - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Die Katze läuft im Garten. → Lösung: Und die Katze spaziert in den Garten.
   - Nr. 50: Vier Verse über die Kinder im Regen. Welcher ist ein Trochäus? - Kinder spielen gerne draußen. - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. - Fröhliche Kinder im Regen. → Lösung: Kinder spielen gerne draußen.
   - Nr. 51: Vier Verse über die Kinder im Regen. Welcher ist ein Daktylus? - Fröhliche Kinder im Regen. - Kinder spielen gerne draußen. - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. → Lösung: Fröhliche Kinder im Regen.
-  - Nr. 52: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Und die Katze spaziert in den Park. - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Katzen laufen gern im Garten. → Lösung: Und die Katze spaziert in den Park.
+  - Nr. 52: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Und die Katze spaziert in den Garten. - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Katzen laufen gern im Garten. → Lösung: Und die Katze spaziert in den Garten.
   - Nr. 53: Vier Verse über den Abend am See. Welcher ist ein Jambus? - Abends am Ufer im Schatten. - Abends ruht der stille Weiher. - In der Ruhe am See in der Nacht. - Am Abend ruht der See. → Lösung: Am Abend ruht der See.
   - Nr. 54: Vier Verse über die Kinder im Regen. Welcher ist ein Trochäus? - Kinder spielen gerne draußen. - Die Kinder spielen froh. - Und die Kinder verschwanden im Haus. - Fröhliche Kinder im Regen. → Lösung: Kinder spielen gerne draußen.
   - Nr. 55: Vier Verse über die Kinder im Regen. Welcher ist ein Daktylus? - Kinder spielen gerne draußen. - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. - Fröhliche Kinder im Regen. → Lösung: Fröhliche Kinder im Regen.
   - Nr. 56: Vier Verse über die Kinder im Regen. Welcher ist ein Anapäst? - Fröhliche Kinder im Regen. - Kinder spielen gerne draußen. - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. → Lösung: Und die Kinder verschwanden im Haus.
   - Nr. 57: Vier Verse über den Abend am See. Welcher ist ein Jambus? - Am Abend ruht der See. - Abends ruht der stille Weiher. - In der Ruhe am See in der Nacht. - Abends am Ufer im Schatten. → Lösung: Am Abend ruht der See.
-  - Nr. 58: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. - Die Katze läuft im Garten. → Lösung: Lustige Katzen im Garten.
-  - Nr. 59: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. - Katzen laufen gern im Garten. → Lösung: Die Katze läuft im Garten.
-  - Nr. 60: Vier Verse über die Katze im Garten. Welcher ist ein Trochäus? - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Park. - Die Katze läuft im Garten. → Lösung: Katzen laufen gern im Garten.
+  - Nr. 58: Vier Verse über die Katze im Garten. Welcher ist ein Daktylus? - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. - Die Katze läuft im Garten. → Lösung: Lustige Katzen im Garten.
+  - Nr. 59: Vier Verse über die Katze im Garten. Welcher ist ein Jambus? - Die Katze läuft im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. - Katzen laufen gern im Garten. → Lösung: Die Katze läuft im Garten.
+  - Nr. 60: Vier Verse über die Katze im Garten. Welcher ist ein Trochäus? - Lustige Katzen im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Garten. - Die Katze läuft im Garten. → Lösung: Katzen laufen gern im Garten.
   - Nr. 61: Vier Verse über die Kinder im Regen. Welcher ist ein Anapäst? - Fröhliche Kinder im Regen. - Und die Kinder verschwanden im Haus. - Die Kinder spielen froh. - Kinder spielen gerne draußen. → Lösung: Und die Kinder verschwanden im Haus.
   - Nr. 62: Vier Verse über die Ente am Ufer. Welcher ist ein Jambus? - Die Ente schläft im Schilf. - Und die Ente entkam in den Teich. - Morgens spazieren die Enten. - Enten schwimmen leise weiter. → Lösung: Die Ente schläft im Schilf.
   - Nr. 63: Vier Verse über die Ente am Ufer. Welcher ist ein Trochäus? - Und die Ente entkam in den Teich. - Morgens spazieren die Enten. - Die Ente schläft im Schilf. - Enten schwimmen leise weiter. → Lösung: Enten schwimmen leise weiter.
   - Nr. 64: Vier Verse über die Ente am Ufer. Welcher ist ein Daktylus? - Und die Ente entkam in den Teich. - Morgens spazieren die Enten. - Enten schwimmen leise weiter. - Die Ente schläft im Schilf. → Lösung: Morgens spazieren die Enten.
-  - Nr. 65: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Park. - Die Katze läuft im Garten. → Lösung: Und die Katze spaziert in den Park.
+  - Nr. 65: Vier Verse über die Katze im Garten. Welcher ist ein Anapäst? - Katzen laufen gern im Garten. - Lustige Katzen im Garten. - Und die Katze spaziert in den Garten. - Die Katze läuft im Garten. → Lösung: Und die Katze spaziert in den Garten.
   - Nr. 66: Vier Verse über den Abend am See. Welcher ist ein Jambus? - Abends ruht der stille Weiher. - Am Abend ruht der See. - Abends am Ufer im Schatten. - In der Ruhe am See in der Nacht. → Lösung: Am Abend ruht der See.
-  - Nr. 67: Vier Verse über die Katze im Garten. Welcher ist ein Trochäus? - Die Katze läuft im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Park. - Lustige Katzen im Garten. → Lösung: Katzen laufen gern im Garten.
+  - Nr. 67: Vier Verse über die Katze im Garten. Welcher ist ein Trochäus? - Die Katze läuft im Garten. - Katzen laufen gern im Garten. - Und die Katze spaziert in den Garten. - Lustige Katzen im Garten. → Lösung: Katzen laufen gern im Garten.
+
+### Aufgabe umbau-schritt
+
+- Aufgabe: „Die Katze läuft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Katzen laufen gern im Garten. – KAT-zen LAU-fen GERN im GAR-ten.
+  - ✗ Die Katze läuft durch den Garten. – „Die“ bleibt unbetont.
+  - ✗ Am Abend läuft die Katze im Garten. – „Am“ ist unbetont.
+  - ✗ Und wieder läuft die Katze im Garten. – „Und“ ist unbetont.
+- Lösung: Katzen laufen gern im Garten.
+- Erklärung: Ohne die unbetonte erste Silbe beginnt der Vers mit X.
+- Link: [../?via=tutor#umbau-schritt](../?via=tutor#umbau-schritt)
 
 ### Aufgabe panther-mass
 
@@ -203,15 +218,15 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 
 ### Aufgabe panther-bruch
 
-- Aufgabe: Zähle in jedem Vers der Strophe die Silben. Welcher Vers fällt aus dem Muster?
+- Aufgabe: Zähle genau: Wie viele Silben hat der vierte Vers der Strophe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der erste Vers – Elf Silben, wie der dritte.
-  - ✗ Der zweite Vers – Zehn Silben: Er endet betont und passt ins Muster.
-  - ✗ Der dritte Vers – Elf Silben, wie der erste.
-  - ✓ Der vierte Vers – Nur acht Silben. Die anderen haben zehn oder elf. Ein ganzer Versfuß fehlt.
-- Lösung: Der vierte Vers
-- Erklärung: Die ersten drei Verse haben elf, zehn und elf Silben. Der vierte hat acht.
+  - ✓ acht – Die anderen Verse haben zehn oder elf.
+  - ✗ neun – Zähle jede Silbe mit den Fingern.
+  - ✗ zehn – So lang ist der zweite Vers.
+  - ✗ elf – So lang sind Vers eins und drei.
+- Lösung: acht
+- Erklärung: Ein kürzerer Vers bricht das Muster.
 - Link: [../?via=tutor#panther-bruch](../?via=tutor#panther-bruch)
 
 ### Aufgabe panther-wirkung
