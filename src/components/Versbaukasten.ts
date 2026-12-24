@@ -23,9 +23,10 @@ export interface Silbe {
   wort: string;
   /** Die Silbe ist das ganze Wort. */
   einsilbig: boolean;
+  anfang: boolean;
 }
 
-/** Zerlegt die Schreibweise in Silben. */
+/** Zerlegt die Schreibweise in Silben; `anfang` ist die erste Silbe eines Worts. */
 export function silben(vers: string): Silbe[] {
   return vers.split(" ").flatMap((w) => {
     const teile = w.split("-");
@@ -33,7 +34,8 @@ export function silben(vers: string): Silbe[] {
       .map((t) => t.replace("*", ""))
       .join("")
       .replace(/[.,;:!?„“]/g, "");
-    return teile.map((t) => ({
+    return teile.map((t, i) => ({
+      anfang: i === 0,
       text: t.replace("*", ""),
       betont: t.startsWith("*") || t.startsWith("„*"),
       wort,
@@ -130,16 +132,33 @@ export const BAUPLAENE: readonly Bauplan[] = [
     plaetze: [
       fest("Und die"),
       p(["*Kat-ze", "*Tan-te", "*Schwes-ter"], ["*Gur-ke", "*So-cke"]),
-      p(["spa-*ziert", "mar-*schiert", "ver-*schwand"]),
+      p(["spa-*ziert", "mar-*schiert"]),
       p(["in den *Park.", "in den *Wald.", "in den *Hof."]),
     ],
   },
   {
     fuss: "anapaest",
     plaetze: [
-      fest("Wenn die *Son-ne"),
-      p(["ver-*sinkt", "ver-*schwand"]),
-      p(["in dem *Meer.", "in dem *See.", "in dem *Wald."], ["in dem *Topf."]),
+      fest("Und der"),
+      p(["*Hund", "*Koch", "*Bär"], ["*Toast", "*Topf"]),
+      p(["in dem *Korb", "in dem *Bett", "auf dem *Stuhl"]),
+      p(["bei der *Tür.", "an der *Wand.", "in dem *Haus."]),
+    ],
+  },
+  {
+    fuss: "anapaest",
+    plaetze: [
+      fest("In der *Nacht"),
+      p(["auf dem *Dach", "auf dem *Baum", "auf dem *Zaun"]),
+      p(["an dem *Teich.", "an dem *Turm.", "bei dem *See."]),
+    ],
+  },
+  {
+    fuss: "jambus",
+    plaetze: [
+      fest("Wir"),
+      p(["*sin-gen", "*ba-den", "*ru-hen", "*war-ten"]),
+      p(["*gern am *See.", "*heut im *Park.", "*oft zu *Haus."]),
     ],
   },
 ];
@@ -200,7 +219,7 @@ export const FAMILIEN: readonly Familie[] = [
       jambus: "Am *A-bend *ruht der *See.",
       trochaeus: "*A-bends *ruht der *stil-le *Wei-her.",
       daktylus: "*A-bends am *U-fer im *Schat-ten.",
-      anapaest: "Wenn die *Son-ne ver-*sinkt in dem *See.",
+      anapaest: "In der *Ru-he am *See in der *Nacht.",
     },
   },
   {

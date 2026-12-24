@@ -76,7 +76,7 @@ const name = (i: number): string => {
           :key="`${seed}-${i}`"
           type="button"
           class="silbe"
-          :class="{ betont: marken[i] === 'X' }"
+          :class="{ betont: marken[i] === 'X', neu: s.anfang && i > 0 }"
           :aria-label="name(i)"
           @click="tippe(i)"
         >
@@ -116,6 +116,10 @@ const name = (i: number): string => {
   border: 1px solid var(--page-border);
   border-radius: 0.4rem;
   cursor: pointer;
+}
+
+.silbe.neu {
+  margin-left: 0.75rem;
 }
 
 .silbe.betont {

@@ -4,8 +4,8 @@ description: Betonte Silben hören und das Versmaß bestimmen.
 competencies: [metrum]
 scope: |
   Silben sind betont oder unbetont. Ein Versfuß ist eine kleine Gruppe davon: Jambus (x X), Trochäus (X x),
-  Daktylus (X x x), Anapäst (x x X). Das Versmaß ist der Versfuß, der sich im Vers wiederholt. Am Versende darf
-  eine Silbe überstehen oder fehlen. Die Betonung richtet sich nach dem natürlichen Sprechen.
+  Daktylus (X x x), Anapäst (x x X). Das Versmaß ist der Versfuß, der sich im Vers wiederholt. Der letzte Versfuß
+  darf unvollständig sein, oder eine unbetonte Silbe steht über. Die Betonung richtet sich nach dem natürlichen Sprechen.
 blocks:
   - type: section
     id: einstieg
@@ -24,7 +24,7 @@ blocks:
           - text: ne
             correct: false
             info: "Sag einmal Bana-NE. So spricht niemand. Das lauteste Stück ist in der Mitte."
-        explanation: In jedem Wort hat eine Silbe den Ton. Deshalb beginnt der Takt eines Verses beim Sprechen.
+        explanation: In jedem Wort mit mehreren Silben klingt eine am stärksten. Aus diesen Tönen entsteht beim Sprechen der Takt eines Verses.
   - type: section
     id: regel
     title: Betont und unbetont
@@ -37,45 +37,49 @@ blocks:
           **unbetonte** Silbe. Meist ist die Sache klar:
 
           - In einem Wort mit mehreren Silben sprichst du eine lauter: GUR-ke, Pa-PIER.
-          - Ein Nomen oder Verb mit einer Silbe ist betont: **HUND**, **SINGT**.
-          - Ein Artikel, eine Präposition, „und“ oder „es“ ist meist unbetont: die, in, und.
+          - Ein Nomen oder Verb mit einer Silbe ist meist betont: **HUND**, **SINGT**.
+          - Auch Adjektive und Adverbien wie „still“ oder „gern“ tragen meist den Ton.
+          - Ein Artikel, eine Präposition, „und“, „es“ oder ein Hilfsverb wie „ist“ ist oft unbetont: die, in, und.
 
-          **Die Probe:** Sprich das Wort allein und übertreibe den Ton einmal falsch. Klingt es seltsam, war es die
-          falsche Silbe.
+          Lange Wörter haben manchmal noch einen schwächeren Nebenton. Markiere nur die stärkste Silbe.
+
+          **Die Probe:** Sprich ein Wort mit mehreren Silben allein und lege den Ton einmal falsch. Klingt es seltsam, war
+          es die falsche Silbe. Bei kleinen Wörtern sprichst du den ganzen Vers und klopfst bei jedem starken Ton. Diese
+          Schläge machen den **Takt** des Verses.
       - type: definition
         term: Versfuß
         explanation: Eine kleine Gruppe aus betonten und unbetonten Silben, die sich im Vers wiederholt.
       - type: definition
         term: Versmaß
-        explanation: Der Versfuß, der sich durch den Vers zieht.
+        explanation: Das Muster des ganzen Verses. Es heißt wie der Versfuß, der sich wiederholt.
       - type: table
-        caption: Die vier Versfüße, je mit einem echten Vers
-        header: [Versfuß, Beispiel]
+        caption: Die vier Versfüße. Die betonten Silben sind groß geschrieben, „|“ trennt die Versfüße.
+        header: [Versfuß, Echter Vers]
         rows:
-          - ["**Jambus** x X", "Es war, als hätt’ der Himmel (Eichendorff)"]
-          - ["**Trochäus** X x", "Freude, schöner Götterfunken (Schiller)"]
-          - ["**Daktylus** X x x", "Ehret die Frauen! Sie flechten und weben (Schiller)"]
-          - ["**Anapäst** x x X", "Und es wallet und siedet und brauset und zischt (Schiller)"]
+          - ["**Jambus** x\u00a0X", "der MOND | ist AUF | ge-GAN | gen (Claudius)"]
+          - ["**Trochäus** X\u00a0x", "FREU-de, | SCHÖ-ner | GÖT-ter | FUN-ken (Schiller)"]
+          - ["**Daktylus** X\u00a0x\u00a0x", "EH-ret die | FRAU-en! Sie | FLECH-ten und | WE-ben (Schiller)"]
+          - ["**Anapäst** x\u00a0x\u00a0X", "und es WAL | let und SIE | det und BRAU | set und ZISCHT (Schiller)"]
       - type: example
         title: So gehst du vor
         blocks:
           - type: text
             text: |
-              Vers: „Die Katze malt ein buntes Bild.“
+              Vers: „Mein Opa backt ein Brot.“
 
-              1. Silben: Die·Kat·ze·malt·ein·bun·tes·Bild
-              2. Betonung: x X x X x X x X
-              3. Gruppen: x X | x X | x X | x X. Immer unbetont, dann betont: ein **Jambus**.
+              1. Silben: Mein·O·pa·backt·ein·Brot
+              2. Betonung: x X x X x X
+              3. Gruppen: x X | x X | x X. Immer unbetont, dann betont: ein **Jambus**.
 
-              Am Ende darf eine Silbe überstehen oder fehlen. In „Ehret die Frauen! Sie flechten und weben“ fehlt am
-              Ende eine unbetonte Silbe. Trotzdem ist es ein Daktylus.
+              Der letzte Versfuß darf unvollständig sein, oder eine unbetonte Silbe steht über. In „Ehret die Frauen! Sie
+              flechten und weben“ fehlt am Ende eine unbetonte Silbe. Trotzdem ist es ein Daktylus.
       - type: note
         title: Der typische Fehler
         blocks:
           - type: text
             text: |
-              Wer einfach abwechselnd x X x X setzt, ohne zu sprechen, liegt oft daneben. Ein Daktylus hat **zwei**
-              unbetonte Silben zwischen den Schlägen.
+              Wer einfach abwechselnd x X x X setzt, ohne zu sprechen, liegt oft daneben. Beim Daktylus liegen **zwei**
+              unbetonte Silben zwischen zwei betonten.
   - type: section
     id: uebung
     title: Übung
@@ -104,13 +108,23 @@ blocks:
             info: "Der Anapäst beginnt mit zwei x: x x X. Dieser Vers beginnt mit X."
           - text: Daktylus
             correct: true
-            info: "X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Am Ende fehlt ein Stück."
+            info: "X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Der letzte Versfuß ist unvollständig: Ihm fehlen zwei Silben."
           - text: Trochäus
             correct: false
             info: "Beim Trochäus steht nur eine unbetonte Silbe zwischen zwei X."
         explanation: Teile die Silben in Gruppen und zähle, wie viele unbetonte Silben zu einem X gehören und wo der Vers beginnt.
+      - type: matching
+        id: wort-muster
+        text: Jedes dieser Wörter klingt wie ein Versfuß. Ordne zu.
+        pairs:
+          - { left: Gemüse, right: "x X x" }
+          - { left: Zeitung, right: "X x" }
+          - { left: Schmetterling, right: "X x x" }
+          - { left: Elefant, right: "x x X" }
+        distractors: ["x x X x"]
+        explanation: "Ge-MÜ-se, ZEI-tung, SCHMET-ter-ling, E-le-FANT. Sprich jedes Wort einzeln und klopf beim lauten Stück."
       - type: text
-        text: Jetzt ganze Verse. Sprich jeden laut, bevor du markierst. Mit „Neue Aufgabe“ kommt der nächste.
+        text: Jetzt ganze Verse. Mit „Neue Aufgabe“ kommt der nächste.
       - type: vue-component
         id: vers-markieren
         component: Versmass
@@ -121,7 +135,7 @@ blocks:
           accepted: [{ seed: 1, answer: { marken: [X, x, x, X, x, x, X, x, x, X, x], fuss: daktylus } }]
           rejected: [{ answer: { marken: [X, X], fuss: jambus } }]
       - type: text
-        text: Zum Schluss echte Verse aus Gedichten. Hier hörst du, wie Dichter den Takt nutzen.
+        text: Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
       - type: vue-component
         id: vers-echt
         component: Versmass
@@ -133,3 +147,19 @@ blocks:
           accepted:
             - { seed: 1, answer: { marken: [x, X, x, X, x, X], fuss: jambus } }
           rejected: [{ seed: 1, answer: { marken: [x, X, x, X, x, X], fuss: trochaeus } }]
+      - type: single-choice
+        id: takt-wirkt
+        text: |
+          In „Würde der Frauen“ steht „Himmlische Rosen ins irdische Leben“ (Daktylus), später „Schweift des Mannes wilde Kraft“.
+          Welche Deutung passt zum Takt der zweiten Zeile?
+        options:
+          - text: Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen.
+            correct: true
+            info: "SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter."
+          - text: Der Trochäus klingt immer traurig, deshalb ist die Zeile ein Klagelied.
+            correct: false
+            info: "Ein Versfuß hat keine feste Stimmung. Die Wirkung entsteht erst mit den Wörtern zusammen."
+          - text: Der Takt bleibt gleich wie vorher, deshalb ändert sich an der Wirkung nichts.
+            correct: false
+            info: "Sprich beide Zeilen und klopf mit: Erst liegen zwei unbetonte Silben zwischen den Schlägen, dann nur eine."
+        explanation: Der Dichter wechselt den Takt. Die Wirkung erklärt man immer mit Takt und Wortsinn zusammen.
