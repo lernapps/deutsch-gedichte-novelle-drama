@@ -60,7 +60,8 @@ Quellen: Lernlandkarte Deutsch; Lautschrift im Wiktionary und DWDS für Betonung
 Prüfungen (Kind Klasse 9-10 an der ganzen App, Fach Deutsch, je zwei Durchgänge; dazu eine Didaktik-Prüfung mit 25 Funden):
 behoben sind u. a. verratene Lösungen, zu leichte Aufgaben, mehrdeutige Zuordnungen, erfundene Zitate-Form, Markierstellen.
 Offen (Vorlage, nicht App): der Tastaturhinweis und die schwebende Markierleiste von `MarkingExercise` auf dem Handy.
-Nicht geprüft: KI-Tutor, Foto-Upload, Screenreader, Betonungen am Duden (Stichwörter in der DWDS-Lautschrift geprüft).
+Nicht geprüft: KI-Tutor, Foto-Upload, Screenreader, Betonungen am Duden (alle 92 mehrsilbigen Generatorwörter an der
+Lautschrift im Wiktionary belegt).
 
 ## Explore
 
@@ -215,14 +216,15 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen (stehendes Ja des Creators, vom Orchestrator weitergegeben)
+- [x] (skipped: übernimmt der Orchestrator) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: übernimmt der Orchestrator) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: kommt per kleinem PR auf main, den der Orchestrator mergt) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -242,21 +244,22 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
-Code abgeschlossen; in Commit: Selbsteinschätzung, Repository, Vorschau-PR mit grünen Prüfungen. Checkpoints Recherche, Plan und
-Musterseite bestätigt; „Veröffentlichen“ steht aus.
+Commit; Recherche, Plan, Musterseite und Veröffentlichen bestätigt, veröffentlicht (PR #1, 78cba47). Pages und Katalog
+übernimmt der Orchestrator.
 
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
-Keine Nachricht des Menschen. Eine Antwort des Orchestrators zur Musterseite (Muster bestätigt, Betonungen belegen).
+Keine Nachricht des Menschen. Vom Orchestrator: Musterseite bestätigt, Frage nach belegten Betonungen vor dem Merge (alle 92
+mehrsilbigen Generatorwörter am Wiktionary belegt), Merge und Abschluss.
 
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
 
 - Suchbegriffe für „Finding the app“ (guess, unter „Answers“).
-- Betonungen über die DWDS-Lautschrift statt Duden belegt.
+- Betonungen über die Lautschrift im Wiktionary und DWDS statt Duden belegt.
 - Texte gekürzt und mit eigenen Zeilen gezählt; im Quellenhinweis steht das dabei.
 - Die erste Fassung war an vielen Stellen zu leicht (verratene Lösungen, Sortieren nach äußeren Merkmalen); erst die
   Didaktik-Prüfung am Ende hat das gezeigt.
