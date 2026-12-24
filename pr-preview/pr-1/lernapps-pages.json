@@ -47,6 +47,30 @@
       "competencies": [
         "symbol"
       ]
+    },
+    {
+      "path": "gedicht/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/lyrisches-ich"
+    },
+    {
+      "path": "gedicht/motiv/",
+      "title": "Und noch das Motiv",
+      "recap": "deutsch/motiv-erkennen"
+    },
+    {
+      "path": "gedicht/treppe/",
+      "title": "Vom Takt und Bild zur Deutung",
+      "competencies": [
+        "gedicht-form-und-inhalt"
+      ]
+    },
+    {
+      "path": "gedicht/vergleich/",
+      "title": "Zwei Städte vergleichen",
+      "competencies": [
+        "gedichte-vergleichen"
+      ]
     }
   ]
 }
