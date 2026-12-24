@@ -109,6 +109,24 @@ retardierendem Moment, Katastrophe. Das retardierende Moment zögert das Ende hi
 Gotthold Ephraim Lessing, „Emilia Galotti“ (1772): ein geschlossenes Drama in fünf Aufzügen über Willkür am Hof und
 Tugend. Die Katastrophe wird knapp genannt und nach ihrer Funktion gefragt.
 
+## Dramendialog
+
+Gesprächsverlauf, Absichten und Beziehung in einem Dialog aus Lessings „Emilia Galotti“.
+
+### Das brauchst du hier
+
+Wiederholung: Beziehungen zwischen Figuren.
+
+### Verlauf und Absicht
+
+Ein Dialog verläuft in Schritten: Eröffnung, Konflikt, Wendung, Ende. Zu jeder Replik fragt man, was die Figur damit
+erreichen will. An Lessings „Emilia Galotti“, 2. Aufzug, 10. Auftritt.
+
+### Die Beziehung der Figuren
+
+Zur Beziehung sammelt man Beobachtungen: Redeanteil, Unterbrechungen, Themenwahl, Anrede. Auf der Deutungstreppe
+wird daraus eine belegte Aussage.
+
 ## Gehört nicht dazu
 
 - Vers, Strophe, Reim, Vergleich und Metapher (nur wiederholt)

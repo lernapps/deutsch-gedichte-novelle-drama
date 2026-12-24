@@ -116,6 +116,25 @@
       "competencies": [
         "geschlossenes-drama"
       ]
+    },
+    {
+      "path": "dialog/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/figurenkonstellation"
+    },
+    {
+      "path": "dialog/verlauf-und-absicht/",
+      "title": "Verlauf und Absicht",
+      "competencies": [
+        "dialog-analysieren"
+      ]
+    },
+    {
+      "path": "dialog/beziehung/",
+      "title": "Die Beziehung der Figuren",
+      "competencies": [
+        "dialog-analysieren"
+      ]
     }
   ]
 }
