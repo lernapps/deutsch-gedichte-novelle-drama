@@ -71,6 +71,51 @@
       "competencies": [
         "gedichte-vergleichen"
       ]
+    },
+    {
+      "path": "novelle/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kurzgeschichte"
+    },
+    {
+      "path": "novelle/merkmale/",
+      "title": "Was macht eine Novelle aus?",
+      "competencies": [
+        "novelle"
+      ]
+    },
+    {
+      "path": "novelle/wendepunkt-und-rahmen/",
+      "title": "Wendepunkt und Rahmen",
+      "competencies": [
+        "novelle"
+      ]
+    },
+    {
+      "path": "novelle/am-werk/",
+      "title": "Am Text belegen",
+      "competencies": [
+        "novelle"
+      ]
+    },
+    {
+      "path": "drama/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/drama-aufbau"
+    },
+    {
+      "path": "drama/fuenf-akte/",
+      "title": "Fünf Teile auf der Kurve",
+      "competencies": [
+        "geschlossenes-drama"
+      ]
+    },
+    {
+      "path": "drama/emilia-galotti/",
+      "title": "Emilia Galotti",
+      "competencies": [
+        "geschlossenes-drama"
+      ]
     }
   ]
 }

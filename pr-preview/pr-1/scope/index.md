@@ -68,6 +68,47 @@ bedeutet. Die Hypothese fasst das ganze Gedicht zusammen und wird an den Belegen
 Gedichte zum selben Motiv vergleicht man: gleiches Motiv, Unterschiede in Haltung und Form, immer mit Belegen aus
 beiden. Ein Vergleichssatz nennt beide Gedichte und das, worin sie sich gleichen oder unterscheiden.
 
+## Novelle
+
+Merkmale der Novelle im Unterschied zur Kurzgeschichte, Wendepunkt, Rahmen- und Binnenhandlung, an Keller und Storm.
+
+### Das brauchst du hier
+
+Wiederholung: Merkmale der Kurzgeschichte.
+
+### Was macht eine Novelle aus?
+
+Die Novelle erzählt ein unerhörtes Ereignis, hat einen Wendepunkt und ist straff gebaut. Viele haben einen Rahmen,
+nicht alle. Ein Dingsymbol kann die Geschichte zusammenhalten.
+
+### Wendepunkt und Rahmen
+
+Am Wendepunkt kippt die Lage. Bei einer Rahmenerzählung steht eine äußere Erzählung um eine innere, die
+Binnenhandlung.
+
+### Am Text belegen
+
+Merkmale der Novelle belegt man am Text: mit Wörtern, die ein ungewöhnliches Ereignis, einen Rahmen oder einen
+Wendepunkt zeigen.
+
+## Geschlossenes Drama
+
+Aufbau des geschlossenen Dramas in fünf Teilen mit retardierendem Moment, Merkmale, an Lessings „Emilia Galotti“.
+
+### Das brauchst du hier
+
+Wiederholung: Bauteile eines Dramas.
+
+### Fünf Teile auf der Kurve
+
+Ein geschlossenes Drama hat oft fünf Teile: Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit
+retardierendem Moment, Katastrophe. Das retardierende Moment zögert das Ende hinaus.
+
+### Emilia Galotti
+
+Gotthold Ephraim Lessing, „Emilia Galotti“ (1772): ein geschlossenes Drama in fünf Aufzügen über Willkür am Hof und
+Tugend. Die Katastrophe wird knapp genannt und nach ihrer Funktion gefragt.
+
 ## Gehört nicht dazu
 
 - Vers, Strophe, Reim, Vergleich und Metapher (nur wiederholt)
