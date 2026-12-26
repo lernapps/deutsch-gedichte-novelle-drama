@@ -8,8 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du erkennst jetzt fünf Figuren. Schreibst du aber über einen Text oder prüfst du die Rede von jemandem, hilft der Name
-      allein nicht. Wichtig ist, was die Figur beim Hören bewirkt.
+      Du erkennst jetzt fünf Figuren. Prüfst du die Rede von jemandem, hilft der Name allein nicht: Wichtig ist, was
+      die Figur beim Hören bewirkt.
   - type: section
     id: einstieg
     title: "Welcher Satz lässt warten?"
@@ -35,11 +35,11 @@ blocks:
       - type: text
         text: |
           Der lange Satz mit „warte“ sagt nicht mehr als der kurze, er lässt das Warten aber erleben. So wirkt eine Figur: Ihr
-          Bau verstärkt, was der Satz sagt. Eine feste Wirkung hat sie nicht. Eine Anapher kann drängen, trösten oder drohen.
+          Bau verstärkt, was der Satz sagt. Eine feste Wirkung hat sie nicht. 
 
           Deshalb erklärst du sie in drei Schritten. Bei „Der Regen kommt, der Regen bleibt“ nennst du die Figur (Anapher),
           zeigst, woran du sie erkennst („Der Regen“ steht zweimal am Anfang), und sagst, was sie an dieser Stelle hervorhebt:
-          Der Regen drängt sich auf wie die Wiederholung, er ist immer da. „Das macht den Text spannend“ passt zu jedem Satz und
+          Der Regen drängt sich auf wie die Wiederholung, er ist immer da. „Spannend“ passt zu jedem Satz und
           sagt deshalb nichts.
 
           **Merke:** Die Wirkung einer Figur erklärst du immer mit dem, was der Satz sagt.
@@ -187,24 +187,23 @@ blocks:
       - type: open-task
         id: wirkung-erklaeren
         task: |
-          Dein Freund Timo will die Schulleitung um einen Raum zum Essen bitten. Er schickt dir seinen Entwurf und fragt:
-          „Reicht das?“ Antworte ihm: Was bewirken die ersten drei Sätze bei der Schulleitung? Und wie machst du den letzten
-          Satz stärker?
+          Dein Freund Timo will die Schulleitung um einen Raum zum Essen bitten. Er fragt: „Reicht mein Entwurf?“
+          Antworte ihm: Was bewirken die ersten drei Sätze? Wie machst du den letzten stärker?
         material:
           - type: text
             text: |
               „Wir haben keinen Tisch, keinen Stuhl, keinen Platz. Draußen Regen, drinnen Gedränge. Sollen wir etwa im
               Treppenhaus essen? Ein Raum wäre einfach super.“
         points:
-          - text: "„keinen Tisch, keinen Stuhl, keinen Platz“: Die Wiederholung zählt Stück für Stück auf, was fehlt, und macht den Mangel groß."
+          - text: "„keinen … keinen … keinen“ zählt Stück für Stück auf, was fehlt, und macht den Mangel groß."
             source: /bilder/wirkung/#regel
-          - text: "„Draußen Regen, drinnen Gedränge“: Beide Orte stehen gegenüber und sind schlecht. Es bleibt kein Ausweg."
+          - text: "„Draußen Regen, drinnen Gedränge“: Beide Orte sind schlecht, es bleibt kein Ausweg."
             source: /bilder/wirkung/#regel
-          - text: "„Sollen wir etwa im Treppenhaus essen?“: Niemand kann ernsthaft ja sagen. Die Frage drängt zur Zustimmung."
+          - text: "Auf „Sollen wir etwa im Treppenhaus essen?“ kann niemand ernsthaft Ja sagen. Die Frage drängt zur Zustimmung."
             source: /bilder/figuren/#regel
-          - text: "„super“ sagt nicht, wozu der Raum gut ist. Mein neuer Satz nennt es, am besten mit einer Figur."
+          - text: "„super“ sagt nicht, wozu der Raum gut ist. Mein neuer Satz nennt es."
             source: /bilder/wirkung/#regel
         solution: |
-          Die ersten drei Sätze tragen: „keinen … keinen … keinen“ (Anapher) lässt spüren, wie viel fehlt. „Draußen Regen,
-          drinnen Gedränge“ (Antithese) zeigt, dass es nirgends geht. Die Frage (rhetorische Frage) zwingt fast zum Nein. Der
-          letzte Satz ist leer. Besser: „Ein Raum zum Essen, ein Raum zum Reden, ein Raum für alle.“
+          „keinen, keinen, keinen“ (Anapher) lässt spüren, wie viel fehlt. „Draußen Regen, drinnen Gedränge“
+          (Antithese) zeigt, dass es nirgends geht. Die rhetorische Frage zwingt fast zum Nein. Der letzte Satz ist
+          leer. Besser: „Ein Raum zum Essen, ein Raum zum Reden, ein Raum für alle.“

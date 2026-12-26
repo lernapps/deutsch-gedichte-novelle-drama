@@ -134,7 +134,7 @@ Muster und Komponenten des Inhaltsleitfadens bleiben. Neu nur: Seitenaufbau nach
 - [x] Kapitel gedicht umbauen (treppe, vergleich)
 - [x] Kapitel novelle umbauen (merkmale, wendepunkt-und-rahmen, am-werk)
 - [x] Kapitel drama umbauen (fuenf-akte, emilia-galotti)
-- [ ] Kapitel dialog umbauen (verlauf-und-absicht, beziehung)
+- [x] Kapitel dialog umbauen (verlauf-und-absicht, beziehung)
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

@@ -6,15 +6,19 @@ scope: |
   Ein Dialog verläuft in Schritten: Eröffnung, Konflikt, Wendung, Ende. Zu jeder Replik fragt man, was die Figur damit
   erreichen will. An Lessings „Emilia Galotti“, 2. Aufzug, 10. Auftritt.
 blocks:
+  - type: text
+    text: |
+      In Dramen passiert das Meiste im Gespräch. Du kennst das auch: Jemand lobt dich und bittet gleich darauf um etwas. Dann
+      lohnt es sich zu fragen, was der Satz eigentlich will. Genau das tust du hier bei Lessings Figuren.
   - type: section
     id: einstieg
-    title: Was will der Satz?
+    title: "Was will der Satz?"
     blocks:
       - type: single-choice
         id: absicht-einstieg
         text: "Jemand sagt zu dir: „Du bist doch die Einzige, der ich das zutraue.“ Kurz danach sollst du etwas für die Person tun. Was will der Satz?"
         options:
-          - text: Er soll dich dazu bringen, ja zu sagen.
+          - text: "Er soll dich dazu bringen, ja zu sagen."
             correct: true
             info: "Lob vor einer Bitte macht das Nein schwerer."
           - text: "Er soll dir nur zeigen, dass man dich mag."
@@ -23,25 +27,21 @@ blocks:
           - text: "Er soll dich prüfen, ob du ehrlich bist."
             correct: false
             info: "Er klingt freundlich und kündigt nichts Schlimmes an."
-        explanation: Frag nicht nur, was jemand sagt, sondern was er damit erreichen will.
+        explanation: "Sätze sagen etwas und wollen etwas. Beides kann verschieden sein."
   - type: section
     id: regel
-    title: Verlauf und Absicht
+    title: "Verlauf und Absicht"
     blocks:
       - type: text
         text: |
-          Ich kann einen Dialog in Schritte teilen und zu jeder Figur die Absicht bestimmen.
+          Das Lob klingt nach einer Feststellung, ist aber ein Mittel für die Bitte. Was jemand mit einem Satz erreichen will,
+          ist seine **Absicht**, zum Beispiel überzeugen, drohen, ausweichen, verbergen oder versöhnen. Nacherzählen reicht
+          nicht: „Er sagt, dass er heiratet“ nennt nur den Inhalt, noch keine Absicht.
 
-          **Verlauf:** Wer eröffnet? Wo entsteht der Konflikt? Wo wendet sich das Gespräch? Wie endet es?
+          Ein Gespräch hat außerdem einen Verlauf. Jemand eröffnet es, irgendwo entsteht ein Konflikt, an einer Stelle wendet es
+          sich, und es endet. Wer den Verlauf in Schritte teilt, sieht, welche Absicht wann die Oberhand hat.
 
-          **Absicht:** Was will die Figur erreichen, zum Beispiel **überzeugen**, **drohen**, **ausweichen**,
-          **verbergen** oder **versöhnen**?
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              Nur nacherzählen, was gesagt wird. „Er sagt, dass er heiratet“ ist noch keine Absicht.
+          **Merke:** Frag bei jedem Satz: Was soll er beim anderen bewirken?
   - type: section
     id: uebung
     title: Übung
