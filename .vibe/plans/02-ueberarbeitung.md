@@ -130,7 +130,7 @@ Muster und Komponenten des Inhaltsleitfadens bleiben. Neu nur: Seitenaufbau nach
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel metrum umbauen (versfuss, umbauen-und-brechen), dazu die Musterseite; offene Aufgabe mit dem Spruch
-- [ ] Kapitel bilder umbauen (figuren, wirkung, symbol) und Überschneidungen der Figurenbeispiele bereinigen
+- [x] Kapitel bilder umbauen (figuren, wirkung, symbol) und Überschneidungen der Figurenbeispiele bereinigen
 - [ ] Kapitel gedicht umbauen (treppe, vergleich)
 - [ ] Kapitel novelle umbauen (merkmale, wendepunkt-und-rahmen, am-werk)
 - [ ] Kapitel drama umbauen (fuenf-akte, emilia-galotti)
