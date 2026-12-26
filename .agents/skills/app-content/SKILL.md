@@ -23,11 +23,28 @@ Deutsch von lernapps.net (KMK-Bildungsstandards). Auftrag: lernapps/apps#1506, g
 
 ## Content structure
 
-Jedes Kapitel beginnt mit „Das brauchst du hier“ (`recap`), wo es Vorwissen von außen braucht. Seite: Abschnitt
-`einstieg` (eine Frage zum Probieren vor der Erklärung), `regel` (Ich-Satz, Regel, Beispiel, typischer Fehler),
-`uebung` (leicht zu schwer). Jede Seite hat eine Frage der Laufzeit, mindestens vier Übungen und höchstens 350 Wörter
-Erklärtext. Jedes Kapitel hat offene Aufgaben mit Prüfpunkten und Musterlösung am Ende der Übungen. Auf einer Seite
-stehen verschiedene Arten (Zuordnen, Komponente, Auswahl, offen), nicht nur Auswahlfragen.
+Jede Fachseite, in dieser Reihenfolge (Nachtrag 7 aus lernapps/apps#488):
+
+1. Erster Absatz (`text` vor den Abschnitten): knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben,
+   wozu man das braucht. Nie „Hier lernst du …“.
+2. `einstieg`: ein Fund oder Rätsel, an dem man selbst etwas bemerkt, keine Definition. Die Frage braucht das Material
+   auf der Seite (Verse, Sätze).
+3. `regel`: eine Erklärung im Fließtext, die genau diesen Fund erklärt, mit höchstens einem „**Merke:**“-Satz. Keine
+   Beispiel- oder Fehlerbox mit demselben Inhalt; der typische Fehler steht als Satz im Text. `definition` nur für ein
+   neues Fachwort, `table` nur, wenn sie die einzige Darstellung ist.
+4. `uebung`: leicht zu schwer, begründen und anwenden; verschiedene Arten (Zuordnen, Komponente, Auswahl, offen).
+
+Jedes Kapitel beginnt mit „Das brauchst du hier“ (`recap`), wo es Vorwissen von außen braucht. Jede Seite hat eine
+Frage der Laufzeit und höchstens 350 Wörter in Aufgaben, Erklärungen und Meldungen. Jedes Kapitel endet mit einer
+offenen Aufgabe.
+
+Offene Aufgabe: Lage mit Adressat (Freundin, Bibliothekarin, Publikum) und abgedrucktem `material` (ausgedacht oder
+gemeinfrei, oft mit einem Fehler darin), verlangt mehr als die geschlossenen Aufgaben (Unterscheiden, Berichtigen,
+Urteilen), 3 bis 4 Prüfpunkte mit dem Inhalt, der an diesem Material stehen muss, Musterlösung erfüllt genau diese.
+Bei Deutungen prüft die Checkliste den Beleg, nicht eine bestimmte Deutung.
+
+In `single-choice` steht die richtige Option an wechselnder Stelle und ist selten die längste
+(`components/Optionen.test.ts`). Beispiele für Figuren zeigen nur eine Figur; wo ein Satz zwei hat, sagt der Text das.
 
 ## Terminology
 
@@ -74,6 +91,7 @@ Ordner mit `chapter.yaml` und Seiten, Eintrag in `app.yaml`; `competencies` je S
 
 ## Rules learned from mistakes
 
+- Markdown-Zitate (`>`) in einem `text`-Block brechen den Build; Verse mit `\` am Zeilenende schreiben.
 - Nichts, was die Überschrift, das Pronomen oder eine Worterklärung schon verrät (Sortierkarten: je Fach auch ein
   Gegenbeispiel zum Muster; nicht nach dem glossierten Wort fragen).
 - Zitate in Karten ohne äußere Anführungszeichen, wörtlich, Auslassungen mit […].
