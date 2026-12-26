@@ -53,11 +53,11 @@ Nach den Gedichten kommen Erzählungen. Die Kurzgeschichte kennst du schon. Steh
 ### Was eine Novelle ausmacht
 
 Der Schneider, den alle für einen Grafen halten, erlebt etwas, das sonst niemandem passiert. Um so ein **unerhörtes
-Ereignis** baut die **Novelle** ihre ganze Handlung. Sie läuft straff auf dieses Ereignis zu und hat einen deutlichen
+Ereignis** baut die **Novelle** ihre ganze Handlung. Mit wenigen Figuren läuft sie straff auf dieses Ereignis zu und hat einen deutlichen
 **Wendepunkt**, an dem sich die Richtung ändert. Oft erzählt jemand in einem **Rahmen**, wie er an die Geschichte kam,
 und manchmal hält ein Gegenstand alles zusammen. Am Ende ist die Sache meist abgeschlossen.
 
-Die Kurzgeschichte dagegen zeigt einen Ausschnitt aus dem Alltag. Sie beginnt plötzlich, endet offen und ist kurz. Ein
+Die Kurzgeschichte dagegen zeigt einen Ausschnitt aus dem Alltag. Sie beginnt plötzlich, endet offen, hat wenige Figuren und ist kurz. Ein
 Wendepunkt kommt aber auch bei ihr oft vor.
 
 **Merke:** Erst mehrere Merkmale zusammen entscheiden, um welche Gattung es geht.
@@ -66,9 +66,9 @@ Wendepunkt kommt aber auch bei ihr oft vor.
 
 ### Übung
 
-Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
-
 - Aufgabe `begriffe` (unten)
+
+Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
 
 - Aufgabe `merkmale-sortieren` (unten)
 

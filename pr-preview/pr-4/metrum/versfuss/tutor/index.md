@@ -80,6 +80,8 @@ Der letzte Versfuß darf unvollständig sein, oder eine unbetonte Silbe steht ü
 einfach abwechselnd x und X, ohne zu sprechen: Dann übersiehst du die zwei unbetonten Silben beim Daktylus und beim
 Anapäst.
 
+Ein Versfuß hat keine feste Stimmung: Wie er wirkt, sagst du immer mit den Wörtern zusammen.
+
 **Merke:** Sprich den Vers normal. Zähle dann, wie viele unbetonte Silben zwischen zwei betonten liegen und womit er
 beginnt.
 
@@ -105,12 +107,12 @@ Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
 
 ### Aufgabe zwei-zeilen
 
-- Aufgabe: Sprich beide Zeilen und klatsche bei jeder lauten Silbe: A) „Am Abend geht der Mond spazieren.“ B) „Am Abend spaziert dann der Mond.“ Wo liegt zwischen zwei Klatschern immer gleich viel?
+- Aufgabe: Sprich beide Zeilen und klatsche bei jeder lauten Silbe: A) „Am Abend geht der Mond spazieren.“ B) „Am Abend geht spazieren der Mond.“ Wo liegt zwischen zwei Klatschern immer gleich viel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nur in Zeile A. – am A-bend GEHT der MOND spa-ZIE-ren: Zwischen zwei lauten Silben liegt immer genau eine leise.
-  - ✗ Nur in Zeile B. – In B liegt zwischen „A“ und „ziert“ eine leise Silbe mehr als zwischen „A“ und „Am“: A-bend spa-ZIERT.
-  - ✗ In beiden Zeilen. – Klatsche B noch einmal: a-BEND spa-ZIERT dann der MOND. Die Abstände sind nicht überall gleich.
+  - ✗ Nur in Zeile B. – In B liegt zwischen „A“ und „geht“ eine leise Silbe, zwischen „zie“ und „Mond“ aber zwei.
+  - ✗ In beiden Zeilen. – Klatsche B noch einmal: am A-bend GEHT spa-ZIE-ren der MOND. Vor „Mond“ liegen zwei leise Silben.
 - Lösung: Nur in Zeile A.
 - Erklärung: Gleiche Abstände zwischen den lauten Silben machen den Takt, den du mitklatschen kannst.
 - Link: [../?via=tutor#zwei-zeilen](../?via=tutor#zwei-zeilen)

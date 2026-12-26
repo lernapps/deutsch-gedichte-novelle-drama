@@ -151,9 +151,9 @@ die Familie von Akt zu Akt größer.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es zeigt, dass der Prinz am Ende bekommt, was er wollte, und dafür sogar gelobt wird. – Der Prinz verliert Emilia. Das Stück stellt ihn bloß.
   - ✗ Es zeigt, dass Emilia und ihr Vater sich nie verstanden haben. – Vater und Tochter sind sich am Ende einig. Gerade das macht es so schlimm.
-  - ✓ Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet. – Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an.
+  - ✓ Es zeigt, dass die Familie sich gegen den Fürsten nicht anders zu schützen weiß. – Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an.
   - ✗ Es zeigt, dass Väter über ihre Töchter entscheiden sollen. – Das Ende wird als Unglück gezeigt, nicht als Vorbild.
-- Lösung: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
+- Lösung: Es zeigt, dass die Familie sich gegen den Fürsten nicht anders zu schützen weiß.
 - Erklärung: Man fragt, was das Ende über den Konflikt sagt, nicht nur, was passiert.
 - Link: [../?via=tutor#katastrophe-wozu](../?via=tutor#katastrophe-wozu)
 
@@ -167,6 +167,6 @@ die Familie von Akt zu Akt größer.
   - P1 (Inhalt) Es ist keine Liebesgeschichte mit guter Aussicht: Der Konflikt ist die Willkür des Prinzen gegen die Selbstbestimmung und Tugend einer Familie. Quelle: [/drama/emilia-galotti/#einstieg](../../../drama/emilia-galotti/#einstieg)
   - P2 (Inhalt) Höhepunkt ist der Überfall auf den Brautzug, bei dem Appiani stirbt. Die Idee mit dem Kloster ist das retardierende Moment. Quelle: [/drama/fuenf-akte/#regel](../../../drama/fuenf-akte/#regel)
   - P3 (Inhalt) Fünf Akte genügen nicht. Ich nenne auch die eine Handlung, die wenigen Orte oder den einen Tag. Quelle: [/drama/emilia-galotti/#regel](../../../drama/emilia-galotti/#regel)
-- Musterantwort: In „Emilia Galotti“ will ein Prinz mit seiner Macht über eine Frau bestimmen, die einen anderen heiraten soll. Ihre Familie kann sich nur auf ihre Tugend berufen. Nach dem Überfall auf den Brautzug, bei dem Appiani stirbt, ist nichts mehr wie geplant. Als Odoardo Emilia ins Kloster bringen will, hofft man noch einmal. Das Stück ist geschlossen gebaut: Eine Handlung läuft an einem Tag und an wenigen Orten in fünf Akten auf ihr Ende zu.
+- Musterantwort: In „Emilia Galotti“ will ein Prinz mit seiner Macht über eine Frau bestimmen, die einen anderen heiraten soll. Ihre Familie kann sich nur auf ihre Tugend berufen. Der Höhepunkt ist der Überfall auf den Brautzug: Appiani stirbt, und nichts ist mehr wie geplant. Als Odoardo Emilia ins Kloster bringen will, hofft man noch einmal (retardierendes Moment). Das Stück ist geschlossen gebaut: Eine Handlung läuft an einem Tag und an wenigen Orten in fünf Akten auf ihr Ende zu.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#konflikt-erklaeren](../?via=tutor#konflikt-erklaeren)

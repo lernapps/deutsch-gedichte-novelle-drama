@@ -102,7 +102,7 @@ Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
 
 ### Aufgabe teile-zuordnen
 
-- Aufgabe: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander.
+- Aufgabe: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander. Das retardierende Moment gehört zur fallenden Handlung, hier bekommt es ein eigenes Feld.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Brief verspricht Rettung: Die Liebenden könnten doch noch fliehen. – Retardierendes Moment; Auf dem Marktplatz tötet der Sohn einen Vetter seiner Geliebten. – Höhepunkt; Zwei Diener reden über den alten Streit ihrer Herren. – Exposition; Der Brief kommt nicht an, beide sterben. – Katastrophe; Ein Sohn und die Tochter des Feindes verlieben sich und treffen sich heimlich. – Steigende Handlung; Der Sohn wird verbannt, die Eltern wollen die Tochter anders verheiraten. – Fallende Handlung
 - Erklärung: Die Teile folgen aufeinander. Das retardierende Moment liegt in der fallenden Handlung.

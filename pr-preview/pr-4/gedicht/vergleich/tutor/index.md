@@ -87,7 +87,7 @@ Baue eine Treppe zu „Die Stadt“ und eine zu „Städter“.
 - Aufgabe: Worauf schauen die beiden Anfänge zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beide auf die Menschen, die in der Stadt wohnen – Menschen kommen in diesen Versen noch nicht vor.
+  - ✗ Der eine auf die Menschen, der andere auf das Wetter – Von Menschen und Wetter steht in diesen Versen noch nichts.
   - ✗ Beide auf den Nebel, der über der Stadt liegt – Nebel kommt erst später bei Storm vor, bei Wolfenstein gar nicht.
   - ✓ Der eine auf die Lage am Meer, der andere auf die Häuser – Storm schaut von außen auf Strand und Meer, Wolfenstein dicht auf die Fenster.
 - Lösung: Der eine auf die Lage am Meer, der andere auf die Häuser
@@ -171,7 +171,7 @@ Baue eine Treppe zu „Die Stadt“ und eine zu „Städter“.
 
 ### Aufgabe vergleichssatz
 
-- Aufgabe: Für eine Ausstellung im Schulflur hängt neben den beiden Gedichten eine Erklärtafel. Jemand aus deinem Kurs hat sie entworfen. Schreib die Tafel für die Besucher neu, in vier bis sechs Sätzen, und berichtige, was nicht stimmt.
+- Aufgabe: Für eine Ausstellung im Schulflur hängt neben den beiden Gedichten eine Erklärtafel. Jemand aus deinem Kurs hat sie entworfen. Schreib die Tafel für die Besucher neu, in vier bis sechs Sätzen, und berichtige, was nicht stimmt. Beide Gedichte kannst du oben aufklappen.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren

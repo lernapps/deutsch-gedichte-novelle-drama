@@ -189,14 +189,14 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 
 ### Aufgabe umbau-schritt
 
-- Aufgabe: „Die Katze läuft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?
+- Aufgabe: „Der Vater schläft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Katzen laufen gern im Garten. – KAT-zen LAU-fen GERN im GAR-ten.
-  - ✗ Die Katze läuft durch den Garten. – „Die“ bleibt unbetont.
-  - ✗ Am Abend läuft die Katze im Garten. – „Am“ ist unbetont.
-  - ✗ Und wieder läuft die Katze im Garten. – „Und“ ist unbetont.
-- Lösung: Katzen laufen gern im Garten.
+  - ✓ Väter schlafen gern im Garten. – VÄ-ter SCHLA-fen GERN im GAR-ten.
+  - ✗ Der Vater schläft in seinem Garten. – „Der“ bleibt unbetont.
+  - ✗ Am Abend schläft der Vater im Garten. – „Am“ ist unbetont.
+  - ✗ Und wieder schläft der Vater im Garten. – „Und“ ist unbetont.
+- Lösung: Väter schlafen gern im Garten.
 - Erklärung: Ohne die unbetonte erste Silbe beginnt der Vers mit X.
 - Link: [../?via=tutor#umbau-schritt](../?via=tutor#umbau-schritt)
 
@@ -247,9 +247,9 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Zeile 1 und 2 sind Jamben mit acht Silben. Sie geben den Takt vor. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
-  - P2 (Inhalt) Zeile 3 beginnt betont (MOR-gens) und stolpert, obwohl ihr Inhalt dort keinen Bruch braucht. Sie muss geändert werden. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
+  - P2 (Inhalt) Zeile 3 hält keinen Takt: Zwischen den betonten Silben liegen mal eine, mal mehr unbetonte, und der Inhalt braucht das nicht. Sie muss geändert werden. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
   - P3 (Inhalt) Mein neuer Vers beginnt unbetont und wechselt x X, etwa „Kein Wecker klingelt morgens mehr“. Quelle: [/metrum/versfuss/#regel](../../../metrum/versfuss/#regel)
   - P4 (Inhalt) Zeile 4 „Stille.“ bleibt: Der kurze Vers macht eine Pause, und das passt zu dem, was er sagt. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
-- Musterantwort: Ändere nur Zeile 3. Die ersten beiden Zeilen sind Jamben: x X x X x X x X. Zeile 3 beginnt mit MOR-gens betont, man stolpert, ohne dass der Inhalt das verlangt. Neu: „Kein Wecker klingelt morgens mehr.“ Zeile 4 bleibt, wie sie ist: „Stille.“ ist mit Absicht kurz, danach wird es still, so wie das Wort sagt.
+- Musterantwort: Ändere nur Zeile 3. Die ersten beiden Zeilen sind Jamben: x X x X x X x X. Zeile 3 gerät aus dem Takt, etwa bei „dann nie mehr der Wecker“, ohne dass der Inhalt das verlangt. Neu: „Kein Wecker klingelt morgens mehr.“ Zeile 4 bleibt, wie sie ist: „Stille.“ ist mit Absicht kurz, danach wird es still, so wie das Wort sagt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-vers](../?via=tutor#eigener-vers)

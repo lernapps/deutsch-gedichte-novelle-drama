@@ -44,15 +44,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Ein Symbol von einer Metapher unterscheiden und in einem Gedicht finden.
 
 Bei den Figuren ging es um den Bau von Sätzen. Manchmal trägt aber ein einzelnes Ding die Bedeutung. In Filmen kennst
-du das: Jemand nimmt einen Ring ab, und du weißt, dass etwas zu Ende geht, ohne dass es jemand sagt.
+du das: Jemand nimmt einen Ring ab, und du weißt, dass etwas zu Ende geht, ohne dass es jemand sagt. Wenn du solche Dinge erkennst, verstehst du, was eine Geschichte meint, aber nicht ausspricht.
 
 ### Mehr als ein Ding
 
 - Aufgabe `tor` (unten)
 
 ### Da sein und mehr bedeuten
-
-- **Symbol**: Ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht, etwa eine Taube für Frieden.
 
 Das Tor ist wirklich da: Die Frau steht davor. Weil sie so lange davorsteht und dann geht, sagt es noch mehr. So ein
 Ding ist ein **Symbol**. Anders bei „Ihre Wangen sind zwei Rosen“: Dort liegt keine Rose herum, „Rosen“ ist nur ein
@@ -64,6 +62,8 @@ Gefühlen verbunden.
 
 **Merke:** Frag zuerst, ob das Ding in der Szene wirklich da ist, und dann, welche Stellen zeigen, dass es für mehr
 steht.
+
+- **Symbol**: Ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht, etwa eine Taube für Frieden.
 
 ### Übung
 
@@ -157,10 +157,10 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 - Aufgabe: Lies das Gedicht unten. Woran merkt man, dass die Segel mehr sein könnten als Stoff am Mast?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ihnen werden Wünsche und Gefühle zugeschrieben. – „Begehrt“, „verlangt“, „Empfinden“: So spricht man von Menschen.
+  - ✓ Ihnen werden Wünsche und Gefühle zugeschrieben. – Achte auf die zweite und dritte Strophe: So spricht man sonst von Menschen.
   - ✗ Sie werden vor einer blauen Bucht gesehen. – Ein Hintergrund allein gibt einem Ding keine weitere Bedeutung.
   - ✗ Sie werden vom Wind gefüllt und gewölbt. – Das tut jedes Segel. Das ist noch nichts Besonderes.
-  - ✗ Sie kommen in jeder Strophe vor. – Wie oft etwas vorkommt, sagt noch nicht, wofür es steht.
+  - ✗ Die Verse über sie reimen sich. – Reime haben viele Gedichte. Das sagt noch nichts über die Segel.
 - Lösung: Ihnen werden Wünsche und Gefühle zugeschrieben.
 - Erklärung: Fällt ein Ding so auf, prüfe, ob es für mehr steht.
 - Link: [../?via=tutor#segel-ding](../?via=tutor#segel-ding)
@@ -175,7 +175,7 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?segel-markieren=n&via=tutor#segel-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 9: „Begehrt eins zu hasten,“ - Z. 11: „Verlangt eins zu rasten,“
+  - Nr. 1: Markiere die beiden Verse, in denen ein Segel etwas will wie ein Mensch. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 9: „Begehrt eins zu hasten,“ - Z. 11: „Verlangt eins zu rasten,“
   - Nr. 2: Markiere das Nomen, das von Gefühlen spricht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 7: „Empfinden“
 
 ### Aufgabe segel-da
@@ -211,9 +211,9 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Klingel: Sie ist da und steht für mehr, etwa für den Opa. Zwei Stellen zeigen das: Jana stellt sie aufs Fensterbrett und läutet sie abends leise. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
+  - P1 (Inhalt) Klingel: Sie ist da und steht für mehr, etwa für den Opa. Zwei Stellen zeigen das: Jana legt sie aufs Fensterbrett und läutet sie abends leise. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
   - P2 (Inhalt) „Leere Seite“: Das ist eine Metapher. In der Szene gibt es keine Seite, gemeint ist die kahle Wand oder ein Neuanfang. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
   - P3 (Inhalt) Kartons: Sie sind da, aber keine Stelle zeigt, dass sie für mehr stehen. Wer sie trotzdem Symbol nennt, muss eine solche Stelle zeigen. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-- Musterantwort: Die Klingel ist ein Symbol: Sie liegt wirklich im Zimmer, und weil Jana sie aufstellt und abends in der Stille läutet, steht sie für die Erinnerung an den Opa. Die „leere Seite“ ist eine Metapher, denn es gibt keine Seite; die Mutter meint die kahle Wand. Die Kartons sind nur Kartons: Jana räumt sie weg, mehr sagt die Szene nicht.
+- Musterantwort: Die Klingel ist ein Symbol: Sie liegt wirklich im Zimmer, und weil Jana sie aufs Fensterbrett legt und abends in der Stille läutet, steht sie für die Erinnerung an den Opa. Die „leere Seite“ ist eine Metapher, denn es gibt keine Seite; die Mutter meint die kahle Wand. Die Kartons sind nur Kartons: Jana räumt sie weg, mehr sagt die Szene nicht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-symbol](../?via=tutor#eigenes-symbol)

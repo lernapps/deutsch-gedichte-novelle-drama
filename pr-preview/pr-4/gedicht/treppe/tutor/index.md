@@ -113,13 +113,13 @@ Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
 
 ### Aufgabe form-inhalt
 
-- Aufgabe: Die ersten beiden Strophen haben gleichmäßige Jamben und Kreuzreim. Zu welcher Hypothese passt diese Form?
+- Aufgabe: Die ersten beiden Strophen von „Der Panther“ haben gleichmäßige Jamben, und die Reime wechseln sich ab (Kreuzreim). Zu welcher Hypothese passt diese Form?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Panther kreist immer gleich, ohne einen Ausweg. – Gleichmaß und Wiederkehr der Reime passen zum ewig gleichen Gang.
   - ✗ Der Panther springt wild und unberechenbar umher. – Wildes Springen passt nicht zu einem Takt, der sich nie ändert.
   - ✗ Der Panther träumt entspannt von seiner früheren Freiheit. – Von früher steht nichts da, und das Gleichmaß klingt nach Wiederholung, nicht nach Traum.
-  - ✗ Der Panther bricht am Ende aus seinem Käfig aus. – Die Form bleibt bis zum letzten Vers streng, und am Ende erlischt etwas.
+  - ✗ Der Panther bricht am Ende aus seinem Käfig aus. – In diesen Strophen bleibt der Takt streng, nichts bricht aus. Am Ende des Gedichts erlischt etwas.
 - Lösung: Der Panther kreist immer gleich, ohne einen Ausweg.
 - Erklärung: Eine Form stützt eine Hypothese, wenn beide dasselbe zeigen. Gleichmaß kann Gleichförmigkeit tragen.
 - Link: [../?via=tutor#form-inhalt](../?via=tutor#form-inhalt)
@@ -191,15 +191,15 @@ Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
 
 ### Aufgabe eigene-kette
 
-- Aufgabe: Deine Mitschülerin Sofia hält morgen ein Referat zum „Panther“ und schickt dir ihre Folie zur zweiten Strophe. Schreib ihr, was daran nicht trägt, und gib ihr eine bessere Kette: eine Beobachtung, einen Beleg mit Vers und eine Deutung.
+- Aufgabe: Deine Mitschülerin Sofia hält morgen ein Referat zum „Panther“ und schickt dir ihre Folie zur dritten Strophe. Schreib ihr, was daran nicht trägt, und gib ihr eine bessere Kette: eine Beobachtung, einen Beleg mit Vers und eine Deutung.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) „Fröhlich“ steht in keinem Vers. „betäubt“ (V. 8) oder „im allerkleinsten Kreise“ (V. 6) spricht dagegen. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
-  - P2 (Inhalt) Sofias Beleg bricht zu früh ab: Der Vergleich geht weiter mit „von Kraft um eine Mitte, in der betäubt ein großer Wille steht“ (V. 7–8). Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
+  - P1 (Inhalt) „Neugierig hinaus“ passt nicht: Ein Bild geht hinein, kein Blick hinaus, und es „hört im Herzen auf zu sein“ (V. 12). Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
+  - P2 (Inhalt) Sofias Beleg bricht zu früh ab: Der Satz geht weiter bis „und hört im Herzen auf zu sein“ (V. 10–12). Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
   - P3 (Inhalt) Meine Beobachtung nennt etwas, das man an Form, Klang oder Bild zeigen kann, mein Zitat hat die Versnummer, und meine Deutung folgt daraus. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
   - P4 (Inhalt) „Sehr schön“ ist ein Urteil und keine Deutung. Ich habe es durch eine Aussage über den Panther ersetzt. Quelle: [/gedicht/treppe/#einstieg](../../../gedicht/treppe/#einstieg)
-- Musterantwort: „Fröhlich“ steht nirgends, und „betäubt“ (V. 8) passt nicht dazu. Du hast außerdem mitten im Vergleich aufgehört. Besser so: **Beobachtung:** Der Gang wird mit einem Tanz um eine Mitte verglichen. **Beleg:** „im allerkleinsten Kreise“ (V. 6), „betäubt ein großer Wille“ (V. 8). **Deutung:** Der Panther hat noch Kraft, aber sie kann nur im Kreis gehen, weil sein Wille gelähmt ist. „Sehr schön“ lässt du weg, das sagt nichts über den Panther.
+- Musterantwort: „Neugierig hinaus“ stimmt nicht: Das Bild geht hinein, und du hörst mitten im Satz auf. Besser so: **Beobachtung:** Der letzte Vers ist kürzer als die anderen. **Beleg:** „und hört im Herzen auf zu sein“ (V. 12). **Deutung:** Was der Panther sieht, erreicht ihn nicht mehr; es erlischt, so plötzlich wie der Vers endet. „Sehr schön“ lässt du weg.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-kette](../?via=tutor#eigene-kette)

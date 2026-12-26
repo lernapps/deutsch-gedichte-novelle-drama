@@ -180,7 +180,7 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
   - ✓ Alliteration – Hoch, Hügeln, hängt, heller, Himmel: derselbe Anlaut H bei verschiedenen Wörtern.
   - ✗ Klimax – Nichts wird von Wort zu Wort stärker.
 - Lösung: Alliteration
-- Erklärung: Alliteration ist gleicher Anlaut, Anapher ist gleicher Wortanfang ganzer Satzteile.
+- Erklärung: Bei der Alliteration ist nur der Anlaut gleich. Bei der Anapher stehen dieselben Wörter am Anfang mehrerer Satzteile.
 - Link: [../?via=tutor#anlaut-oder-wort](../?via=tutor#anlaut-oder-wort)
 
 ### Aufgabe klimax-oder-liste
@@ -200,6 +200,6 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
 
 - Aufgabe: Ordne jedem Satz seine Figur zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kein Ende, kein Anfang, kein Weg. – Anapher; Sie flüsterte, rief, brüllte. – Klimax; Kalt das Haus, warm die Stimmen. – Antithese; Soll das etwa gerecht sein? – rhetorische Frage
+- Lösung: Kein Brief, kein Anruf, kein Gruß. – Anapher; Sie flüsterte, rief, brüllte. – Klimax; Kalt das Haus, warm die Stimmen. – Antithese; Soll das etwa gerecht sein? – rhetorische Frage
 - Erklärung: „Kein“ steht dreimal vorn, flüstern, rufen und brüllen werden immer lauter, kalt und warm sind Gegensätze, und auf die Frage erwartet niemand eine Antwort.
 - Link: [../?via=tutor#figur-zu-satz](../?via=tutor#figur-zu-satz)

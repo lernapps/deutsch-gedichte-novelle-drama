@@ -210,7 +210,7 @@ Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesa
   - Nr. 6: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - gratulieren - sich entschuldigen - trösten - sticheln → Lösung: sticheln
   - Nr. 7: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - gratulieren - sticheln - sich entschuldigen - trösten → Lösung: sticheln
   - Nr. 8: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - trösten - überzeugen - warnen - drängen → Lösung: überzeugen oder drängen
-  - Nr. 9: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - sich verteidigen - überzeugen - drohen - warnen → Lösung: drohen
+  - Nr. 9: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - einlenken - überzeugen - drohen - warnen → Lösung: drohen
   - Nr. 10: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - warnen - drohen - überzeugen - sich absichern → Lösung: überzeugen
   - Nr. 11: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - sich entschuldigen - gratulieren - trösten - sticheln → Lösung: sticheln
   - Nr. 12: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - drohen - sich entschuldigen - gratulieren - herunterspielen → Lösung: herunterspielen
@@ -223,24 +223,25 @@ Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesa
   - Nr. 19: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - schmeicheln - überzeugen - sich absichern - drohen → Lösung: überzeugen oder schmeicheln
   - Nr. 20: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - herunterspielen - sich entschuldigen - drohen - gratulieren → Lösung: herunterspielen
   - Nr. 21: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - trösten - sich entschuldigen - gratulieren - sticheln → Lösung: sticheln
-  - Nr. 22: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - sich verteidigen - warnen - überzeugen - drohen → Lösung: drohen
-  - Nr. 23: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - sich verteidigen - warnen - drohen → Lösung: drohen
+  - Nr. 22: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - einlenken - warnen - überzeugen - drohen → Lösung: drohen
+  - Nr. 23: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - einlenken - warnen - drohen → Lösung: drohen
   - Nr. 24: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - überzeugen - ausweichen - warnen - trösten → Lösung: überzeugen
   - Nr. 25: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - warnen - überzeugen - ausweichen - trösten → Lösung: überzeugen
   - Nr. 26: Was will Marinelli mit diesem Satz erreichen? „Und Emilia bleibt Ihnen ja wohl gewiß.“ - sich entschuldigen - sticheln - trösten - gratulieren → Lösung: sticheln
-  - Nr. 27: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - drohen - sich verteidigen - warnen → Lösung: drohen
+  - Nr. 27: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - drohen - einlenken - warnen → Lösung: drohen
   - Nr. 28: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - warnen - trösten - überzeugen - drängen → Lösung: überzeugen oder drängen
   - Nr. 29: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - ausweichen - trösten - überzeugen - warnen → Lösung: überzeugen
-  - Nr. 30: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - drohen - überzeugen - sich verteidigen - warnen → Lösung: drohen
+  - Nr. 30: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - drohen - überzeugen - einlenken - warnen → Lösung: drohen
   - Nr. 31: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - überzeugen - drohen - sich absichern - warnen → Lösung: überzeugen
-  - Nr. 32: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - drohen - warnen - sich verteidigen - überzeugen → Lösung: drohen
-  - Nr. 33: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - sich verteidigen - warnen - drohen - überzeugen → Lösung: drohen
-  - Nr. 34: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - warnen - drohen - sich verteidigen - überzeugen → Lösung: drohen
+  - Nr. 32: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - drohen - warnen - einlenken - überzeugen → Lösung: drohen
+  - Nr. 33: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - einlenken - warnen - drohen - überzeugen → Lösung: drohen
+  - Nr. 34: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - warnen - drohen - einlenken - überzeugen → Lösung: drohen
   - Nr. 35: Was will Marinelli mit diesem Satz erreichen? „Man hat Exempel, Herr Graf, daß sich Hochzeiten aufschieben lassen.“ - ausweichen - warnen - überzeugen - trösten → Lösung: überzeugen
-  - Nr. 36: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - drohen - warnen - sich verteidigen → Lösung: drohen
+  - Nr. 36: Was will Marinelli mit diesem Satz erreichen? „Tod und Verdammniß! – Graf, ich fodere Genugthuung.“ - überzeugen - drohen - warnen - einlenken → Lösung: drohen
   - Nr. 37: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - warnen - überzeugen - sich absichern - drohen → Lösung: überzeugen
   - Nr. 38: Was will Marinelli mit diesem Satz erreichen? „Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn.“ - sich absichern - warnen - überzeugen - drohen → Lösung: überzeugen
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 39: Was will Marinelli mit diesem Satz erreichen? „Nun? und dann?“ - drohen - gratulieren - herunterspielen - sich entschuldigen → Lösung: herunterspielen
+- Hier stehen die Nummern 1 bis 39 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe absicht-appiani
 
@@ -258,49 +259,48 @@ Alte Wörter: *Durchlaucht* (Anrede für den Prinzen), *Bevollmächtigter* (Gesa
   - Nr. 4: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - die Grenze ziehen - beleidigen - ausweichen - überzeugen → Lösung: beleidigen oder die Grenze ziehen
   - Nr. 5: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - drohen - sich entschuldigen - ausweichen - zur Sache drängen → Lösung: zur Sache drängen
   - Nr. 6: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - drohen - zur Sache drängen - sich entschuldigen - ausweichen → Lösung: zur Sache drängen
-  - Nr. 7: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - ablehnen - ausweichen - höflich ablehnen → Lösung: ablehnen oder höflich ablehnen
+  - Nr. 7: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - sich unterwerfen - höflich ablehnen - Zeit gewinnen - schroff ablehnen → Lösung: höflich ablehnen
   - Nr. 8: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - scherzen, um zu versöhnen - die Grenze ziehen - beleidigen - ausweichen → Lösung: beleidigen oder die Grenze ziehen
   - Nr. 9: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - überzeugen - ausweichen - beleidigen - scherzen, um zu versöhnen → Lösung: beleidigen
-  - Nr. 10: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - ausweichen - ablehnen - sich unterwerfen → Lösung: ablehnen
+  - Nr. 10: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - schroff ablehnen - höflich ablehnen - sich unterwerfen → Lösung: höflich ablehnen
   - Nr. 11: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - sich entschuldigen - drohen - ausweichen - zur Sache drängen → Lösung: zur Sache drängen
-  - Nr. 12: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - höflich ablehnen - Zeit gewinnen - sich unterwerfen - ablehnen → Lösung: ablehnen oder höflich ablehnen
-  - Nr. 13: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - ablehnen - ausweichen - sich unterwerfen → Lösung: ablehnen
-  - Nr. 14: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - höflich ablehnen - ablehnen - ausweichen - sich unterwerfen → Lösung: ablehnen oder höflich ablehnen
-  - Nr. 15: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - sich entschuldigen - drohen - zur Sache drängen - ausweichen → Lösung: zur Sache drängen
-  - Nr. 16: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - sich unterwerfen - ablehnen - ausweichen - Zeit gewinnen → Lösung: ablehnen
-  - Nr. 17: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - ausweichen - Zeit gewinnen - sich unterwerfen - ablehnen → Lösung: ablehnen
-  - Nr. 18: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - höflich ablehnen - ablehnen - sich unterwerfen - ausweichen → Lösung: ablehnen oder höflich ablehnen
-  - Nr. 19: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - zur Sache drängen - sich entschuldigen - drohen - ausweichen → Lösung: zur Sache drängen
-  - Nr. 20: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - ausweichen - sich entschuldigen - drohen - zur Sache drängen → Lösung: zur Sache drängen
-  - Nr. 21: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - die Grenze ziehen - überzeugen - scherzen, um zu versöhnen - beleidigen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 22: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - überzeugen - scherzen, um zu versöhnen - beleidigen → Lösung: beleidigen
-  - Nr. 23: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - beleidigen - überzeugen - ausweichen - scherzen, um zu versöhnen → Lösung: beleidigen
-  - Nr. 24: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - beleidigen - überzeugen - scherzen, um zu versöhnen → Lösung: beleidigen
-  - Nr. 25: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - sich entschuldigen - zur Sache drängen - ausweichen - drohen → Lösung: zur Sache drängen
-  - Nr. 26: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - überzeugen - beleidigen - scherzen, um zu versöhnen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 27: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - scherzen, um zu versöhnen - beleidigen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 28: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - überzeugen - scherzen, um zu versöhnen - beleidigen - ausweichen → Lösung: beleidigen
-  - Nr. 29: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - beleidigen - überzeugen - die Grenze ziehen - ausweichen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 30: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - ablehnen - ausweichen - sich unterwerfen - Zeit gewinnen → Lösung: ablehnen
-  - Nr. 31: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - beleidigen - überzeugen - die Grenze ziehen - scherzen, um zu versöhnen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 32: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - die Grenze ziehen - beleidigen - scherzen, um zu versöhnen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 33: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - beleidigen - scherzen, um zu versöhnen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 34: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - scherzen, um zu versöhnen - beleidigen - die Grenze ziehen - ausweichen → Lösung: beleidigen oder die Grenze ziehen
-  - Nr. 35: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - ablehnen - sich unterwerfen - ausweichen → Lösung: ablehnen
-  - Nr. 36: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - sich unterwerfen - Zeit gewinnen - ablehnen - ausweichen → Lösung: ablehnen
-  - Nr. 37: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - drohen - ausweichen - zur Sache drängen - sich entschuldigen → Lösung: zur Sache drängen
-  - Nr. 38: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - scherzen, um zu versöhnen - beleidigen - überzeugen → Lösung: beleidigen
-- Hier stehen die Nummern 1 bis 38 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 12: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - sich unterwerfen - schroff ablehnen - höflich ablehnen → Lösung: höflich ablehnen
+  - Nr. 13: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - höflich ablehnen - schroff ablehnen - sich unterwerfen → Lösung: höflich ablehnen
+  - Nr. 14: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - sich entschuldigen - drohen - zur Sache drängen - ausweichen → Lösung: zur Sache drängen
+  - Nr. 15: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - sich unterwerfen - höflich ablehnen - schroff ablehnen - Zeit gewinnen → Lösung: höflich ablehnen
+  - Nr. 16: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - schroff ablehnen - Zeit gewinnen - sich unterwerfen - höflich ablehnen → Lösung: höflich ablehnen
+  - Nr. 17: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - zur Sache drängen - sich entschuldigen - drohen - ausweichen → Lösung: zur Sache drängen
+  - Nr. 18: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - ausweichen - sich entschuldigen - drohen - zur Sache drängen → Lösung: zur Sache drängen
+  - Nr. 19: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - die Grenze ziehen - überzeugen - scherzen, um zu versöhnen - beleidigen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 20: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - überzeugen - scherzen, um zu versöhnen - beleidigen → Lösung: beleidigen
+  - Nr. 21: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - beleidigen - überzeugen - ausweichen - scherzen, um zu versöhnen → Lösung: beleidigen
+  - Nr. 22: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - beleidigen - überzeugen - scherzen, um zu versöhnen → Lösung: beleidigen
+  - Nr. 23: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - sich entschuldigen - zur Sache drängen - ausweichen - drohen → Lösung: zur Sache drängen
+  - Nr. 24: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - überzeugen - beleidigen - scherzen, um zu versöhnen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 25: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - scherzen, um zu versöhnen - beleidigen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 26: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - überzeugen - scherzen, um zu versöhnen - beleidigen - ausweichen → Lösung: beleidigen
+  - Nr. 27: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - beleidigen - überzeugen - die Grenze ziehen - ausweichen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 28: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - höflich ablehnen - schroff ablehnen - sich unterwerfen - Zeit gewinnen → Lösung: höflich ablehnen
+  - Nr. 29: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - beleidigen - überzeugen - die Grenze ziehen - scherzen, um zu versöhnen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 30: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - die Grenze ziehen - beleidigen - scherzen, um zu versöhnen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 31: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - beleidigen - scherzen, um zu versöhnen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 32: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - scherzen, um zu versöhnen - beleidigen - die Grenze ziehen - ausweichen → Lösung: beleidigen oder die Grenze ziehen
+  - Nr. 33: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - Zeit gewinnen - höflich ablehnen - sich unterwerfen - schroff ablehnen → Lösung: höflich ablehnen
+  - Nr. 34: Was will Appiani mit diesem Satz erreichen? „So thut es mir leid, daß ich die Ehre … verbitten muß.“ - sich unterwerfen - Zeit gewinnen - höflich ablehnen - schroff ablehnen → Lösung: höflich ablehnen
+  - Nr. 35: Was will Appiani mit diesem Satz erreichen? „Ohne weitere Vorrede; wenn ich bitten darf.“ - drohen - ausweichen - zur Sache drängen - sich entschuldigen → Lösung: zur Sache drängen
+  - Nr. 36: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - ausweichen - scherzen, um zu versöhnen - beleidigen - überzeugen → Lösung: beleidigen
+  - Nr. 37: Was will Appiani mit diesem Satz erreichen? „Sie sind mit Ihrem Ja wohl – ja wohl ein ganzer Affe!“ - scherzen, um zu versöhnen - beleidigen - ausweichen - die Grenze ziehen → Lösung: beleidigen oder die Grenze ziehen
+- Hier stehen die Nummern 1 bis 37 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe verbergen
 
-- Aufgabe: Marinelli tut, als sei der Auftrag eine Ehre. Was verbirgt er?
+- Aufgabe: Marinelli tut, als bringe er nur eine Ehre. Woran im Gespräch merkt man, dass er mehr will?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Dass er die Reise eigentlich selbst machen möchte. – Er will, dass Appiani reist, nicht er selbst.
-  - ✗ Dass er Appiani wirklich eine Freude machen will. – Er drängt, die Hochzeit zu verschieben. Eine Freude ist das nicht.
-  - ✓ Dass der Auftrag die Hochzeit verhindern soll. – Genau das hat er mit dem Prinzen geplant. Appiani soll nichts davon merken.
-  - ✗ Dass er den Prinzen heimlich nicht leiden kann. – Er handelt als sein Kammerherr in seinem Auftrag.
-- Lösung: Dass der Auftrag die Hochzeit verhindern soll.
+  - ✗ Er sagt, er komme von des Prinzen Durchlaucht. – So stellt sich ein Bote vor. Das allein verrät nichts.
+  - ✗ Er redet Appiani mit „Herr Graf“ an. – Das ist die übliche höfliche Anrede.
+  - ✓ Er drängt: Die Abreise soll noch in dieser Stunde sein. – So eilt nur, wem es um diesen Tag geht: Appiani soll vor der Hochzeit weg.
+  - ✗ Er nennt die Vermählung des Prinzen. – Damit begründet er den Auftrag. Auffällig ist erst die Eile.
+- Lösung: Er drängt: Die Abreise soll noch in dieser Stunde sein.
 - Erklärung: Was eine Figur sagt und was sie will, kann auseinanderfallen.
 - Link: [../?via=tutor#verbergen](../?via=tutor#verbergen)
