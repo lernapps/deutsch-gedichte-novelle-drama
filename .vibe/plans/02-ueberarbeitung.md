@@ -132,7 +132,7 @@ Muster und Komponenten des Inhaltsleitfadens bleiben. Neu nur: Seitenaufbau nach
 - [x] Kapitel metrum umbauen (versfuss, umbauen-und-brechen), dazu die Musterseite; offene Aufgabe mit dem Spruch
 - [x] Kapitel bilder umbauen (figuren, wirkung, symbol) und Überschneidungen der Figurenbeispiele bereinigen
 - [x] Kapitel gedicht umbauen (treppe, vergleich)
-- [ ] Kapitel novelle umbauen (merkmale, wendepunkt-und-rahmen, am-werk)
+- [x] Kapitel novelle umbauen (merkmale, wendepunkt-und-rahmen, am-werk)
 - [ ] Kapitel drama umbauen (fuenf-akte, emilia-galotti)
 - [ ] Kapitel dialog umbauen (verlauf-und-absicht, beziehung)
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->

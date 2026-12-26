@@ -6,15 +6,19 @@ scope: |
   Merkmale der Novelle belegt man am Text: mit Wörtern, die ein ungewöhnliches Ereignis, einen Rahmen oder einen
   Wendepunkt zeigen.
 blocks:
+  - type: text
+    text: |
+      Du kennst die Merkmale und den Wendepunkt. Behauptest du jetzt, etwas sei eine Novelle, brauchst du Stellen, die andere
+      nachlesen können, so wie bei jedem Streit über ein Buch oder einen Film.
   - type: section
     id: einstieg
-    title: Der erste Satz
+    title: "Der erste Satz"
     blocks:
       - type: single-choice
         id: erster-satz
         text: "„Was ich zu berichten beabsichtige, ist mir vor reichlich einem halben Jahrhundert … kund geworden.“ Was tut dieser Satz?"
         options:
-          - text: Er stellt jemanden vor, der erzählt, wie er an die Geschichte kam.
+          - text: "Er stellt jemanden vor, der erzählt, wie er an die Geschichte kam."
             correct: true
             info: "„Kund geworden“ heißt: erfahren. So beginnt ein Rahmen."
           - text: "Er beginnt ohne jede Einleitung mitten in einer spannenden Handlung, bei der gerade jemand handelt."
@@ -23,30 +27,19 @@ blocks:
           - text: "Er nennt gleich am Anfang den Wendepunkt der Geschichte."
             correct: false
             info: "Ein Wendepunkt kommt erst viel später."
-        explanation: Wer so anfängt, baut eine äußere Erzählung.
+        explanation: "Wer so anfängt, baut eine äußere Erzählung."
   - type: section
     id: regel
-    title: Belege suchen
+    title: "Vom Zitat zum Beleg"
     blocks:
       - type: text
         text: |
-          Ich kann die Merkmale einer Novelle an Textstellen belegen.
+          Ein einziger Satz verrät schon den Bau, wenn du sagst, woran: „kund geworden“ zeigt, dass jemand berichtet, was er
+          erfahren hat. Genau so belegst du jedes Merkmal. Du zitierst wörtlich eine Stelle, nennst das Merkmal (unerhörtes
+          Ereignis, Dingsymbol, Rahmen oder Wendepunkt) und sagst, warum die Stelle es zeigt. Bei „mit dem Lesen … eines
+          Zeitschriftenheftes beschäftigte“ ist es der Rahmen, denn hier liest jemand die Geschichte, die noch kommt.
 
-          Ein Beleg ist ein **wörtliches Zitat**. Sag dazu, welches Merkmal er zeigt: ungewöhnliches Ereignis,
-          Dingsymbol, Rahmen oder Wendepunkt.
-      - type: example
-        title: Beleg und Merkmal
-        blocks:
-          - type: text
-            text: |
-              Zitat: „… mit dem Lesen … eines Zeitschriftenheftes beschäftigte“. Merkmal: **Rahmen**, denn hier liest jemand
-              die Geschichte, die noch kommt.
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein Zitat hinschreiben und nicht sagen, was es zeigt.
+          **Merke:** Ein Zitat ohne den Satz, was es zeigt, ist noch kein Beleg.
   - type: section
     id: uebung
     title: Übung
@@ -164,21 +157,33 @@ blocks:
       - type: open-task
         id: novelle-begruenden
         task: |
-          Ist „Kleider machen Leute“ eine Novelle? Begründe in drei bis fünf Sätzen mit zwei Merkmalen und je einem
-          Zitat oder einer Stelle aus der Handlung.
+          Die Schülerbücherei räumt um: Jeder neue Text kommt ins Regal „Novelle“ oder „Kurzgeschichte“. Die Bibliothekarin
+          bittet dich um eine Entscheidung mit Begründung für Text A und Text B. Beide sind hier stark gekürzt, werte also die
+          Länge nicht.
+        material:
+          - type: text
+            text: |
+              **Text A:** Beim Ausräumen des Dachbodens fand ich ein Schulheft meiner Großtante. Auf der ersten Seite stand: »Was
+              ich hier aufschreibe, habe ich als Kind selbst gesehen.« In einem trockenen Sommer tauchte im Flussbett eine alte
+              Glocke auf. Der Müller erzählte, sein Urgroßvater habe sie gegossen, und bekam dafür den Ehrenplatz im Dorf.
+              Wochenlang putzte er die Glocke selbst. Dann wischte der Schmied den Schlamm vom Rand und las laut den Namen eines
+              anderen Mannes. Von diesem Tag an sprach niemand mehr mit dem Müller. Die Glocke hängt noch heute im Turm.
+
+              **Text B:** »Du hast wieder nicht abgespült«, sagte Lena, noch bevor die Tür zu war. Tim ließ die Tasche fallen. Er
+              sagte, er habe es vergessen. Sie sah ihn lange an und drehte dann den Wasserhahn auf. Nach einer Weile nahm er ein
+              Tuch. Keiner sagte etwas. Ob sie am Abend noch reden würden, wusste er nicht.
         points:
-          - { text: Du nennst zwei Merkmale der Novelle., source: /novelle/merkmale/#regel }
-          - {
-              text: "Zu jedem Merkmal gibt es eine Stelle aus dem Text oder der Handlung.",
-              source: /novelle/am-werk/#regel,
-            }
-          - {
-              text: "Du verwechselst den Wendepunkt nicht mit der spannendsten Stelle.",
-              source: /novelle/wendepunkt-und-rahmen/#regel,
-            }
-          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+          - text: "Text A ist eher eine Novelle: Die Glocke im Flussbett ist ein ungewöhnliches Ereignis, und das Heft der Großtante bildet einen Rahmen."
+            source: /novelle/merkmale/#regel
+          - text: "In A kippt es, als der Schmied den fremden Namen liest: Von da an spricht niemand mehr mit dem Müller. Das ist der Wendepunkt."
+            source: /novelle/wendepunkt-und-rahmen/#regel
+          - text: "Text B ist eher eine Kurzgeschichte: Er beginnt mitten im Gespräch („Du hast wieder nicht abgespült“), zeigt Alltag und lässt offen, ob sie reden."
+            source: /novelle/merkmale/#regel
+          - text: "Jede Entscheidung stützt sich auf mindestens zwei Merkmale mit Stellen aus dem Text."
+            source: /novelle/am-werk/#regel
         solution: |
-          Ja, denn es geht um eine **unerhörte Begebenheit**: Ein armer Schneider wird für einen Grafen gehalten und
-          verlobt sich so. Außerdem gibt es einen **deutlichen Wendepunkt**: Bei der Schlittenfahrt ruft der alte
-          Meister „Der mir aus der Arbeit gelaufen ist“, und damit kippt alles. Der **Radmantel** prägt den Anfang und
-          macht die Verwechslung erst möglich.
+          Text A gehört ins Novellenregal. Eine alte Glocke, die aus dem Fluss auftaucht, ist ein unerhörtes Ereignis, und das
+          Schulheft rahmt die Geschichte. Der Wendepunkt ist die Stelle, an der der Schmied „den Namen eines anderen Mannes“
+          liest: Danach ist der Müller nicht mehr der Geehrte. Die Glocke taucht immer wieder auf und hält alles zusammen.
+          Text B ist eine Kurzgeschichte. Er beginnt sofort mit „Du hast wieder nicht abgespült“, zeigt einen Ausschnitt aus dem
+          Alltag und endet offen: „Ob sie am Abend noch reden würden, wusste er nicht.“

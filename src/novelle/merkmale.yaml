@@ -6,48 +6,46 @@ scope: |
   Die Novelle erzählt ein unerhörtes Ereignis, hat einen Wendepunkt und ist straff gebaut. Viele haben einen Rahmen,
   nicht alle. Ein Dingsymbol kann die Geschichte zusammenhalten.
 blocks:
+  - type: text
+    text: |
+      Nach den Gedichten kommen Erzählungen. Die Kurzgeschichte kennst du schon. Steht in der Bücherei auf einem dünnen Buch
+      „Novelle“, kannst du vor dem Lesen etwas erwarten, wenn du ihre Merkmale kennst.
   - type: section
     id: einstieg
-    title: Was ist hier ungewöhnlich?
+    title: "Was ist hier ungewöhnlich?"
     blocks:
       - type: single-choice
         id: unerhoert
-        text: Welche Begebenheit wäre außergewöhnlich genug, um eine Novelle zu tragen?
+        text: "Welche Begebenheit wäre außergewöhnlich genug, um eine Novelle zu tragen?"
         options:
           - text: "Eine Familie zieht in eine neue Stadt und muss sich dort eingewöhnen."
             correct: false
             info: "Das passiert vielen: schwierig, aber nicht unerhört."
-          - text: Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher.
+          - text: "Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher."
             correct: true
             info: "Unerhört: Niemand erwartet so etwas, und es ändert ein ganzes Leben."
           - text: "Zwei Freunde streiten sich nach der Schule heftig und versöhnen sich erst spät am Abend wieder."
             correct: false
             info: "Das kennt jeder. Es ist ein Ausschnitt aus dem Alltag."
-        explanation: Eine Novelle erzählt ein unerhörtes, noch nicht dagewesenes Ereignis.
+        explanation: "Eine Novelle erzählt ein Ereignis, das es so noch nicht gab."
   - type: section
     id: regel
-    title: Die Merkmale
+    title: "Was eine Novelle ausmacht"
     blocks:
       - type: text
-        text: Ich kann eine Novelle erkennen und von einer Kurzgeschichte unterscheiden.
-      - type: table
-        caption: Novelle und Kurzgeschichte im Vergleich.
-        header: [Merkmal, Novelle, Kurzgeschichte]
-        rows:
-          - ["Ereignis", "unerhört, ungewöhnlich", "Ausschnitt aus dem Alltag"]
-          - ["Wendepunkt", "ja, deutlich", "oft"]
-          - ["Anfang und Ende", "meist eingeführt und abgeschlossen", "plötzlich, offen"]
-          - ["Rahmen", "oft, nicht immer", "selten"]
-          - ["Länge", "länger", "kurz"]
+        text: |
+          Der Schneider, den alle für einen Grafen halten, erlebt etwas, das sonst niemandem passiert. Um so ein **unerhörtes
+          Ereignis** baut die **Novelle** ihre ganze Handlung. Sie läuft straff auf dieses Ereignis zu und hat einen deutlichen
+          **Wendepunkt**, an dem sich die Richtung ändert. Oft erzählt jemand in einem **Rahmen**, wie er an die Geschichte kam,
+          und manchmal hält ein Gegenstand alles zusammen. Am Ende ist die Sache meist abgeschlossen.
+
+          Die Kurzgeschichte dagegen zeigt einen Ausschnitt aus dem Alltag. Sie beginnt plötzlich, endet offen und ist kurz. Ein
+          Wendepunkt kommt aber auch bei ihr oft vor.
+
+          **Merke:** Erst mehrere Merkmale zusammen entscheiden, um welche Gattung es geht.
       - type: definition
         term: Dingsymbol
-        explanation: Ein Gegenstand, der in der Novelle mehrmals auftaucht und für das Ganze steht.
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein einzelnes Merkmal reicht selten. Prüfe immer mehrere, bevor du eine Gattung nennst.
+        explanation: "Ein Gegenstand, der in der Novelle mehrmals auftaucht und für das Ganze steht."
   - type: section
     id: uebung
     title: Übung
