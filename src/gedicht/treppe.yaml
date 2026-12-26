@@ -6,53 +6,56 @@ scope: |
   Eine Deutung beginnt mit einer Beobachtung an Form, Klang oder Bild, belegt sie mit Versangabe und sagt dann, was sie
   bedeutet. Die Hypothese fasst das ganze Gedicht zusammen und wird an den Belegen geprüft.
 blocks:
+  - type: text
+    text: |
+      Takt, Figuren und Symbole sind einzelne Funde. Sagst du in einem Referat „Das Gedicht ist traurig“, fragt jemand:
+      „Woran sieht man das?“ Die Deutungstreppe verbindet deine Funde mit einer Antwort, die andere am Text prüfen können.
   - type: section
     id: einstieg
-    title: Was ist mehr wert?
+    title: "Woher kommt die Deutung?"
     blocks:
+      - type: text
+        text: Ein Panther läuft im Käfig eines Zoos. So beginnt Rilkes Gedicht.
+      - type: quote
+        text: |
+          Sein Blick ist vom Vorübergehn der Stäbe\
+          so müd geworden, daß er nichts mehr hält.\
+          Ihm ist, als ob es tausend Stäbe gäbe\
+          und hinter tausend Stäben keine Welt.
+        origin: { author: Rainer Maria Rilke, work: Der Panther, year: 1907 }
+        source: Neue Gedichte, Insel-Verlag 1907, Seite 37 (Wikisource)
+        licence: gemeinfrei
       - type: single-choice
         id: zwei-saetze
-        text: "Zwei Schüler schreiben über ein Gedicht. Welcher Satz zeigt, woher die Deutung kommt?"
+        text: "Drei Sätze über diese Strophe. Bei welchem kann man nachprüfen, woher die Deutung kommt?"
         options:
-          - text: "Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4)."
-            correct: false
-            info: "Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt."
           - text: "Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist."
             correct: true
             info: "Beobachtung (Wiederholung), Beleg (V. 1, 3, 4) und Deutung (eng) stehen zusammen."
-          - text: "Das Gedicht ist gut, weil sich „vorübergehn“ und „keine Welt“ so schön reimen (V. 1, 4)."
+          - text: "Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4)."
+            correct: false
+            info: "Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt."
+          - text: "Das Gedicht ist gelungen, weil sich „Stäbe“ und „gäbe“ so schön reimen (V. 1, 3)."
             correct: false
             info: "Ein Urteil über die Qualität ist keine Deutung."
-        explanation: Eine Deutung braucht eine Beobachtung, die man am Text zeigen kann.
+        explanation: "Eine Deutung braucht etwas, das man am Text zeigen kann."
   - type: section
     id: regel
-    title: Die Deutungstreppe
+    title: "Vier Stufen bis zur Deutung"
     blocks:
       - type: text
         text: |
-          Ich kann zeigen, wie die Form eines Gedichts seine Aussage trägt.
+          Der überzeugende Satz fängt bei etwas an, das jeder sehen kann: „Stäbe“ steht dreimal da. So baust du jede Deutung,
+          in vier Stufen. Unten steht die **Beobachtung** an Form, Klang oder Bild. Darauf kommt der **Beleg**, ein wörtliches
+          Zitat mit Versangabe („V.“). Dann folgt die **Deutung**: Was bedeutet das? Ganz oben steht die **Hypothese**, sie sagt,
+          worum es im ganzen Gedicht geht.
 
-          Du steigst vier Stufen: **Beobachtung** (Form, Klang oder Bild), **Beleg** (Zitat mit Vers, „V.“), **Deutung** (was
-          bedeutet es?), **Hypothese** (worum geht es im ganzen Gedicht?).
+          Bei den erfundenen Versen „Der Morgen kam, der Morgen ging, / und niemand kam“ heißt das: „kam“ steht in beiden
+          Versen (Beobachtung), „und niemand kam“, V. 2 (Beleg), die Zeit vergeht, aber das Erwartete bleibt aus (Deutung).
 
-          **Prüfen:** Widerspricht ein Vers deiner Hypothese, änderst du sie, oder du verwirfst sie, wenn nichts sie stützt.
-      - type: example
-        title: Eine Kette an zwei Versen
-        blocks:
-          - type: text
-            text: |
-              Verse: „Der Morgen kam, der Morgen ging, / und niemand kam.“
+          Eine Hypothese prüfst du an weiteren Versen. Widerspricht einer, änderst du sie. Stützt sie nichts, verwirfst du sie.
 
-              1. Beobachtung: „kam“ steht in beiden Versen.
-              2. Beleg: „und niemand kam“ (V. 2)
-              3. Deutung: Die Zeit vergeht, aber das Erwartete bleibt aus.
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              **Wirkung ohne Beobachtung:** „Das klingt schön und spannend.“ Frag bei jeder Deutung: Woran im Text sehe
-              ich das?
+          **Merke:** Keine Deutung ohne eine Stelle, die du zeigen kannst.
   - type: section
     id: uebung
     title: Übung
@@ -71,7 +74,7 @@ blocks:
         explanation: "Sehen oder hören, zitieren, deuten, dann das Ganze erklären."
       - type: single-choice
         id: form-inhalt
-        text: "Die ersten beiden Strophen haben gleichmäßige Jamben und Kreuzreim. Zu welcher Hypothese passt diese Form?"
+        text: "Die ersten beiden Strophen von „Der Panther“ haben gleichmäßige Jamben, und die Reime wechseln sich ab (Kreuzreim). Zu welcher Hypothese passt diese Form?"
         options:
           - text: "Der Panther kreist immer gleich, ohne einen Ausweg."
             correct: true
@@ -84,7 +87,7 @@ blocks:
             info: "Von früher steht nichts da, und das Gleichmaß klingt nach Wiederholung, nicht nach Traum."
           - text: "Der Panther bricht am Ende aus seinem Käfig aus."
             correct: false
-            info: "Die Form bleibt bis zum letzten Vers streng, und am Ende erlischt etwas."
+            info: "In diesen Strophen bleibt der Takt streng, nichts bricht aus. Am Ende des Gedichts erlischt etwas."
         explanation: "Eine Form stützt eine Hypothese, wenn beide dasselbe zeigen. Gleichmaß kann Gleichförmigkeit tragen."
       - type: vue-component
         id: eine-kette
@@ -241,20 +244,28 @@ blocks:
       - type: open-task
         id: eigene-kette
         task: |
-          Schreib zur zweiten Strophe von „Der Panther“ eine eigene Kette: eine Beobachtung an Form, Klang oder Bild,
-          den Beleg mit Vers und deine Deutung.
+          Deine Mitschülerin Sofia hält morgen ein Referat zum „Panther“ und schickt dir ihre Folie zur dritten Strophe. Schreib
+          ihr, was daran nicht trägt, und gib ihr eine bessere Kette: eine Beobachtung, einen Beleg mit Vers und eine Deutung.
+        material:
+          - type: text
+            text: |
+              **Folie:** Strophe 3: Der Panther schaut neugierig hinaus. Beleg: „geht ein Bild hinein“. Die Strophe ist sehr schön.
+
+              **Strophe 3 (V. 9–12):**\
+              Nur manchmal schiebt der Vorhang der Pupille\
+              sich lautlos auf –. Dann geht ein Bild hinein,\
+              geht durch der Glieder angespannte Stille –\
+              und hört im Herzen auf zu sein.
         points:
-          - {
-              text: "Die Beobachtung benennt etwas, das man im Gedicht sieht oder hört.",
-              source: /gedicht/treppe/#regel,
-            }
-          - { text: "Der Beleg ist ein wörtliches Zitat mit Versnummer.", source: /gedicht/treppe/#regel }
-          - {
-              text: "Die Deutung sagt, was die Beobachtung bedeutet, und erzählt nicht nach.",
-              source: /gedicht/treppe/#regel,
-            }
-          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+          - text: "„Neugierig hinaus“ passt nicht: Ein Bild geht hinein, kein Blick hinaus, und es „hört im Herzen auf zu sein“ (V. 12)."
+            source: /gedicht/treppe/#regel
+          - text: "Sofias Beleg bricht zu früh ab: Der Satz geht weiter bis „und hört im Herzen auf zu sein“ (V. 10–12)."
+            source: /gedicht/treppe/#regel
+          - text: "Meine Beobachtung nennt etwas, das man an Form, Klang oder Bild zeigen kann, mein Zitat hat die Versnummer, und meine Deutung folgt daraus."
+            source: /gedicht/treppe/#regel
+          - text: "„Sehr schön“ ist ein Urteil und keine Deutung. Ich habe es durch eine Aussage über den Panther ersetzt."
+            source: /gedicht/treppe/#einstieg
         solution: |
-          **Beobachtung:** In der zweiten Strophe häufen sich Wörter für weiche, kreisende Bewegung.
-          **Beleg:** „Der weiche Gang geschmeidig starker Schritte“ (V. 5) und „im allerkleinsten Kreise“ (V. 6).
-          **Deutung:** Der Panther hat noch Kraft, aber sie findet nur Platz zum Kreisen, weil der Käfig so eng ist.
+          „Neugierig hinaus“ stimmt nicht: Das Bild geht hinein, und du hörst mitten im Satz auf. Besser so: **Beobachtung:**
+          Der letzte Vers ist kürzer als die anderen. **Beleg:** „und hört im Herzen auf zu sein“ (V. 12). **Deutung:** Was der
+          Panther sieht, erreicht ihn nicht mehr; es erlischt, so plötzlich wie der Vers endet. „Sehr schön“ lässt du weg.

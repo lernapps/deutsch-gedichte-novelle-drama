@@ -6,48 +6,44 @@ scope: |
   Gotthold Ephraim Lessing, „Emilia Galotti“ (1772): ein geschlossenes Drama in fünf Aufzügen über Willkür am Hof und
   Tugend. Die Katastrophe wird knapp genannt und nach ihrer Funktion gefragt.
 blocks:
+  - type: text
+    text: |
+      Die fünf Teile hast du an einem kleinen Schulstück geübt. Jetzt ein berühmtes: Lessings „Emilia Galotti“. Ein Mächtiger
+      will sich nehmen, was er will, und die anderen können sich kaum wehren. Die Frage, ob Mächtige an Regeln gebunden sind,
+      ist auch heute nicht erledigt.
   - type: section
     id: einstieg
-    title: Macht gegen Recht
+    title: "Macht gegen Recht"
     blocks:
       - type: single-choice
         id: macht
         text: "Ein Fürst will eine Frau, die einen anderen heiraten soll. Niemand darf ihm widersprechen. Was ist der Konflikt?"
         options:
-          - text: Macht und Willkür stehen gegen das Recht und die Selbstbestimmung.
-            correct: true
-            info: "Willkür heißt: handeln, wie es einem passt. Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren."
           - text: "Zwei Familien kämpfen um die Ehre und das Erbe ihrer Kinder."
             correct: false
             info: "Hier handelt ein Einzelner mit Macht, keine zweite Familie."
+          - text: "Macht und Willkür stehen gegen das Recht und die Selbstbestimmung."
+            correct: true
+            info: "Willkür heißt: handeln, wie es einem passt. Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren."
           - text: "Liebe und Pflicht streiten im Herzen der Frau gegeneinander."
             correct: false
             info: "Die Frau wählt nicht zwischen zweien. Jemand mit Macht will über sie bestimmen."
-        explanation: In „Emilia Galotti“ steht die Willkür eines Hofes gegen die Tugend einer Familie.
+        explanation: "In „Emilia Galotti“ steht die Willkür eines Hofes gegen die Tugend einer Familie."
   - type: section
     id: regel
-    title: Das Stück und sein Bau
+    title: "Ein Fürst, eine Familie, ein Tag"
     blocks:
       - type: text
         text: |
-          Ich kann ein geschlossenes Drama an seinem Bau erkennen.
+          Genau diese Lage trägt Lessings Trauerspiel von 1772. Prinz Hettore Gonzaga will Emilia Galotti, die noch am selben
+          Tag den Grafen Appiani heiraten soll. Sein Kammerherr Marinelli hilft ihm. Außerdem treten ihre Eltern Odoardo und
+          Claudia und die Gräfin Orsina auf, die frühere Geliebte des Prinzen.
 
-          Lessings Trauerspiel (1772) spielt an einem Tag an wenigen Orten. **Figuren:** Prinz Hettore Gonzaga, sein
-          Kammerherr Marinelli, Emilia, ihre Eltern Odoardo und Claudia, Graf Appiani und die Gräfin Orsina, die frühere
-          Geliebte des Prinzen.
-      - type: table
-        caption: Woran du ein geschlossenes Drama erkennst.
-        header: [Merkmal, Geschlossenes Drama]
-        rows:
-          - ["Aufbau", "meist fünf Akte, einheitliche Handlung"]
-          - ["Orte und Zeit", "wenige Orte, kurze Zeit"]
-          - ["Sprache", "gehoben, klar gebaut"]
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Fünf Akte“ allein genügt nicht. Prüfe Handlung, Orte, Zeit und Sprache.
+          Das Stück ist geschlossen gebaut: fünf Akte, eine einheitliche Handlung, wenige Orte, ein einziger Tag und eine
+          gehobene, klar gebaute Sprache. Alles läuft auf ein Ende zu, und nichts Nebensächliches lenkt ab. So wird der Druck auf
+          die Familie von Akt zu Akt größer.
+
+          **Merke:** Fünf Akte allein machen noch kein geschlossenes Drama. Prüfe auch Handlung, Orte, Zeit und Sprache.
   - type: section
     id: uebung
     title: Übung
@@ -165,15 +161,15 @@ blocks:
         id: katastrophe-wozu
         text: Das Stück endet damit, dass Emilia durch die Hand ihres Vaters stirbt. Welche Funktion hat dieses Ende?
         options:
-          - text: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
-            correct: true
-            info: "Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an."
           - text: "Es zeigt, dass der Prinz am Ende bekommt, was er wollte, und dafür sogar gelobt wird."
             correct: false
             info: "Der Prinz verliert Emilia. Das Stück stellt ihn bloß."
           - text: "Es zeigt, dass Emilia und ihr Vater sich nie verstanden haben."
             correct: false
             info: "Vater und Tochter sind sich am Ende einig. Gerade das macht es so schlimm."
+          - text: Es zeigt, dass die Familie sich gegen den Fürsten nicht anders zu schützen weiß.
+            correct: true
+            info: "Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an."
           - text: "Es zeigt, dass Väter über ihre Töchter entscheiden sollen."
             correct: false
             info: "Das Ende wird als Unglück gezeigt, nicht als Vorbild."
@@ -181,18 +177,21 @@ blocks:
       - type: open-task
         id: konflikt-erklaeren
         task: |
-          Erkläre in drei bis fünf Sätzen, warum „Emilia Galotti“ ein geschlossenes Drama ist, und was der Konflikt
-          zwischen Hof und Familie bedeutet.
+          Die Theater-AG führt „Emilia Galotti“ auf und hat diesen Entwurf für das Programmheft. Darin stimmt einiges nicht.
+          Schreib den Text für das Publikum neu, in vier bis fünf Sätzen. Die Tat am Ende beschreibst du nicht.
+        material:
+          - type: text
+            text: |
+              **Entwurf:** „‚Emilia Galotti‘ ist eine Liebesgeschichte mit guter Aussicht. Der Höhepunkt ist, als Odoardo Emilia ins
+              Kloster bringen will. Ein geschlossenes Drama ist es, weil es fünf Akte hat.“
         points:
-          - { text: Du nennst zwei Merkmale des geschlossenen Dramas., source: /drama/emilia-galotti/#regel }
-          - {
-              text: "Du beschreibst den Konflikt zwischen Macht des Hofes und Tugend.",
-              source: /drama/emilia-galotti/#einstieg,
-            }
-          - { text: "Du belegst ein Merkmal mit einer Stelle aus der Handlung.", source: /drama/emilia-galotti/#regel }
-          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+          - text: "Es ist keine Liebesgeschichte mit guter Aussicht: Der Konflikt ist die Willkür des Prinzen gegen die Selbstbestimmung und Tugend einer Familie."
+            source: /drama/emilia-galotti/#einstieg
+          - text: "Höhepunkt ist der Überfall auf den Brautzug, bei dem Appiani stirbt. Die Idee mit dem Kloster ist das retardierende Moment."
+            source: /drama/fuenf-akte/#regel
+          - text: "Fünf Akte genügen nicht. Ich nenne auch die eine Handlung, die wenigen Orte oder den einen Tag."
+            source: /drama/emilia-galotti/#regel
         solution: |
-          „Emilia Galotti“ ist ein geschlossenes Drama, weil eine einheitliche Handlung in fünf Aufzügen an wenigen
-          Orten und an einem Tag abläuft. Der Konflikt: Der Prinz setzt seine Wünsche mit Gewalt durch, und die
-          Familie kann sich nur auf ihre Tugend berufen. So zeigt das Stück, wie schutzlos Menschen gegenüber
-          unbeschränkter Macht sind.
+          In „Emilia Galotti“ will ein Prinz mit seiner Macht über eine Frau bestimmen, die einen anderen heiraten soll. Ihre
+          Familie kann sich nur auf ihre Tugend berufen. Der Höhepunkt ist der Überfall auf den Brautzug: Appiani stirbt, und nichts ist mehr wie geplant. Als Odoardo Emilia ins Kloster bringen will, hofft man noch einmal (retardierendes Moment). Das Stück ist geschlossen gebaut:
+          Eine Handlung läuft an einem Tag und an wenigen Orten in fünf Akten auf ihr Ende zu.

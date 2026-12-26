@@ -6,41 +6,42 @@ scope: |
   Zur Beziehung sammelt man Beobachtungen: Redeanteil, Unterbrechungen, Themenwahl, Anrede. Auf der Deutungstreppe
   wird daraus eine belegte Aussage.
 blocks:
+  - type: text
+    text: |
+      Auf der letzten Seite hast du einzelnen Sätzen eine Absicht gegeben. Jetzt fragst du nach dem Ganzen: Wie stehen zwei
+      Menschen zueinander? Das hilft auch, wenn dir bei einem Gespräch etwas komisch vorkommt und du sagen willst, was.
   - type: section
     id: einstieg
-    title: Wer führt das Gespräch?
+    title: "Wer führt das Gespräch?"
     blocks:
       - type: single-choice
         id: fuehren
         text: "In einem Gespräch wählt nur eine Person das Thema, die andere antwortet. Was zeigt das?"
         options:
-          - text: Die erste Person lenkt das Gespräch, zumindest am Anfang.
-            correct: true
-            info: "Wer das Thema setzt, führt."
           - text: "Beide sind gleich beteiligt, weil auch Antworten zum Gespräch gehören."
             correct: false
             info: "Nur eine Person bestimmt, worüber man redet."
+          - text: "Die erste Person lenkt das Gespräch, zumindest am Anfang."
+            correct: true
+            info: "Wer das Thema setzt, führt."
           - text: "Die zweite Person ist stärker, weil sie nichts von sich preisgibt."
             correct: false
             info: "Das lässt sich aus dem Thema allein nicht ablesen."
-        explanation: Wer das Thema bestimmt, ist ein erster Hinweis auf das Kräfteverhältnis.
+        explanation: "Wer das Thema bestimmt, ist ein erster Hinweis auf das Kräfteverhältnis."
   - type: section
     id: regel
-    title: Die vier Fragen
+    title: "Vom Gespräch zur Beziehung"
     blocks:
       - type: text
         text: |
-          Ich kann die Beziehung zweier Figuren an ihrem Gespräch belegen.
+          Dass eine Person das Thema setzt, ist eine Spur zur Beziehung. Von solchen Spuren gibt es vier, die du fast immer
+          findest: Wer redet mehr? Wer unterbricht? Wer bestimmt das Thema? Siezen sie sich oder duzen sie sich? Unterbrochen
+          ist jemand, wenn sein Satz mit einem Gedankenstrich endet und sofort die andere Person weiterspricht.
 
-          Frag: **Wer redet mehr? Wer unterbricht? Wer bestimmt das Thema? Siezen oder duzen sie sich?**
+          Eine einzelne Spur beweist noch wenig. Deshalb steigst du wieder die Deutungstreppe hinauf: Aus der Beobachtung wird
+          mit einem Zitat ein Beleg, daraus eine Deutung und am Ende eine Hypothese über die Beziehung.
 
-          Dann steig die Treppe hoch: Beobachtung, Beleg, Deutung, Hypothese.
-      - type: example
-        title: Unterbrechen erkennen
-        blocks:
-          - type: text
-            text: |
-              Endet ein Satz mit einem Gedankenstrich und spricht sofort jemand anderes weiter, wurde er **unterbrochen**.
+          **Merke:** Eine Beziehung behauptest du erst, wenn du zwei Stellen dafür zeigen kannst.
   - type: section
     id: uebung
     title: Übung
@@ -66,9 +67,6 @@ blocks:
         id: redeanteil
         text: "Am Anfang (bis Zeile 6) redet Marinelli lang, Appiani kurz. Was zeigt das am ehesten?"
         options:
-          - text: "Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache."
-            correct: true
-            info: "„Ohne weitere Vorrede“ bestätigt es."
           - text: "Appiani ist eingeschüchtert und traut sich nicht, viel zu sagen."
             correct: false
             info: "Seine Sätze sind knapp, aber bestimmt: „wenn ich bitten darf“."
@@ -78,6 +76,9 @@ blocks:
           - text: "Appiani interessiert sich nicht für den Prinzen."
             correct: false
             info: "Er fragt sofort, was zu seinem Befehle sei."
+          - text: "Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache."
+            correct: true
+            info: "„Ohne weitere Vorrede“ bestätigt es."
         explanation: "Der Redeanteil allein sagt wenig. Erst mit dem Ton wird er ein Beleg."
       - type: single-choice
         id: themenwechsel
@@ -249,20 +250,29 @@ blocks:
       - type: open-task
         id: beziehung-beschreiben
         task: |
-          Beschreibe in vier bis sechs Sätzen die Beziehung von Marinelli und Appiani in dieser Szene. Nutze zwei
-          Beobachtungen (Redeanteil, Unterbrechen, Thema, Anrede) und zitiere dazu.
+          Deine Freundin Klara zeigt dir diesen Chatverlauf vom Planen eures Referats und fragt: „Ist das fair, oder bilde ich
+          mir das ein?“ Antworte ihr in vier bis sechs Sätzen: Wie stehen die beiden in diesem Gespräch zueinander, und was
+          will Felix mit seinen Sätzen? Belege mit Zitaten.
+        material:
+          - type: text
+            text: |
+              **Klara:** Ich habe die Folien fertig, du musst nur noch drüberschauen.\
+              **Felix:** Super. Dann mache ich den Anfang, du den Rest.\
+              **Klara:** Den Rest? Ich wollte eigentlich –\
+              **Felix:** Du kannst das doch am besten! Niemand erklärt so gut wie du.\
+              **Klara:** Na gut. Aber den Schluss übernimmst du.\
+              **Felix:** Klar. Oder wir sehen mal. Ach, und schickst du mir deine Notizen?
         points:
-          - { text: "Du nennst zwei Beobachtungen zum Gespräch.", source: /dialog/beziehung/#regel }
-          - { text: "Jede Beobachtung hat ein wörtliches Zitat.", source: /dialog/beziehung/#regel }
-          - { text: "Du sagst, was die Beobachtungen über die Beziehung zeigen.", source: /dialog/beziehung/#regel }
-          - {
-              text: "Du beschreibst, was sich im Lauf des Gesprächs ändert.",
-              source: /dialog/verlauf-und-absicht/#regel,
-            }
-          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+          - text: "Felix bestimmt die Aufteilung: „Dann mache ich den Anfang, du den Rest.“"
+            source: /dialog/beziehung/#regel
+          - text: "Er fällt Klara ins Wort: Ihr Satz „Ich wollte eigentlich –“ bleibt unfertig."
+            source: /dialog/beziehung/#regel
+          - text: "„Niemand erklärt so gut wie du“ soll Klara dazu bringen, ja zu sagen."
+            source: /dialog/verlauf-und-absicht/#regel
+          - text: "Am Ende stellt Klara eine Bedingung, und Felix weicht aus: „Oder wir sehen mal.“"
+            source: /dialog/verlauf-und-absicht/#regel
         solution: |
-          Am Anfang führt **Marinelli** das Gespräch: Er bringt den Auftrag und redet in langen, geschmückten Sätzen
-          („Ich bin stolz, der Ueberbringer einer so vorzüglichen Gnade zu seyn“). Appiani antwortet knapp und
-          misstrauisch („Ohne weitere Vorrede“). Als Marinelli auf den Befehl des Prinzen verweist, **unterbricht**
-          Appiani ihn und verteidigt seine Freiheit. Am Ende nennt er ihn „Affe“, und die Höflichkeit bricht. Die
-          Beziehung ist ein Machtkampf unter höflichen Formen.
+          Du bildest dir das nicht ganz ein. Felix bestimmt, wer was macht („Dann mache ich den Anfang, du den Rest“), und lässt
+          dich nicht ausreden: Dein „Ich wollte eigentlich –“ bleibt stehen. Sein Lob „Niemand erklärt so gut wie du“ soll dich
+          überreden. Als du für den Schluss eine Bedingung stellst, weicht er aus: „Oder wir sehen mal.“ Im Gespräch führt er,
+          und du gibst nach. Ob er das sonst auch tut, zeigt dieser eine Verlauf nicht.

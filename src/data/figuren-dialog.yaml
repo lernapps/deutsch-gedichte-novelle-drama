@@ -37,7 +37,7 @@
           "id": "m-duell",
           "text": "„Tod und Verdammniß! – Graf, ich fodere Genugthuung.“",
           "passend": ["drohen"],
-          "falsch": ["überzeugen", "warnen", "sich verteidigen"],
+          "falsch": ["überzeugen", "warnen", "einlenken"],
           "grund": "Frag dich: Was folgt, wenn jemand „Genugthuung“ verlangt?",
         },
       ],
@@ -58,8 +58,8 @@
         {
           "id": "a-verbitten",
           "text": "„So thut es mir leid, daß ich die Ehre … verbitten muß.“",
-          "passend": ["ablehnen", "höflich ablehnen"],
-          "falsch": ["ausweichen", "Zeit gewinnen", "sich unterwerfen"],
+          "passend": ["höflich ablehnen"],
+          "falsch": ["schroff ablehnen", "Zeit gewinnen", "sich unterwerfen"],
           "grund": "Frag dich: Was tut jemand mit einer Ehre, die er „verbitten“ muss?",
         },
         {

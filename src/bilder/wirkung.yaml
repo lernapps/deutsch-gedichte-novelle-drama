@@ -6,9 +6,13 @@ scope: |
   Eine Figur hat keine feste Wirkung. Man erklärt sie mit dem, was der Satz sagt: Figur benennen, zeigen, woran man
   sie erkennt, sagen, was sie an dieser Stelle hervorhebt.
 blocks:
+  - type: text
+    text: |
+      Du erkennst jetzt fünf Figuren. Prüfst du die Rede von jemandem, hilft der Name allein nicht: Wichtig ist, was
+      die Figur beim Hören bewirkt.
   - type: section
     id: einstieg
-    title: Zwei Sätze, zwei Wirkungen
+    title: "Welcher Satz lässt warten?"
     blocks:
       - type: single-choice
         id: warten
@@ -16,39 +20,29 @@ blocks:
         options:
           - text: "Ich warte schon seit drei Stunden auf dich."
             correct: false
-            info: "Die Zahl sagt, wie lang es ist. Sie lässt dich die Länge aber kaum spüren."
-          - text: Ich warte und warte und warte.
+            info: "Die Zahl sagt, wie lang es ist. Spüren lässt sie die Länge kaum."
+          - text: "Ich warte und warte und warte."
             correct: true
             info: "Die Wiederholung dehnt den Satz. Du spürst das Warten beim Lesen."
-          - text: Ich warte.
+          - text: "Ich warte."
             correct: false
             info: "Kurz und knapp: Hier klingt das Warten nicht lang."
-        explanation: Die Form eines Satzes kann selbst etwas spüren lassen.
+        explanation: "Die Form eines Satzes kann selbst etwas spüren lassen."
   - type: section
     id: regel
-    title: Wirkung erklären
+    title: "Von der Figur zur Wirkung"
     blocks:
       - type: text
         text: |
-          Ich kann erklären, was eine rhetorische Figur in einem Text bewirkt.
+          Der lange Satz mit „warte“ sagt nicht mehr als der kurze, er lässt das Warten aber erleben. So wirkt eine Figur: Ihr
+          Bau verstärkt, was der Satz sagt. Eine feste Wirkung hat sie nicht. 
 
-          Eine Figur hat keine feste Wirkung. Sie wirkt zusammen mit dem, was der Satz sagt.
-      - type: example
-        title: In drei Schritten
-        blocks:
-          - type: text
-            text: |
-              Satz: „Der Regen kommt, der Regen bleibt.“
+          Deshalb erklärst du sie in drei Schritten. Bei „Der Regen kommt, der Regen bleibt“ nennst du die Figur (Anapher),
+          zeigst, woran du sie erkennst („Der Regen“ steht zweimal am Anfang), und sagst, was sie an dieser Stelle hervorhebt:
+          Der Regen drängt sich auf wie die Wiederholung, er ist immer da. „Spannend“ passt zu jedem Satz und
+          sagt deshalb nichts.
 
-              1. **Figur:** Anapher.
-              2. **Woran:** „Der Regen“ steht zweimal am Anfang.
-              3. **Wirkung:** Der Regen drängt sich auf wie die Wiederholung: Er ist immer da.
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Das macht den Text spannend“ passt immer und sagt nichts. Nenne, **was** hervorgehoben wird.
+          **Merke:** Die Wirkung einer Figur erklärst du immer mit dem, was der Satz sagt.
   - type: section
     id: uebung
     title: Übung
@@ -100,15 +94,15 @@ blocks:
         id: ohne-gruss
         text: "„Er ging ohne Gruß, ohne Jacke, ohne Blick zurück.“ Was bewirkt die Anapher?"
         options:
-          - text: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
-            correct: true
-            info: "Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt."
           - text: "Sie zeigt, dass er sich alles genau überlegt hat und bald zurückkommt."
             correct: false
             info: "Davon steht nichts im Satz."
           - text: Sie zeigt, dass der Abschied gründlich vorbereitet war.
             correct: false
             info: "Wer alles vorbereitet, lässt nicht Gruß, Jacke und Blick weg."
+          - text: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
+            correct: true
+            info: "Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt."
           - text: Sie steigert die drei Teile von wenig zu viel.
             correct: false
             info: "Die Wiederholung von „ohne“ ist die Anapher. Ob es stärker wird, ist eine andere Figur."
@@ -117,12 +111,12 @@ blocks:
         id: gestern-heute
         text: "„Gestern noch reich, heute bettelarm.“ Was bewirkt die Antithese?"
         options:
-          - text: "Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr."
-            correct: false
-            info: "Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber."
           - text: Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist.
             correct: true
             info: "gestern – heute, reich – bettelarm: Der Sprung ist groß und geschieht an einem Tag."
+          - text: "Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr."
+            correct: false
+            info: "Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber."
           - text: Sie macht die Aussage unsicher.
             correct: false
             info: "Der Satz ist sehr bestimmt."
@@ -137,26 +131,26 @@ blocks:
           - text: "Er will wirklich wissen, mit wem Marinelli gerade scherzt."
             correct: false
             info: "Er erwartet keine Auskunft."
-          - text: "Er sagt spöttisch: Mit dir würde ich niemals scherzen."
-            correct: true
-            info: "Die Antwort ist klar „Nein“. So weist er Marinelli ab."
           - text: "Er bittet Marinelli freundlich, noch einen Witz zu erzählen."
             correct: false
             info: "Der Ton ist scharf, von Witzen keine Rede."
           - text: "Er zeigt, dass er Marinellis Worte nicht verstanden hat."
             correct: false
             info: "Er hat verstanden und weist es zurück."
+          - text: "Er sagt spöttisch: Mit dir würde ich niemals scherzen."
+            correct: true
+            info: "Die Antwort ist klar „Nein“. So weist er Marinelli ab."
         explanation: "Die Frage sagt in Wahrheit: Mit Ihnen scherze ich nicht."
       - type: single-choice
         id: klimax-wirkung
         text: "„Erst rief er, dann schrie er, schließlich brüllte er.“ Was bewirkt die Klimax?"
         options:
-          - text: "Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst."
-            correct: true
-            info: "Jedes Wort ist lauter als das davor."
           - text: "Sie betont die Gegensätze zwischen seinen drei Stimmungen."
             correct: false
             info: "Die Wörter sind keine Gegensätze."
+          - text: "Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst."
+            correct: true
+            info: "Jedes Wort ist lauter als das davor."
           - text: "Sie macht den Satz ruhig, weil alles der Reihe nach geschieht."
             correct: false
             info: "Es wird immer heftiger."
@@ -168,12 +162,12 @@ blocks:
         id: alliteration-wirkung
         text: "„Wilde Wellen wiegen weiße Wracks.“ Was kann die Alliteration hier bewirken?"
         options:
-          - text: "Die vielen W binden die Wörter zusammen und lassen den Satz wogen."
-            correct: true
-            info: "Ein weicher Anlaut wie Welle auf Welle."
           - text: "Die vielen W zeigen, dass der Sturm gleich vorbei ist."
             correct: false
             info: "Davon steht nichts da."
+          - text: "Die vielen W binden die Wörter zusammen und lassen den Satz wogen."
+            correct: true
+            info: "Ein weicher Anlaut wie Welle auf Welle."
           - text: "Die vielen W stellen zwei Dinge als Gegensatz gegenüber."
             correct: false
             info: "Gegensätze gibt es hier nicht."
@@ -193,13 +187,23 @@ blocks:
       - type: open-task
         id: wirkung-erklaeren
         task: |
-          Erkläre in drei Schritten (Figur, woran du sie erkennst, Wirkung) diesen Satz: „Kein Licht, kein Laut, kein
-          Mensch, nur ich.“
+          Dein Freund Timo will die Schulleitung um einen Raum zum Essen bitten. Er fragt: „Reicht mein Entwurf?“
+          Antworte ihm: Was bewirken die ersten drei Sätze? Wie machst du den letzten stärker?
+        material:
+          - type: text
+            text: |
+              „Wir haben keinen Tisch, keinen Stuhl, keinen Platz. Draußen Regen, drinnen Gedränge. Sollen wir etwa im
+              Treppenhaus essen? Ein Raum wäre einfach super.“
         points:
-          - { text: "Du nennst die Figur.", source: /bilder/wirkung/#regel }
-          - { text: "Du zeigst am Wortlaut, woran du sie erkennst.", source: /bilder/wirkung/#regel }
-          - { text: "Die Wirkung passt zum Inhalt des Satzes.", source: /bilder/wirkung/#regel }
-          - { text: "Ganze Sätze mit einer Begründung (weil …).", kind: form }
+          - text: "„keinen … keinen … keinen“ zählt Stück für Stück auf, was fehlt, und macht den Mangel groß."
+            source: /bilder/wirkung/#regel
+          - text: "„Draußen Regen, drinnen Gedränge“: Beide Orte sind schlecht, es bleibt kein Ausweg."
+            source: /bilder/wirkung/#regel
+          - text: "Auf „Sollen wir etwa im Treppenhaus essen?“ kann niemand ernsthaft Ja sagen. Die Frage drängt zur Zustimmung."
+            source: /bilder/figuren/#regel
+          - text: "„super“ sagt nicht, wozu der Raum gut ist. Mein neuer Satz nennt es."
+            source: /bilder/wirkung/#regel
         solution: |
-          Es ist eine **Anapher**, weil „kein“ dreimal am Anfang steht. Die Wiederholung nimmt Schritt für Schritt alles
-          weg, Licht, Laut und Mensch. Dadurch wirkt das „nur ich“ am Ende umso einsamer.
+          „keinen, keinen, keinen“ (Anapher) lässt spüren, wie viel fehlt. „Draußen Regen, drinnen Gedränge“
+          (Antithese) zeigt, dass es nirgends geht. Die rhetorische Frage zwingt fast zum Nein. Der letzte Satz ist
+          leer. Besser: „Ein Raum zum Essen, ein Raum zum Reden, ein Raum für alle.“

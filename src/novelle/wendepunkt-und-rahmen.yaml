@@ -6,50 +6,43 @@ scope: |
   Am Wendepunkt kippt die Lage. Bei einer Rahmenerzählung steht eine äußere Erzählung um eine innere, die
   Binnenhandlung.
 blocks:
+  - type: text
+    text: |
+      Du weißt, dass eine Novelle einen Wendepunkt und oft einen Rahmen hat. Findest du beide, kannst du in wenigen Sätzen
+      sagen, wie eine lange Geschichte gebaut ist, wenn jemand dich danach fragt, ohne alles nachzuerzählen.
   - type: section
     id: einstieg
-    title: Wo kippt es?
+    title: "Wo kippt es?"
     blocks:
       - type: single-choice
         id: kippen
         text: "Ein Junge gibt sich als Sportprofi aus. Alle glauben ihm. Dann steht sein alter Trainer vor ihm und sagt seinen Namen. Wo kippt die Lage?"
         options:
-          - text: Als der Junge zum ersten Mal erzählt, er sei Profi.
+          - text: "Als der Junge zum ersten Mal erzählt, er sei Profi."
             correct: false
             info: "Da beginnt die Lüge. Die Lage wird erst spannend."
-          - text: Als der Trainer seinen Namen sagt.
-            correct: true
-            info: "Jetzt ist alles anders, die Lüge ist offen."
-          - text: Als die anderen ihm glauben.
+          - text: "Als die anderen ihm zum ersten Mal glauben."
             correct: false
             info: "Sie glauben ihm noch, nichts kippt."
-        explanation: Am Wendepunkt ändert sich die Richtung der Handlung auf einen Schlag.
+          - text: "Als der Trainer seinen Namen sagt."
+            correct: true
+            info: "Jetzt ist alles anders, die Lüge ist offen."
+        explanation: "Am Wendepunkt ändert sich die Richtung der Handlung auf einen Schlag."
   - type: section
     id: regel
-    title: Wendepunkt und Rahmen
+    title: "Kippen und rahmen"
     blocks:
       - type: text
         text: |
-          Ich kann den Wendepunkt einer Novelle finden und Rahmen und Binnenhandlung unterscheiden.
+          Vor dem Trainer konnte die Lüge weitergehen, danach nicht mehr. So ein Punkt ist der **Wendepunkt**. Vorher steigt die
+          Spannung, danach läuft die Handlung auf das Ende zu. Er ist nicht einfach die spannendste Stelle: Entscheidend ist,
+          dass danach etwas anderes gilt als vorher.
 
-          Der **Wendepunkt** kippt die Lage. Vorher steigt die Spannung, danach läuft die Handlung auf das Ende zu.
+          Manche Novellen haben noch eine zweite Schicht. Jemand erzählt, wie er an eine Geschichte kam. Das ist der **Rahmen**.
+          Die Geschichte, um die es eigentlich geht, mit anderen Figuren und oft in einer anderen Zeit, heißt
+          **Binnenhandlung**. Du erkennst den Wechsel daran, dass ein neuer Erzähler oder eine neue Zeit beginnt.
 
-          Beim **Rahmen** erzählt jemand, wie er an eine Geschichte kam. Die Geschichte selbst ist die **Binnenhandlung**.
-      - type: example
-        title: So gehst du vor
-        blocks:
-          - type: text
-            text: |
-              1. Wer erzählt, und wann spielt sein Erzählen?
-              2. Beginnt danach eine **zweite** Geschichte mit anderen Figuren und einer anderen Zeit? Dann hast du einen
-              Rahmen.
-              3. In der Geschichte: Wo ändert sich die Richtung?
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              Die spannendste Stelle mit dem Wendepunkt verwechseln. Frag: Ändert sich hier, wie es weitergeht?
+          **Merke:** Frag bei jeder Stelle: Ändert sich hier, wie es weitergehen kann?
   - type: section
     id: uebung
     title: Übung
@@ -120,37 +113,8 @@ blocks:
               },
             ]
       - type: text
-        text: Jetzt Theodor Storms „Der Schimmelreiter“. Er hat einen Rahmen. Sortiere zuerst Zitate, dann baue beide Treppen.
-      - type: vue-component
-        id: rahmen-oder-binnen
-        component: Sortieren
-        props:
-          runden: { data: sortieren-rahmen }
-          anzahl: 6
-          texte:
-            karte: Rahmen oder Binnenhandlung?
-            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
-            unbeantwortet: Ordne jeden Satz zu.
-            grenzfall: Gut gelöst. Dieser Satz war knifflig
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                sonne: binnen
-                ritt: rahmen
-                schulm: rahmen
-                deich: binnen
-                augen: rahmen
-                ruft: binnen
-          rejected:
-            - seed: 1
-              answer:
-                sonne: rahmen
-                ritt: rahmen
-                schulm: rahmen
-                deich: binnen
-                augen: rahmen
-                ruft: binnen
+        text: |
+          Jetzt Theodor Storms „Der Schimmelreiter“. Er hat zwei Rahmen: Jemand erinnert sich an ein Heft. Darin erzählt ein Reisender von seinem Ritt und einem Wirtshaus. Erst dort erzählt der Schulmeister die Binnenhandlung von Hauke Haien und seiner Frau Elke. Baue zuerst beide Treppen, dann sortiere die Zitate.
       - type: vue-component
         id: treppe-rahmen
         component: Handlungstreppe
@@ -194,6 +158,36 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "folge": ["b1", "b2", "b3", "b4"] } }]
           rejected: [{ seed: 1, answer: { "folge": ["b2", "b1", "b3", "b4"] } }]
+      - type: vue-component
+        id: rahmen-oder-binnen
+        component: Sortieren
+        props:
+          runden: { data: sortieren-rahmen }
+          anzahl: 6
+          texte:
+            karte: Rahmen oder Binnenhandlung?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Dieser Satz war knifflig
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                sonne: binnen
+                ritt: rahmen
+                schulm: rahmen
+                deich: binnen
+                augen: rahmen
+                ruft: binnen
+          rejected:
+            - seed: 1
+              answer:
+                sonne: rahmen
+                ritt: rahmen
+                schulm: rahmen
+                deich: binnen
+                augen: rahmen
+                ruft: binnen
       - type: single-choice
         id: wende-keller
         text: Warum ist die Schlittenfahrt der Wendepunkt in „Kleider machen Leute“?
@@ -204,10 +198,10 @@ blocks:
           - text: Weil sich erst dort zeigt, dass eine Verlobung der beiden überhaupt möglich wäre.
             correct: false
             info: "Verlobt sind sie schon vorher."
-          - text: Weil die Verkleidung aufgedeckt wird und von da an alles anders läuft.
-            correct: true
-            info: "Vorher trägt die Verwechslung, danach muss er sich als Schneider behaupten."
           - text: "Weil dort die Geschichte zu ihrem Ende kommt."
             correct: false
             info: "Danach geht die Handlung noch weiter."
+          - text: Weil die Verwechslung auffliegt und von da an alles anders läuft.
+            correct: true
+            info: "Vorher trägt die Verwechslung, danach muss er sich als Schneider behaupten."
         explanation: Am Wendepunkt kippt, was vorher galt.

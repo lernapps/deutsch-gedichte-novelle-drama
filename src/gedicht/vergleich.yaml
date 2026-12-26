@@ -6,48 +6,48 @@ scope: |
   Gedichte zum selben Motiv vergleicht man: gleiches Motiv, Unterschiede in Haltung und Form, immer mit Belegen aus
   beiden. Ein Vergleichssatz nennt beide Gedichte und das, worin sie sich gleichen oder unterscheiden.
 blocks:
+  - type: text
+    text: |
+      Bisher hast du ein Gedicht gedeutet. Oft gibt es zum selben Thema mehrere, so wie es viele Songs über Zuhause gibt.
+      Erst im Vergleich merkst du, wie verschieden man über dasselbe sprechen kann.
   - type: section
     id: einstieg
-    title: Stadt ist nicht gleich Stadt
-    blocks:
-      - type: single-choice
-        id: zwei-staedte
-        text: "Ein Gedicht heißt „Die Stadt“, das andere „Städter“. Was kannst du vor dem Lesen nur vermuten?"
-        options:
-          - text: "Beide beschreiben eine Stadt auf die gleiche Weise."
-            correct: false
-            info: "Das Motiv kann gleich sein, die Haltung verschieden."
-          - text: Eines schaut auf den Ort, das andere auf die Menschen darin.
-            correct: true
-            info: "„Die Stadt“ nennt den Ort, „Städter“ die Menschen. Das prüfst du jetzt am Text."
-          - text: "Beide Gedichte loben das bunte Leben, das man nur in der Großstadt führen kann."
-            correct: false
-            info: "Darüber sagen die Titel nichts."
-        explanation: Titel geben eine Vermutung, der Text entscheidet.
-  - type: section
-    id: regel
-    title: So vergleichst du
+    title: "Zwei Anfänge"
     blocks:
       - type: text
         text: |
-          Ich kann zwei Gedichte zum selben Motiv vergleichen.
+          So beginnt Theodor Storms „Die Stadt“: „Am grauen Strand, am grauen Meer / Und seitab liegt die Stadt“. So beginnt
+          Alfred Wolfensteins „Städter“: „Dicht wie Löcher eines Siebes stehn / Fenster beieinander“.
+      - type: single-choice
+        id: zwei-staedte
+        text: "Worauf schauen die beiden Anfänge zuerst?"
+        options:
+          - text: "Der eine auf die Menschen, der andere auf das Wetter"
+            correct: false
+            info: "Von Menschen und Wetter steht in diesen Versen noch nichts."
+          - text: "Beide auf den Nebel, der über der Stadt liegt"
+            correct: false
+            info: "Nebel kommt erst später bei Storm vor, bei Wolfenstein gar nicht."
+          - text: "Der eine auf die Lage am Meer, der andere auf die Häuser"
+            correct: true
+            info: "Storm schaut von außen auf Strand und Meer, Wolfenstein dicht auf die Fenster."
+        explanation: "Dasselbe Thema, ein anderer Blick: Genau solche Unterschiede suchst du."
+  - type: section
+    id: regel
+    title: "So vergleichst du"
+    blocks:
+      - type: text
+        text: |
+          Die beiden Anfänge zeigen dieselbe Sache auf verschiedene Art. Damit aus solchen Eindrücken ein Vergleich wird, baust
+          du zuerst für jedes Gedicht eine eigene Treppe. Danach stellst du die Hypothesen nebeneinander und fragst Punkt für
+          Punkt: Was ist gleich, was anders, bei der Haltung des lyrischen Ichs, bei den Bildern und bei der Form? Ein guter
+          Vergleichssatz nennt beide Gedichte und den Punkt, etwa: „Während das erste Gedicht den Wald als Ort der Ruhe zeigt
+          (V. 2), wird er im zweiten zum Ort der Angst (V. 5).“
 
-          1. Für **jedes** Gedicht eine Treppe: Beobachtung, Beleg, Deutung, Hypothese.
-          2. Dann nebeneinander: Was ist **gemeinsam**? Was ist **verschieden**? Haltung des lyrischen Ichs, Bilder, Form.
-          3. Ein **Vergleichssatz** nennt beide und das, worin sie sich unterscheiden.
-      - type: example
-        title: Ein Vergleichssatz
-        blocks:
-          - type: text
-            text: |
-              „Während das erste Gedicht den Wald als Ort der Ruhe zeigt (V. 2), wird er im zweiten zum Ort der Angst (V.
-              5).“
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              Zwei Nacherzählungen nebeneinander. Vergleiche Punkt für Punkt, sonst steht kein Vergleich da.
+          Zwei Nacherzählungen hintereinander sind noch kein Vergleich. Und wenn zwei Gedichte sich beide reimen, sagen sie noch
+          lange nicht dasselbe.
+
+          **Merke:** Vergleiche Punkt für Punkt und belege jeden Punkt aus beiden Gedichten.
   - type: section
     id: uebung
     title: Übung
@@ -250,19 +250,25 @@ blocks:
       - type: open-task
         id: vergleichssatz
         task: |
-          Schreib einen Vergleich in drei bis fünf Sätzen: Wie zeigen Storm und Wolfenstein die Stadt? Nenne eine
-          Gemeinsamkeit und einen Unterschied und belege beides mit Versangaben.
+          Für eine Ausstellung im Schulflur hängt neben den beiden Gedichten eine Erklärtafel. Jemand aus deinem Kurs hat sie
+          entworfen. Schreib die Tafel für die Besucher neu, in vier bis sechs Sätzen, und berichtige, was nicht stimmt. Beide Gedichte kannst du oben aufklappen.
+        material:
+          - type: text
+            text: |
+              **Entwurf der Tafel:** „Beide Dichter mögen die Stadt nicht. Storm schreibt über Nebel, Wolfenstein über Häuser. Beide
+              Gedichte reimen sich, also sagen sie dasselbe.“
         points:
-          - { text: Du nennst beide Gedichte und beide Dichter., source: /gedicht/vergleich/#regel }
-          - {
-              text: "Du nennst eine Gemeinsamkeit und einen Unterschied, Punkt für Punkt.",
-              source: /gedicht/vergleich/#regel,
-            }
-          - { text: "Jede Aussage hat eine Versangabe aus dem richtigen Gedicht.", source: /gedicht/treppe/#regel }
-          - { text: "Du sagst auch, was die Form oder ein Bild bewirkt.", source: /gedicht/treppe/#regel }
+          - text: "Storm mag seine Stadt doch: „Doch hängt mein ganzes Herz an dir“ („Die Stadt“, V. 11). Der erste Satz ist falsch."
+            source: /gedicht/vergleich/#regel
+          - text: "Ich nenne eine Gemeinsamkeit mit je einem Beleg, etwa das Bedrückende: „Der Nebel drückt die Dächer schwer“ (V. 3) und Straßen „wie Gewürgte“ („Städter“, V. 4)."
+            source: /gedicht/vergleich/#regel
+          - text: "Ich nenne einen Unterschied in der Haltung: Storms Ich spricht die Stadt liebevoll mit „du“ an, bei Wolfenstein fühlt jeder „alleine“ (V. 14)."
+            source: /gedicht/vergleich/#regel
+          - text: "Ich habe nicht aus dem Reim geschlossen, dass beide dasselbe sagen."
+            source: /gedicht/vergleich/#regel
         solution: |
-          Beide Gedichte haben das Motiv Stadt und schildern eine bedrückende Seite: Bei Storm drückt „der Nebel“ die
-          „Dächer schwer“ (V. 3), bei Wolfenstein sehen die Straßen „wie Gewürgte“ aus (V. 4). Der Unterschied liegt in
-          der Haltung: Storms lyrisches Ich sagt „Doch hängt mein ganzes Herz an dir“ (V. 11), bei Wolfenstein fühlt sich
-          jeder „alleine“ (V. 14). Die wiederholte Anrede „auf dir, auf dir“ (V. 14) klingt warm, die Vergleiche bei
-          Wolfenstein dagegen kalt und bedrängend.
+          Theodor Storm und Alfred Wolfenstein zeigen beide eine Stadt, die bedrückt: Bei Storm drückt der Nebel die Dächer
+          (V. 3), bei Wolfenstein sehen die Straßen „wie Gewürgte“ aus (V. 4). Trotzdem sind sie sich nicht einig. Storms
+          lyrisches Ich liebt seine graue Stadt: „Doch hängt mein ganzes Herz an dir“ (V. 11). Bei Wolfenstein wohnen alle eng
+          beieinander, und jeder fühlt sich „alleine“ (V. 14). Beide reimen, aber der eine klingt nach Zuneigung, der andere
+          nach Not.
