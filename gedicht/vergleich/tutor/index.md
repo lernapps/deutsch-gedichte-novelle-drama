@@ -43,26 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Storms „Die Stadt“ und Wolfensteins „Städter“ vergleichen.
 
-### Stadt ist nicht gleich Stadt
+Bisher hast du ein Gedicht gedeutet. Oft gibt es zum selben Thema mehrere, so wie es viele Songs über Zuhause gibt.
+Erst im Vergleich merkst du, wie verschieden man über dasselbe sprechen kann.
+
+### Zwei Anfänge
+
+So beginnt Theodor Storms „Die Stadt“: „Am grauen Strand, am grauen Meer / Und seitab liegt die Stadt“. So beginnt
+Alfred Wolfensteins „Städter“: „Dicht wie Löcher eines Siebes stehn / Fenster beieinander“.
 
 - Aufgabe `zwei-staedte` (unten)
 
 ### So vergleichst du
 
-Ich kann zwei Gedichte zum selben Motiv vergleichen.
+Die beiden Anfänge zeigen dieselbe Sache auf verschiedene Art. Damit aus solchen Eindrücken ein Vergleich wird, baust
+du zuerst für jedes Gedicht eine eigene Treppe. Danach stellst du die Hypothesen nebeneinander und fragst Punkt für
+Punkt: Was ist gleich, was anders, bei der Haltung des lyrischen Ichs, bei den Bildern und bei der Form? Ein guter
+Vergleichssatz nennt beide Gedichte und den Punkt, etwa: „Während das erste Gedicht den Wald als Ort der Ruhe zeigt
+(V. 2), wird er im zweiten zum Ort der Angst (V. 5).“
 
-1. Für **jedes** Gedicht eine Treppe: Beobachtung, Beleg, Deutung, Hypothese.
-2. Dann nebeneinander: Was ist **gemeinsam**? Was ist **verschieden**? Haltung des lyrischen Ichs, Bilder, Form.
-3. Ein **Vergleichssatz** nennt beide und das, worin sie sich unterscheiden.
+Zwei Nacherzählungen hintereinander sind noch kein Vergleich. Und wenn zwei Gedichte sich beide reimen, sagen sie noch
+lange nicht dasselbe.
 
-**Beispiel: Ein Vergleichssatz**
-
-„Während das erste Gedicht den Wald als Ort der Ruhe zeigt (V. 2), wird er im zweiten zum Ort der Angst (V.
-5).“
-
-**Merke: Der typische Fehler**
-
-Zwei Nacherzählungen nebeneinander. Vergleiche Punkt für Punkt, sonst steht kein Vergleich da.
+**Merke:** Vergleiche Punkt für Punkt und belege jeden Punkt aus beiden Gedichten.
 
 ### Übung
 
@@ -82,14 +84,14 @@ Baue eine Treppe zu „Die Stadt“ und eine zu „Städter“.
 
 ### Aufgabe zwei-staedte
 
-- Aufgabe: Ein Gedicht heißt „Die Stadt“, das andere „Städter“. Was kannst du vor dem Lesen nur vermuten?
+- Aufgabe: Worauf schauen die beiden Anfänge zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beide beschreiben eine Stadt auf die gleiche Weise. – Das Motiv kann gleich sein, die Haltung verschieden.
-  - ✓ Eines schaut auf den Ort, das andere auf die Menschen darin. – „Die Stadt“ nennt den Ort, „Städter“ die Menschen. Das prüfst du jetzt am Text.
-  - ✗ Beide Gedichte loben das bunte Leben, das man nur in der Großstadt führen kann. – Darüber sagen die Titel nichts.
-- Lösung: Eines schaut auf den Ort, das andere auf die Menschen darin.
-- Erklärung: Titel geben eine Vermutung, der Text entscheidet.
+  - ✗ Der eine auf die Menschen, der andere auf das Wetter – Von Menschen und Wetter steht in diesen Versen noch nichts.
+  - ✗ Beide auf den Nebel, der über der Stadt liegt – Nebel kommt erst später bei Storm vor, bei Wolfenstein gar nicht.
+  - ✓ Der eine auf die Lage am Meer, der andere auf die Häuser – Storm schaut von außen auf Strand und Meer, Wolfenstein dicht auf die Fenster.
+- Lösung: Der eine auf die Lage am Meer, der andere auf die Häuser
+- Erklärung: Dasselbe Thema, ein anderer Blick: Genau solche Unterschiede suchst du.
 - Link: [../?via=tutor#zwei-staedte](../?via=tutor#zwei-staedte)
 
 ### Aufgabe vergleiche-markieren
@@ -165,18 +167,19 @@ Baue eine Treppe zu „Die Stadt“ und eine zu „Städter“.
   - Nr. 7: Vergleiche Storms „Die Stadt“ mit Wolfensteins „Städter“. Was gilt für wen? nur Storm · beide · nur Wolfenstein - Ein ganzer Vers kehrt am Schluss noch einmal wieder. - Die Strophen sind gereimt. - Das lyrische Ich hängt an der Stadt. - Mehrere Vergleiche mit „wie“. - Es kommt Stille vor. - Am Ende fühlt sich jeder allein. → Lösung: - Ein ganzer Vers kehrt am Schluss noch einmal wieder. → nur Storm - Die Strophen sind gereimt. → beide - Das lyrische Ich hängt an der Stadt. → nur Storm - Mehrere Vergleiche mit „wie“. → nur Wolfenstein - Es kommt Stille vor. → beide - Am Ende fühlt sich jeder allein. → nur Wolfenstein
   - Nr. 8: Vergleiche Storms „Die Stadt“ mit Wolfensteins „Städter“. Was gilt für wen? nur Storm · beide · nur Wolfenstein - Mehrere Vergleiche mit „wie“. - Das lyrische Ich hängt an der Stadt. - Die Stadt liegt am Meer. - Das Motiv ist eine Stadt. - Die Strophen sind gereimt. - Am Ende fühlt sich jeder allein. → Lösung: - Mehrere Vergleiche mit „wie“. → nur Wolfenstein - Das lyrische Ich hängt an der Stadt. → nur Storm - Die Stadt liegt am Meer. → nur Storm - Das Motiv ist eine Stadt. → beide - Die Strophen sind gereimt. → beide - Am Ende fühlt sich jeder allein. → nur Wolfenstein
   - Nr. 9: Vergleiche Storms „Die Stadt“ mit Wolfensteins „Städter“. Was gilt für wen? nur Storm · beide · nur Wolfenstein - Das Motiv ist eine Stadt. - Es kommt Stille vor. - Die Strophen sind gereimt. - Die Stadt liegt am Meer. - Häuser und Menschen drängen sich eng zusammen. - Nebel drückt auf die Dächer. → Lösung: - Das Motiv ist eine Stadt. → beide - Es kommt Stille vor. → beide - Die Strophen sind gereimt. → beide - Die Stadt liegt am Meer. → nur Storm - Häuser und Menschen drängen sich eng zusammen. → nur Wolfenstein - Nebel drückt auf die Dächer. → nur Storm
-  - Nr. 10: Vergleiche Storms „Die Stadt“ mit Wolfensteins „Städter“. Was gilt für wen? nur Storm · beide · nur Wolfenstein - Das Motiv ist eine Stadt. - Die letzten beiden Strophen sind kürzer als die ersten. - Die Strophen sind gereimt. - Am Ende fühlt sich jeder allein. - Häuser und Menschen drängen sich eng zusammen. - Die Stadt liegt am Meer. → Lösung: - Das Motiv ist eine Stadt. → beide - Die letzten beiden Strophen sind kürzer als die ersten. → nur Wolfenstein - Die Strophen sind gereimt. → beide - Am Ende fühlt sich jeder allein. → nur Wolfenstein - Häuser und Menschen drängen sich eng zusammen. → nur Wolfenstein - Die Stadt liegt am Meer. → nur Storm
-- Hier stehen die Nummern 1 bis 10 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 9 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vergleichssatz
 
-- Aufgabe: Schreib einen Vergleich in drei bis fünf Sätzen: Wie zeigen Storm und Wolfenstein die Stadt? Nenne eine Gemeinsamkeit und einen Unterschied und belege beides mit Versangaben.
+- Aufgabe: Für eine Ausstellung im Schulflur hängt neben den beiden Gedichten eine Erklärtafel. Jemand aus deinem Kurs hat sie entworfen. Schreib die Tafel für die Besucher neu, in vier bis sechs Sätzen, und berichtige, was nicht stimmt. Beide Gedichte kannst du oben aufklappen.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst beide Gedichte und beide Dichter. Quelle: [/gedicht/vergleich/#regel](../../../gedicht/vergleich/#regel)
-  - P2 (Inhalt) Du nennst eine Gemeinsamkeit und einen Unterschied, Punkt für Punkt. Quelle: [/gedicht/vergleich/#regel](../../../gedicht/vergleich/#regel)
-  - P3 (Inhalt) Jede Aussage hat eine Versangabe aus dem richtigen Gedicht. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
-  - P4 (Inhalt) Du sagst auch, was die Form oder ein Bild bewirkt. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
-- Musterantwort: Beide Gedichte haben das Motiv Stadt und schildern eine bedrückende Seite: Bei Storm drückt „der Nebel“ die „Dächer schwer“ (V. 3), bei Wolfenstein sehen die Straßen „wie Gewürgte“ aus (V. 4). Der Unterschied liegt in der Haltung: Storms lyrisches Ich sagt „Doch hängt mein ganzes Herz an dir“ (V. 11), bei Wolfenstein fühlt sich jeder „alleine“ (V. 14). Die wiederholte Anrede „auf dir, auf dir“ (V. 14) klingt warm, die Vergleiche bei Wolfenstein dagegen kalt und bedrängend.
+  - P1 (Inhalt) Storm mag seine Stadt doch: „Doch hängt mein ganzes Herz an dir“ („Die Stadt“, V. 11). Der erste Satz ist falsch. Quelle: [/gedicht/vergleich/#regel](../../../gedicht/vergleich/#regel)
+  - P2 (Inhalt) Ich nenne eine Gemeinsamkeit mit je einem Beleg, etwa das Bedrückende: „Der Nebel drückt die Dächer schwer“ (V. 3) und Straßen „wie Gewürgte“ („Städter“, V. 4). Quelle: [/gedicht/vergleich/#regel](../../../gedicht/vergleich/#regel)
+  - P3 (Inhalt) Ich nenne einen Unterschied in der Haltung: Storms Ich spricht die Stadt liebevoll mit „du“ an, bei Wolfenstein fühlt jeder „alleine“ (V. 14). Quelle: [/gedicht/vergleich/#regel](../../../gedicht/vergleich/#regel)
+  - P4 (Inhalt) Ich habe nicht aus dem Reim geschlossen, dass beide dasselbe sagen. Quelle: [/gedicht/vergleich/#regel](../../../gedicht/vergleich/#regel)
+- Musterantwort: Theodor Storm und Alfred Wolfenstein zeigen beide eine Stadt, die bedrückt: Bei Storm drückt der Nebel die Dächer (V. 3), bei Wolfenstein sehen die Straßen „wie Gewürgte“ aus (V. 4). Trotzdem sind sie sich nicht einig. Storms lyrisches Ich liebt seine graue Stadt: „Doch hängt mein ganzes Herz an dir“ (V. 11). Bei Wolfenstein wohnen alle eng beieinander, und jeder fühlt sich „alleine“ (V. 14). Beide reimen, aber der eine klingt nach Zuneigung, der andere nach Not.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vergleichssatz](../?via=tutor#vergleichssatz)

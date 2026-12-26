@@ -43,33 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Novelle an ihren Merkmalen erkennen und von der Kurzgeschichte unterscheiden.
 
+Nach den Gedichten kommen Erzählungen. Die Kurzgeschichte kennst du schon. Steht in der Bücherei auf einem dünnen Buch
+„Novelle“, kannst du vor dem Lesen etwas erwarten, wenn du ihre Merkmale kennst.
+
 ### Was ist hier ungewöhnlich?
 
 - Aufgabe `unerhoert` (unten)
 
-### Die Merkmale
+### Was eine Novelle ausmacht
 
-Ich kann eine Novelle erkennen und von einer Kurzgeschichte unterscheiden.
+Der Schneider, den alle für einen Grafen halten, erlebt etwas, das sonst niemandem passiert. Um so ein **unerhörtes
+Ereignis** baut die **Novelle** ihre ganze Handlung. Mit wenigen Figuren läuft sie straff auf dieses Ereignis zu und hat einen deutlichen
+**Wendepunkt**, an dem sich die Richtung ändert. Oft erzählt jemand in einem **Rahmen**, wie er an die Geschichte kam,
+und manchmal hält ein Gegenstand alles zusammen. Am Ende ist die Sache meist abgeschlossen.
 
-Novelle und Kurzgeschichte im Vergleich.:
-- Merkmal | Novelle | Kurzgeschichte
-- Ereignis | unerhört, ungewöhnlich | Ausschnitt aus dem Alltag
-- Wendepunkt | ja, deutlich | oft
-- Anfang und Ende | meist eingeführt und abgeschlossen | plötzlich, offen
-- Rahmen | oft, nicht immer | selten
-- Länge | länger | kurz
+Die Kurzgeschichte dagegen zeigt einen Ausschnitt aus dem Alltag. Sie beginnt plötzlich, endet offen, hat wenige Figuren und ist kurz. Ein
+Wendepunkt kommt aber auch bei ihr oft vor.
+
+**Merke:** Erst mehrere Merkmale zusammen entscheiden, um welche Gattung es geht.
 
 - **Dingsymbol**: Ein Gegenstand, der in der Novelle mehrmals auftaucht und für das Ganze steht.
 
-**Merke: Der typische Fehler**
-
-Ein einzelnes Merkmal reicht selten. Prüfe immer mehrere, bevor du eine Gattung nennst.
-
 ### Übung
 
-Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
-
 - Aufgabe `begriffe` (unten)
+
+Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
 
 - Aufgabe `merkmale-sortieren` (unten)
 
@@ -86,7 +85,7 @@ Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
   - ✓ Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher. – Unerhört: Niemand erwartet so etwas, und es ändert ein ganzes Leben.
   - ✗ Zwei Freunde streiten sich nach der Schule heftig und versöhnen sich erst spät am Abend wieder. – Das kennt jeder. Es ist ein Ausschnitt aus dem Alltag.
 - Lösung: Ein Schneider wird für einen Grafen gehalten und verlobt sich als solcher.
-- Erklärung: Eine Novelle erzählt ein unerhörtes, noch nicht dagewesenes Ereignis.
+- Erklärung: Eine Novelle erzählt ein Ereignis, das es so noch nicht gab.
 - Link: [../?via=tutor#unerhoert](../?via=tutor#unerhoert)
 
 ### Aufgabe begriffe
@@ -157,8 +156,8 @@ Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
 - Aufgabe: Lea sagt: „Die Geschichte hat einen Wendepunkt, also ist sie eine Novelle.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Schluss ist richtig, denn der Wendepunkt ist ihr Hauptmerkmal. – Ein Merkmal, das zwei Gattungen teilen, entscheidet nicht.
   - ✓ Der Schluss ist voreilig, ein Wendepunkt kommt auch anderswo vor. – Auch Kurzgeschichten haben oft einen. Frag nach Begebenheit, Aufbau und Umfang.
+  - ✗ Der Schluss ist richtig, denn der Wendepunkt ist ihr Hauptmerkmal. – Ein Merkmal, das zwei Gattungen teilen, entscheidet nicht.
   - ✗ Der Schluss ist falsch, denn Wendepunkte gibt es im Drama. – Dass das Drama auch eine Wende kennt, schließt die Novelle nicht aus.
   - ✗ Der Schluss ist richtig, wenn die Wende am Ende kommt. – Wo die Wende liegt, macht noch keine Gattung.
 - Lösung: Der Schluss ist voreilig, ein Wendepunkt kommt auch anderswo vor.

@@ -43,32 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die fünf Teile eines geschlossenen Dramas und das retardierende Moment erkennen.
 
+Nach der Novelle kommt das Drama, die Gattung für die Bühne. Du kennst das aus Filmen: Kurz vor Schluss hoffst du noch
+einmal, obwohl du ahnst, wie es endet. Theaterstücke arbeiten seit Jahrhunderten mit solchen Stellen. Wenn du die
+Teile kennst, merkst du beim Zuschauen, wo ein Stück gerade steht.
+
 ### Spannung, die noch einmal hofft
 
 - Aufgabe `hoffnung` (unten)
 
-### Die fünf Teile
+### Fünf Teile
 
-Ich kann die fünf Teile eines geschlossenen Dramas benennen und das retardierende Moment erkennen.
-„Geschlossen“ heißt: eine Handlung, die auf ein Ende zuläuft.
+Die Chance im Film ändert nichts mehr am Ausgang, sie hält ihn nur auf. Wo so eine Stelle hingehört, zeigt der Bau
+des **geschlossenen Dramas**. „Geschlossen“ heißt: eine Handlung, die auf ein Ende zuläuft, oft in fünf Teilen.
 
-Die fünf Teile eines geschlossenen Dramas.:
-- Teil | Was geschieht
-- 1 **Exposition** | Figuren und Lage werden vorgestellt.
-- 2 **Steigende Handlung** | Der Konflikt wird größer.
-- 3 **Höhepunkt** | Die Handlung wendet sich.
-- 4 **Fallende Handlung** | Die Folgen laufen ab. Mit **retardierendem Moment**: kurze Hoffnung.
-- 5 **Katastrophe** | Das Ende, meist unglücklich.
+Zuerst stellt die **Exposition** Figuren und Lage vor. In der **steigenden Handlung** wird der Konflikt größer, bis
+sich am **Höhepunkt** die Handlung wendet. Danach laufen in der **fallenden Handlung** die Folgen ab. Darin liegt oft
+das **retardierende Moment**, eine kurze Hoffnung, die das Ende verzögert. Zum Schluss kommt die **Katastrophe**, meist
+ein unglückliches Ende.
 
-**Beispiel: Höhepunkt oder retardierendes Moment?**
-
-**Höhepunkt:** Er **wendet** die Handlung. Danach läuft alles anders.
-
-**Retardierendes Moment:** Es **verzögert** nur. Die Richtung bleibt, das Ende kommt trotzdem.
-
-**Merke: Der typische Fehler**
-
-Die letzte Hoffnung für einen zweiten Höhepunkt halten.
+**Merke:** Der Höhepunkt wendet die Handlung, das retardierende Moment hält sie nur auf.
 
 ### Übung
 
@@ -87,8 +80,8 @@ Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
 - Aufgabe: In einem Film ist kurz vor dem Ende alles verloren. Dann taucht eine Chance auf, und man hofft noch einmal. Wozu dient das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es löst den Konflikt endgültig auf und nimmt dem Ende jede Spannung. – Danach geht es weiter.
   - ✓ Es zögert das Ende hinaus und erhöht die Spannung. – Die Hoffnung macht das Ende nachher umso schärfer.
+  - ✗ Es löst den Konflikt endgültig auf und nimmt dem Ende jede Spannung. – Danach geht es weiter.
   - ✗ Es stellt noch einmal vor, wer die Figuren sind. – Das geschieht am Anfang.
 - Lösung: Es zögert das Ende hinaus und erhöht die Spannung.
 - Erklärung: Eine letzte Hoffnung verzögert den Ausgang. Im Drama heißt das retardierendes Moment.
@@ -99,17 +92,17 @@ Lege nun ein ganzes Stück auf die Kurve und markiere das retardierende Moment.
 - Aufgabe: Wozu braucht ein Drama die Exposition?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird. – Ohne Vorwissen über Figuren und Lage kann man den Konflikt nicht einordnen.
   - ✗ Damit das Publikum schon am Anfang genau weiß, wie das ganze Stück ausgehen wird. – Vom Ende ist am Anfang noch nichts bekannt.
   - ✗ Damit die größte Spannung gleich zu Beginn erreicht wird. – Die Spannung steigt erst danach.
   - ✗ Damit sich die Handlung vor dem Ende noch einmal verzögert. – Das tut das retardierende Moment, nicht die Exposition.
+  - ✓ Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird. – Ohne Vorwissen über Figuren und Lage kann man den Konflikt nicht einordnen.
 - Lösung: Damit das Publikum Figuren und Konflikt versteht, bevor es eng wird.
 - Erklärung: Die Exposition legt den Grund für alles, was folgt.
 - Link: [../?via=tutor#exposition-wozu](../?via=tutor#exposition-wozu)
 
 ### Aufgabe teile-zuordnen
 
-- Aufgabe: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander.
+- Aufgabe: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander. Das retardierende Moment gehört zur fallenden Handlung, hier bekommt es ein eigenes Feld.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Brief verspricht Rettung: Die Liebenden könnten doch noch fliehen. – Retardierendes Moment; Auf dem Marktplatz tötet der Sohn einen Vetter seiner Geliebten. – Höhepunkt; Zwei Diener reden über den alten Streit ihrer Herren. – Exposition; Der Brief kommt nicht an, beide sterben. – Katastrophe; Ein Sohn und die Tochter des Feindes verlieben sich und treffen sich heimlich. – Steigende Handlung; Der Sohn wird verbannt, die Eltern wollen die Tochter anders verheiraten. – Fallende Handlung
 - Erklärung: Die Teile folgen aufeinander. Das retardierende Moment liegt in der fallenden Handlung.

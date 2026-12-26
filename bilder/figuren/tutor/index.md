@@ -43,33 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Anapher, Alliteration, Klimax, Antithese und rhetorische Frage am Bau erkennen.
 
+Beim Takt ging es darum, wie ein Vers klingt. Jetzt geht es um den Bau von Sätzen. Sagt jemand in einer Rede, einer
+Werbung oder einem Streit dreimal „nie“, merkst du es. Wenn du den Kniff benennen kannst, lässt du dich weniger leicht
+mitreißen und kannst ihn selbst einsetzen.
+
 ### Was fällt dir auf?
 
 - Aufgabe `auffaellt` (unten)
 
-### Fünf Figuren
+### Wie Sätze gebaut sein können
 
-Ich kann fünf rhetorische Figuren an ihrem Bau erkennen.
+Dreimal „Der Regen“ ist kein Zufall, sondern ein Bau. Solche Muster heißen **rhetorische Figuren**. Fünf davon
+kommen oft vor, und du erkennst sie daran, was die Wörter miteinander tun.
 
-Die fünf Figuren und woran du sie erkennst.:
-- Figur | Bauplan | Beispiel
-- **Anapher** | gleiche Wörter am Anfang | Der Regen kommt, der Regen bleibt.
-- **Alliteration** | gleicher Anlaut | Rosen ranken rund um die Rinne.
-- **Klimax** | Steigerung | Ein Tropfen, ein Rinnsal, ein Strom.
-- **Antithese** | Gegensatz | Heiß am Mittag, kalt in der Nacht.
-- **Rhetorische Frage** | Frage ohne erwartete Antwort | Muss das wirklich sein?
+Manche Figuren wiederholen. Bei der **Anapher** beginnen Sätze oder Satzteile mit denselben Wörtern („Der Regen
+kommt, der Regen bleibt“). Bei der **Alliteration** beginnen betonte Wörter nur mit demselben Laut („Rosen ranken
+rund um die Rinne“).
 
-**Beispiel: So gehst du vor**
+Manche ordnen. Die **Klimax** steigert in Stufen („erst ein Tropfen, dann ein Rinnsal, am Ende ein Strom“). Die
+**Antithese** stellt Gegensätze nebeneinander („heiß am Mittag, kalt in der Nacht“).
 
-1. Lies den Satz laut.
-2. Frag: Wiederholt sich etwas? Am Anfang der Satzteile (Anapher) oder am Anfang der Wörter
-(Alliteration)?
-3. Sonst: Steigert sich etwas, steht sich etwas gegenüber, oder ist es eine Frage?
+Und eine fragt, ohne eine Antwort zu wollen: die **rhetorische Frage** („Muss das wirklich sein?“). Ein Satz kann
+auch zwei Figuren zugleich haben, zum Beispiel „Kein Licht, kein Laut“: Anapher und Alliteration.
 
-**Merke: Der typische Fehler**
-
-Anapher und Alliteration verwechseln. Bei der **Anapher** wiederholen sich ganze **Wörter** am Anfang, bei
-der **Alliteration** nur der erste **Laut** verschiedener Wörter.
+**Merke:** Lies laut und frag: Wiederholt sich etwas, steigert sich etwas, steht sich etwas gegenüber, oder wird nur
+scheinbar gefragt?
 
 ### Übung
 
@@ -88,11 +86,11 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
 - Aufgabe: „Der Regen kommt. Der Regen bleibt. Der Regen nervt.“ Was fällt an den Sätzen auf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Alle beginnen mit denselben Wörtern. – „Der Regen“ steht dreimal am Anfang.
   - ✗ Sie reimen sich am Ende. – kommt, bleibt, nervt: Die Enden klingen verschieden.
-  - ✓ Alle beginnen mit denselben Wörtern. – „Der Regen“ steht dreimal am Anfang. So etwas heißt rhetorische Figur.
-  - ✗ Es wird jedes Mal etwas anderes verglichen. – Ein Vergleich braucht „wie“ oder „als ob“. Das fehlt hier.
+  - ✗ Jeder Satz enthält einen Vergleich. – Ein Vergleich braucht „wie“ oder „als ob“. Das fehlt hier.
 - Lösung: Alle beginnen mit denselben Wörtern.
-- Erklärung: Figuren entstehen durch den Bau der Sätze. Wer ihn sieht, kann sie benennen.
+- Erklärung: Schon der Bau der Sätze sagt etwas: Der Regen lässt nicht locker.
 - Link: [../?via=tutor#auffaellt](../?via=tutor#auffaellt)
 
 ### Aufgabe figur-nennen
@@ -178,11 +176,11 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Anapher – Bei der Anapher stehen dieselben Wörter am Anfang von Satzteilen. Hier ist es ein einziger Satz.
-  - ✓ Alliteration – Hoch, Hügeln, hängt, heller, Himmel: derselbe Anlaut H bei verschiedenen Wörtern.
   - ✗ Antithese – Hier stehen sich keine Gegensätze gegenüber.
+  - ✓ Alliteration – Hoch, Hügeln, hängt, heller, Himmel: derselbe Anlaut H bei verschiedenen Wörtern.
   - ✗ Klimax – Nichts wird von Wort zu Wort stärker.
 - Lösung: Alliteration
-- Erklärung: Alliteration ist gleicher Anlaut, Anapher ist gleicher Wortanfang ganzer Satzteile.
+- Erklärung: Bei der Alliteration ist nur der Anlaut gleich. Bei der Anapher stehen dieselben Wörter am Anfang mehrerer Satzteile.
 - Link: [../?via=tutor#anlaut-oder-wort](../?via=tutor#anlaut-oder-wort)
 
 ### Aufgabe klimax-oder-liste
@@ -202,6 +200,6 @@ Benenne die Figur. Nach dem Prüfen ist die Stelle unterstrichen. Mit „Neue Au
 
 - Aufgabe: Ordne jedem Satz seine Figur zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kein Ende, kein Anfang, kein Weg. – Anapher; Ein Seufzer, ein Schluchzen, ein Schrei. – Klimax; Kalt das Haus, warm die Stimmen. – Antithese; Wann, wenn nicht jetzt? – rhetorische Frage
-- Erklärung: „Kein“ steht dreimal vorn, der Ton wird lauter, kalt und warm sind Gegensätze, und auf „Wann“ erwartet niemand eine Uhrzeit.
+- Lösung: Kein Brief, kein Anruf, kein Gruß. – Anapher; Sie flüsterte, rief, brüllte. – Klimax; Kalt das Haus, warm die Stimmen. – Antithese; Soll das etwa gerecht sein? – rhetorische Frage
+- Erklärung: „Kein“ steht dreimal vorn, flüstern, rufen und brüllen werden immer lauter, kalt und warm sind Gegensätze, und auf die Frage erwartet niemand eine Antwort.
 - Link: [../?via=tutor#figur-zu-satz](../?via=tutor#figur-zu-satz)

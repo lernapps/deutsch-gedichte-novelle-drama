@@ -43,27 +43,24 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Wirkung einer rhetorischen Figur mit dem Inhalt des Satzes erklären.
 
-### Zwei Sätze, zwei Wirkungen
+Du erkennst jetzt fünf Figuren. Prüfst du die Rede von jemandem, hilft der Name allein nicht: Wichtig ist, was
+die Figur beim Hören bewirkt.
+
+### Welcher Satz lässt warten?
 
 - Aufgabe `warten` (unten)
 
-### Wirkung erklären
+### Von der Figur zur Wirkung
 
-Ich kann erklären, was eine rhetorische Figur in einem Text bewirkt.
+Der lange Satz mit „warte“ sagt nicht mehr als der kurze, er lässt das Warten aber erleben. So wirkt eine Figur: Ihr
+Bau verstärkt, was der Satz sagt. Eine feste Wirkung hat sie nicht. 
 
-Eine Figur hat keine feste Wirkung. Sie wirkt zusammen mit dem, was der Satz sagt.
+Deshalb erklärst du sie in drei Schritten. Bei „Der Regen kommt, der Regen bleibt“ nennst du die Figur (Anapher),
+zeigst, woran du sie erkennst („Der Regen“ steht zweimal am Anfang), und sagst, was sie an dieser Stelle hervorhebt:
+Der Regen drängt sich auf wie die Wiederholung, er ist immer da. „Spannend“ passt zu jedem Satz und
+sagt deshalb nichts.
 
-**Beispiel: In drei Schritten**
-
-Satz: „Der Regen kommt, der Regen bleibt.“
-
-1. **Figur:** Anapher.
-2. **Woran:** „Der Regen“ steht zweimal am Anfang.
-3. **Wirkung:** Der Regen drängt sich auf wie die Wiederholung: Er ist immer da.
-
-**Merke: Der typische Fehler**
-
-„Das macht den Text spannend“ passt immer und sagt nichts. Nenne, **was** hervorgehoben wird.
+**Merke:** Die Wirkung einer Figur erklärst du immer mit dem, was der Satz sagt.
 
 ### Übung
 
@@ -94,7 +91,7 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Aufgabe: Welcher Satz lässt das Warten länger wirken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich warte schon seit drei Stunden auf dich. – Die Zahl sagt, wie lang es ist. Sie lässt dich die Länge aber kaum spüren.
+  - ✗ Ich warte schon seit drei Stunden auf dich. – Die Zahl sagt, wie lang es ist. Spüren lässt sie die Länge kaum.
   - ✓ Ich warte und warte und warte. – Die Wiederholung dehnt den Satz. Du spürst das Warten beim Lesen.
   - ✗ Ich warte. – Kurz und knapp: Hier klingt das Warten nicht lang.
 - Lösung: Ich warte und warte und warte.
@@ -133,9 +130,9 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Aufgabe: „Er ging ohne Gruß, ohne Jacke, ohne Blick zurück.“ Was bewirkt die Anapher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie betont, wie viel ihm fehlt oder wie überstürzt er geht. – Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt.
   - ✗ Sie zeigt, dass er sich alles genau überlegt hat und bald zurückkommt. – Davon steht nichts im Satz.
   - ✗ Sie zeigt, dass der Abschied gründlich vorbereitet war. – Wer alles vorbereitet, lässt nicht Gruß, Jacke und Blick weg.
+  - ✓ Sie betont, wie viel ihm fehlt oder wie überstürzt er geht. – Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt.
   - ✗ Sie steigert die drei Teile von wenig zu viel. – Die Wiederholung von „ohne“ ist die Anapher. Ob es stärker wird, ist eine andere Figur.
 - Lösung: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
 - Erklärung: Die Wiederholung von „ohne“ hebt das Fehlende hervor.
@@ -146,8 +143,8 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Aufgabe: „Gestern noch reich, heute bettelarm.“ Was bewirkt die Antithese?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr. – Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber.
   - ✓ Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist. – gestern – heute, reich – bettelarm: Der Sprung ist groß und geschieht an einem Tag.
+  - ✗ Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr. – Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber.
   - ✗ Sie macht die Aussage unsicher. – Der Satz ist sehr bestimmt.
   - ✗ Sie lässt die Zeit langsam vergehen. – Im Gegenteil: Der Wechsel ist plötzlich.
 - Lösung: Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist.
@@ -160,9 +157,9 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er will wirklich wissen, mit wem Marinelli gerade scherzt. – Er erwartet keine Auskunft.
-  - ✓ Er sagt spöttisch: Mit dir würde ich niemals scherzen. – Die Antwort ist klar „Nein“. So weist er Marinelli ab.
   - ✗ Er bittet Marinelli freundlich, noch einen Witz zu erzählen. – Der Ton ist scharf, von Witzen keine Rede.
   - ✗ Er zeigt, dass er Marinellis Worte nicht verstanden hat. – Er hat verstanden und weist es zurück.
+  - ✓ Er sagt spöttisch: Mit dir würde ich niemals scherzen. – Die Antwort ist klar „Nein“. So weist er Marinelli ab.
 - Lösung: Er sagt spöttisch: Mit dir würde ich niemals scherzen.
 - Erklärung: Die Frage sagt in Wahrheit: Mit Ihnen scherze ich nicht.
 - Link: [../?via=tutor#niemand-fragt](../?via=tutor#niemand-fragt)
@@ -172,8 +169,8 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Aufgabe: „Erst rief er, dann schrie er, schließlich brüllte er.“ Was bewirkt die Klimax?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst. – Jedes Wort ist lauter als das davor.
   - ✗ Sie betont die Gegensätze zwischen seinen drei Stimmungen. – Die Wörter sind keine Gegensätze.
+  - ✓ Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst. – Jedes Wort ist lauter als das davor.
   - ✗ Sie macht den Satz ruhig, weil alles der Reihe nach geschieht. – Es wird immer heftiger.
   - ✗ Sie klingt feierlich, weil dreimal etwas aufgezählt wird. – Das passt nicht zum Inhalt.
 - Lösung: Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst.
@@ -185,8 +182,8 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 - Aufgabe: „Wilde Wellen wiegen weiße Wracks.“ Was kann die Alliteration hier bewirken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die vielen W binden die Wörter zusammen und lassen den Satz wogen. – Ein weicher Anlaut wie Welle auf Welle.
   - ✗ Die vielen W zeigen, dass der Sturm gleich vorbei ist. – Davon steht nichts da.
+  - ✓ Die vielen W binden die Wörter zusammen und lassen den Satz wogen. – Ein weicher Anlaut wie Welle auf Welle.
   - ✗ Die vielen W stellen zwei Dinge als Gegensatz gegenüber. – Gegensätze gibt es hier nicht.
   - ✗ Die vielen W machen den Satz zu einer Frage an die Lesenden. – Der Satz ist eine Aussage.
 - Lösung: Die vielen W binden die Wörter zusammen und lassen den Satz wogen.
@@ -203,13 +200,15 @@ Jetzt an einem Gedicht, Theodor Storms „Die Stadt“.
 
 ### Aufgabe wirkung-erklaeren
 
-- Aufgabe: Erkläre in drei Schritten (Figur, woran du sie erkennst, Wirkung) diesen Satz: „Kein Licht, kein Laut, kein Mensch, nur ich.“
+- Aufgabe: Dein Freund Timo will die Schulleitung um einen Raum zum Essen bitten. Er fragt: „Reicht mein Entwurf?“ Antworte ihm: Was bewirken die ersten drei Sätze? Wie machst du den letzten stärker?
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst die Figur. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
-  - P2 (Inhalt) Du zeigst am Wortlaut, woran du sie erkennst. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
-  - P3 (Inhalt) Die Wirkung passt zum Inhalt des Satzes. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: Es ist eine **Anapher**, weil „kein“ dreimal am Anfang steht. Die Wiederholung nimmt Schritt für Schritt alles weg, Licht, Laut und Mensch. Dadurch wirkt das „nur ich“ am Ende umso einsamer.
+  - P1 (Inhalt) „keinen … keinen … keinen“ zählt Stück für Stück auf, was fehlt, und macht den Mangel groß. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
+  - P2 (Inhalt) „Draußen Regen, drinnen Gedränge“: Beide Orte sind schlecht, es bleibt kein Ausweg. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
+  - P3 (Inhalt) Auf „Sollen wir etwa im Treppenhaus essen?“ kann niemand ernsthaft Ja sagen. Die Frage drängt zur Zustimmung. Quelle: [/bilder/figuren/#regel](../../../bilder/figuren/#regel)
+  - P4 (Inhalt) „super“ sagt nicht, wozu der Raum gut ist. Mein neuer Satz nennt es. Quelle: [/bilder/wirkung/#regel](../../../bilder/wirkung/#regel)
+- Musterantwort: „keinen, keinen, keinen“ (Anapher) lässt spüren, wie viel fehlt. „Draußen Regen, drinnen Gedränge“ (Antithese) zeigt, dass es nirgends geht. Die rhetorische Frage zwingt fast zum Nein. Der letzte Satz ist leer. Besser: „Ein Raum zum Essen, ein Raum zum Reden, ein Raum für alle.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#wirkung-erklaeren](../?via=tutor#wirkung-erklaeren)

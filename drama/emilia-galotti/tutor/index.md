@@ -43,27 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Lessings Trauerspiel auf die Kurve legen und als geschlossenes Drama erkennen.
 
+Die fünf Teile hast du an einem kleinen Schulstück geübt. Jetzt ein berühmtes: Lessings „Emilia Galotti“. Ein Mächtiger
+will sich nehmen, was er will, und die anderen können sich kaum wehren. Die Frage, ob Mächtige an Regeln gebunden sind,
+ist auch heute nicht erledigt.
+
 ### Macht gegen Recht
 
 - Aufgabe `macht` (unten)
 
-### Das Stück und sein Bau
+### Ein Fürst, eine Familie, ein Tag
 
-Ich kann ein geschlossenes Drama an seinem Bau erkennen.
+Genau diese Lage trägt Lessings Trauerspiel von 1772. Prinz Hettore Gonzaga will Emilia Galotti, die noch am selben
+Tag den Grafen Appiani heiraten soll. Sein Kammerherr Marinelli hilft ihm. Außerdem treten ihre Eltern Odoardo und
+Claudia und die Gräfin Orsina auf, die frühere Geliebte des Prinzen.
 
-Lessings Trauerspiel (1772) spielt an einem Tag an wenigen Orten. **Figuren:** Prinz Hettore Gonzaga, sein
-Kammerherr Marinelli, Emilia, ihre Eltern Odoardo und Claudia, Graf Appiani und die Gräfin Orsina, die frühere
-Geliebte des Prinzen.
+Das Stück ist geschlossen gebaut: fünf Akte, eine einheitliche Handlung, wenige Orte, ein einziger Tag und eine
+gehobene, klar gebaute Sprache. Alles läuft auf ein Ende zu, und nichts Nebensächliches lenkt ab. So wird der Druck auf
+die Familie von Akt zu Akt größer.
 
-Woran du ein geschlossenes Drama erkennst.:
-- Merkmal | Geschlossenes Drama
-- Aufbau | meist fünf Akte, einheitliche Handlung
-- Orte und Zeit | wenige Orte, kurze Zeit
-- Sprache | gehoben, klar gebaut
-
-**Merke: Der typische Fehler**
-
-„Fünf Akte“ allein genügt nicht. Prüfe Handlung, Orte, Zeit und Sprache.
+**Merke:** Fünf Akte allein machen noch kein geschlossenes Drama. Prüfe auch Handlung, Orte, Zeit und Sprache.
 
 ### Übung
 
@@ -80,8 +78,8 @@ Woran du ein geschlossenes Drama erkennst.:
 - Aufgabe: Ein Fürst will eine Frau, die einen anderen heiraten soll. Niemand darf ihm widersprechen. Was ist der Konflikt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Macht und Willkür stehen gegen das Recht und die Selbstbestimmung. – Willkür heißt: handeln, wie es einem passt. Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren.
   - ✗ Zwei Familien kämpfen um die Ehre und das Erbe ihrer Kinder. – Hier handelt ein Einzelner mit Macht, keine zweite Familie.
+  - ✓ Macht und Willkür stehen gegen das Recht und die Selbstbestimmung. – Willkür heißt: handeln, wie es einem passt. Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren.
   - ✗ Liebe und Pflicht streiten im Herzen der Frau gegeneinander. – Die Frau wählt nicht zwischen zweien. Jemand mit Macht will über sie bestimmen.
 - Lösung: Macht und Willkür stehen gegen das Recht und die Selbstbestimmung.
 - Erklärung: In „Emilia Galotti“ steht die Willkür eines Hofes gegen die Tugend einer Familie.
@@ -144,31 +142,31 @@ Woran du ein geschlossenes Drama erkennst.:
   - Nr. 15: Ordne die Aussagen über Lessings Stück den Feldern im Steckbrief (Geschlossenes Drama) zu. Karten: - „Kein Aufzug führt in eine fremde Stadt oder ein anderes Land.“ - „Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.“ - „Von der ersten Szene an läuft alles auf die Frage zu, wer über Emilia bestimmt.“ - „Zwischen den Aufzügen vergehen höchstens ein paar Stunden.“ - „Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘“ Felder: - Wie ist es gegliedert? - Wie läuft die Handlung? - Wo spielt es? - Wie lange dauert es? - Wie sprechen die Figuren? → Lösung: - „Kein Aufzug führt in eine fremde Stadt oder ein anderes Land.“ → Wo spielt es? - „Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.“ → Wie ist es gegliedert? - „Von der ersten Szene an läuft alles auf die Frage zu, wer über Emilia bestimmt.“ → Wie läuft die Handlung? - „Zwischen den Aufzügen vergehen höchstens ein paar Stunden.“ → Wie lange dauert es? - „Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘“ → Wie sprechen die Figuren?
   - Nr. 16: Ordne die Aussagen über Lessings Stück den Feldern im Steckbrief (Geschlossenes Drama) zu. Karten: - „Kein Aufzug führt in eine fremde Stadt oder ein anderes Land.“ - „Zwischen den Aufzügen vergehen höchstens ein paar Stunden.“ - „Alles dreht sich um Emilia und den Prinzen; eine zweite Geschichte daneben gibt es nicht.“ - „Appiani sagt: ‚So thut es mir leid, daß ich die Ehre … verbitten muß.‘“ - „Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.“ Felder: - Wie ist es gegliedert? - Wie läuft die Handlung? - Wo spielt es? - Wie lange dauert es? - Wie sprechen die Figuren? → Lösung: - „Kein Aufzug führt in eine fremde Stadt oder ein anderes Land.“ → Wo spielt es? - „Zwischen den Aufzügen vergehen höchstens ein paar Stunden.“ → Wie lange dauert es? - „Alles dreht sich um Emilia und den Prinzen; eine zweite Geschichte daneben gibt es nicht.“ → Wie läuft die Handlung? - „Appiani sagt: ‚So thut es mir leid, daß ich die Ehre … verbitten muß.‘“ → Wie sprechen die Figuren? - „Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.“ → Wie ist es gegliedert?
   - Nr. 17: Ordne die Aussagen über Lessings Stück den Feldern im Steckbrief (Geschlossenes Drama) zu. Karten: - „Man sieht nur das Kabinett des Prinzen, das Haus der Galottis und ein Lustschloss.“ - „Am Morgen hört der Prinz von der Hochzeit, noch am selben Tag endet das Stück.“ - „Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘“ - „Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.“ - „Alles dreht sich um Emilia und den Prinzen; eine zweite Geschichte daneben gibt es nicht.“ Felder: - Wie ist es gegliedert? - Wie läuft die Handlung? - Wo spielt es? - Wie lange dauert es? - Wie sprechen die Figuren? → Lösung: - „Man sieht nur das Kabinett des Prinzen, das Haus der Galottis und ein Lustschloss.“ → Wo spielt es? - „Am Morgen hört der Prinz von der Hochzeit, noch am selben Tag endet das Stück.“ → Wie lange dauert es? - „Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘“ → Wie sprechen die Figuren? - „Die Gliederung: fünfmal hebt sich der Vorhang für einen neuen Aufzug.“ → Wie ist es gegliedert? - „Alles dreht sich um Emilia und den Prinzen; eine zweite Geschichte daneben gibt es nicht.“ → Wie läuft die Handlung?
-  - Nr. 18: Ordne die Aussagen über Lessings Stück den Feldern im Steckbrief (Geschlossenes Drama) zu. Karten: - „Von der ersten Szene an läuft alles auf die Frage zu, wer über Emilia bestimmt.“ - „Nach dem Zusammenstoß zwischen Marinelli und Appiani fällt der Vorhang, dann beginnt der dritte von fünf Teilen.“ - „Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘“ - „Man sieht nur das Kabinett des Prinzen, das Haus der Galottis und ein Lustschloss.“ - „Zwischen den Aufzügen vergehen höchstens ein paar Stunden.“ Felder: - Wie ist es gegliedert? - Wie läuft die Handlung? - Wo spielt es? - Wie lange dauert es? - Wie sprechen die Figuren? → Lösung: - „Von der ersten Szene an läuft alles auf die Frage zu, wer über Emilia bestimmt.“ → Wie läuft die Handlung? - „Nach dem Zusammenstoß zwischen Marinelli und Appiani fällt der Vorhang, dann beginnt der dritte von fünf Teilen.“ → Wie ist es gegliedert? - „Selbst im Streit fordert Marinelli förmlich: ‚Graf, ich fodere Genugthuung.‘“ → Wie sprechen die Figuren? - „Man sieht nur das Kabinett des Prinzen, das Haus der Galottis und ein Lustschloss.“ → Wo spielt es? - „Zwischen den Aufzügen vergehen höchstens ein paar Stunden.“ → Wie lange dauert es?
-- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe katastrophe-wozu
 
 - Aufgabe: Das Stück endet damit, dass Emilia durch die Hand ihres Vaters stirbt. Welche Funktion hat dieses Ende?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet. – Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an.
   - ✗ Es zeigt, dass der Prinz am Ende bekommt, was er wollte, und dafür sogar gelobt wird. – Der Prinz verliert Emilia. Das Stück stellt ihn bloß.
   - ✗ Es zeigt, dass Emilia und ihr Vater sich nie verstanden haben. – Vater und Tochter sind sich am Ende einig. Gerade das macht es so schlimm.
+  - ✓ Es zeigt, dass die Familie sich gegen den Fürsten nicht anders zu schützen weiß. – Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an.
   - ✗ Es zeigt, dass Väter über ihre Töchter entscheiden sollen. – Das Ende wird als Unglück gezeigt, nicht als Vorbild.
-- Lösung: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
+- Lösung: Es zeigt, dass die Familie sich gegen den Fürsten nicht anders zu schützen weiß.
 - Erklärung: Man fragt, was das Ende über den Konflikt sagt, nicht nur, was passiert.
 - Link: [../?via=tutor#katastrophe-wozu](../?via=tutor#katastrophe-wozu)
 
 ### Aufgabe konflikt-erklaeren
 
-- Aufgabe: Erkläre in drei bis fünf Sätzen, warum „Emilia Galotti“ ein geschlossenes Drama ist, und was der Konflikt zwischen Hof und Familie bedeutet.
+- Aufgabe: Die Theater-AG führt „Emilia Galotti“ auf und hat diesen Entwurf für das Programmheft. Darin stimmt einiges nicht. Schreib den Text für das Publikum neu, in vier bis fünf Sätzen. Die Tat am Ende beschreibst du nicht.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst zwei Merkmale des geschlossenen Dramas. Quelle: [/drama/emilia-galotti/#regel](../../../drama/emilia-galotti/#regel)
-  - P2 (Inhalt) Du beschreibst den Konflikt zwischen Macht des Hofes und Tugend. Quelle: [/drama/emilia-galotti/#einstieg](../../../drama/emilia-galotti/#einstieg)
-  - P3 (Inhalt) Du belegst ein Merkmal mit einer Stelle aus der Handlung. Quelle: [/drama/emilia-galotti/#regel](../../../drama/emilia-galotti/#regel)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: „Emilia Galotti“ ist ein geschlossenes Drama, weil eine einheitliche Handlung in fünf Aufzügen an wenigen Orten und an einem Tag abläuft. Der Konflikt: Der Prinz setzt seine Wünsche mit Gewalt durch, und die Familie kann sich nur auf ihre Tugend berufen. So zeigt das Stück, wie schutzlos Menschen gegenüber unbeschränkter Macht sind.
+  - P1 (Inhalt) Es ist keine Liebesgeschichte mit guter Aussicht: Der Konflikt ist die Willkür des Prinzen gegen die Selbstbestimmung und Tugend einer Familie. Quelle: [/drama/emilia-galotti/#einstieg](../../../drama/emilia-galotti/#einstieg)
+  - P2 (Inhalt) Höhepunkt ist der Überfall auf den Brautzug, bei dem Appiani stirbt. Die Idee mit dem Kloster ist das retardierende Moment. Quelle: [/drama/fuenf-akte/#regel](../../../drama/fuenf-akte/#regel)
+  - P3 (Inhalt) Fünf Akte genügen nicht. Ich nenne auch die eine Handlung, die wenigen Orte oder den einen Tag. Quelle: [/drama/emilia-galotti/#regel](../../../drama/emilia-galotti/#regel)
+- Musterantwort: In „Emilia Galotti“ will ein Prinz mit seiner Macht über eine Frau bestimmen, die einen anderen heiraten soll. Ihre Familie kann sich nur auf ihre Tugend berufen. Der Höhepunkt ist der Überfall auf den Brautzug: Appiani stirbt, und nichts ist mehr wie geplant. Als Odoardo Emilia ins Kloster bringen will, hofft man noch einmal (retardierendes Moment). Das Stück ist geschlossen gebaut: Eine Handlung läuft an einem Tag und an wenigen Orten in fünf Akten auf ihr Ende zu.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#konflikt-erklaeren](../?via=tutor#konflikt-erklaeren)

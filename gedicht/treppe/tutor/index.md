@@ -43,31 +43,35 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mit Beobachtung, Beleg, Deutung und Hypothese zeigen, wie die Form die Aussage trägt.
 
-### Was ist mehr wert?
+Takt, Figuren und Symbole sind einzelne Funde. Sagst du in einem Referat „Das Gedicht ist traurig“, fragt jemand:
+„Woran sieht man das?“ Die Deutungstreppe verbindet deine Funde mit einer Antwort, die andere am Text prüfen können.
+
+### Woher kommt die Deutung?
+
+Ein Panther läuft im Käfig eines Zoos. So beginnt Rilkes Gedicht.
+
+> Sein Blick ist vom Vorübergehn der Stäbe\
+> so müd geworden, daß er nichts mehr hält.\
+> Ihm ist, als ob es tausend Stäbe gäbe\
+> und hinter tausend Stäben keine Welt.
+>
+> – Rainer Maria Rilke, Der Panther, 1907
 
 - Aufgabe `zwei-saetze` (unten)
 
-### Die Deutungstreppe
+### Vier Stufen bis zur Deutung
 
-Ich kann zeigen, wie die Form eines Gedichts seine Aussage trägt.
+Der überzeugende Satz fängt bei etwas an, das jeder sehen kann: „Stäbe“ steht dreimal da. So baust du jede Deutung,
+in vier Stufen. Unten steht die **Beobachtung** an Form, Klang oder Bild. Darauf kommt der **Beleg**, ein wörtliches
+Zitat mit Versangabe („V.“). Dann folgt die **Deutung**: Was bedeutet das? Ganz oben steht die **Hypothese**, sie sagt,
+worum es im ganzen Gedicht geht.
 
-Du steigst vier Stufen: **Beobachtung** (Form, Klang oder Bild), **Beleg** (Zitat mit Vers, „V.“), **Deutung** (was
-bedeutet es?), **Hypothese** (worum geht es im ganzen Gedicht?).
+Bei den erfundenen Versen „Der Morgen kam, der Morgen ging, / und niemand kam“ heißt das: „kam“ steht in beiden
+Versen (Beobachtung), „und niemand kam“, V. 2 (Beleg), die Zeit vergeht, aber das Erwartete bleibt aus (Deutung).
 
-**Prüfen:** Widerspricht ein Vers deiner Hypothese, änderst du sie, oder du verwirfst sie, wenn nichts sie stützt.
+Eine Hypothese prüfst du an weiteren Versen. Widerspricht einer, änderst du sie. Stützt sie nichts, verwirfst du sie.
 
-**Beispiel: Eine Kette an zwei Versen**
-
-Verse: „Der Morgen kam, der Morgen ging, / und niemand kam.“
-
-1. Beobachtung: „kam“ steht in beiden Versen.
-2. Beleg: „und niemand kam“ (V. 2)
-3. Deutung: Die Zeit vergeht, aber das Erwartete bleibt aus.
-
-**Merke: Der typische Fehler**
-
-**Wirkung ohne Beobachtung:** „Das klingt schön und spannend.“ Frag bei jeder Deutung: Woran im Text sehe
-ich das?
+**Merke:** Keine Deutung ohne eine Stelle, die du zeigen kannst.
 
 ### Übung
 
@@ -89,14 +93,14 @@ Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
 
 ### Aufgabe zwei-saetze
 
-- Aufgabe: Zwei Schüler schreiben über ein Gedicht. Welcher Satz zeigt, woher die Deutung kommt?
+- Aufgabe: Drei Sätze über diese Strophe. Bei welchem kann man nachprüfen, woher die Deutung kommt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4). – Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt.
   - ✓ Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist. – Beobachtung (Wiederholung), Beleg (V. 1, 3, 4) und Deutung (eng) stehen zusammen.
-  - ✗ Das Gedicht ist gut, weil sich „vorübergehn“ und „keine Welt“ so schön reimen (V. 1, 4). – Ein Urteil über die Qualität ist keine Deutung.
+  - ✗ Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4). – Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt.
+  - ✗ Das Gedicht ist gelungen, weil sich „Stäbe“ und „gäbe“ so schön reimen (V. 1, 3). – Ein Urteil über die Qualität ist keine Deutung.
 - Lösung: Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist.
-- Erklärung: Eine Deutung braucht eine Beobachtung, die man am Text zeigen kann.
+- Erklärung: Eine Deutung braucht etwas, das man am Text zeigen kann.
 - Link: [../?via=tutor#zwei-saetze](../?via=tutor#zwei-saetze)
 
 ### Aufgabe stufen-zuordnen
@@ -109,13 +113,13 @@ Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
 
 ### Aufgabe form-inhalt
 
-- Aufgabe: Die ersten beiden Strophen haben gleichmäßige Jamben und Kreuzreim. Zu welcher Hypothese passt diese Form?
+- Aufgabe: Die ersten beiden Strophen von „Der Panther“ haben gleichmäßige Jamben, und die Reime wechseln sich ab (Kreuzreim). Zu welcher Hypothese passt diese Form?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Panther kreist immer gleich, ohne einen Ausweg. – Gleichmaß und Wiederkehr der Reime passen zum ewig gleichen Gang.
   - ✗ Der Panther springt wild und unberechenbar umher. – Wildes Springen passt nicht zu einem Takt, der sich nie ändert.
   - ✗ Der Panther träumt entspannt von seiner früheren Freiheit. – Von früher steht nichts da, und das Gleichmaß klingt nach Wiederholung, nicht nach Traum.
-  - ✗ Der Panther bricht am Ende aus seinem Käfig aus. – Die Form bleibt bis zum letzten Vers streng, und am Ende erlischt etwas.
+  - ✗ Der Panther bricht am Ende aus seinem Käfig aus. – In diesen Strophen bleibt der Takt streng, nichts bricht aus. Am Ende des Gedichts erlischt etwas.
 - Lösung: Der Panther kreist immer gleich, ohne einen Ausweg.
 - Erklärung: Eine Form stützt eine Hypothese, wenn beide dasselbe zeigen. Gleichmaß kann Gleichförmigkeit tragen.
 - Link: [../?via=tutor#form-inhalt](../?via=tutor#form-inhalt)
@@ -183,18 +187,19 @@ Jetzt prüfst du fertige Hypothesen. Mit „Neue Aufgabe“ kommt die nächste.
   - Nr. 7: Was sagen die Belege zur Hypothese? Entscheide dann. Der Panther führt für die Besucher einen fröhlichen Tanz vor. - 1 Sein Blick ist vom Vorübergehn der Stäbe - 2 so müd geworden, daß er nichts mehr hält. - 3 Ihm ist, als ob es tausend Stäbe gäbe - 4 und hinter tausend Stäben keine Welt. - 5 Der weiche Gang geschmeidig starker Schritte, - 6 der sich im allerkleinsten Kreise dreht, - 7 ist wie ein Tanz von Kraft um eine Mitte, - 8 in der betäubt ein großer Wille steht. - 9 Nur manchmal schiebt der Vorhang der Pupille - 10 sich lautlos auf –. Dann geht ein Bild hinein, - 11 geht durch der Glieder angespannte Stille – - 12 und hört im Herzen auf zu sein. - „in der betäubt ein großer Wille steht“ (V. 8) - „Dann geht ein Bild hinein“ (V. 10) - „als ob es tausend Stäbe gäbe“ (V. 3) → Lösung: - „in der betäubt ein großer Wille steht“ (V. 8) → widerspricht - „Dann geht ein Bild hinein“ (V. 10) → sagt nichts dazu - „als ob es tausend Stäbe gäbe“ (V. 3) → sagt nichts dazu - verwerfen
   - Nr. 8: Was sagen die Belege zur Hypothese? Entscheide dann. Der Panther bewegt sich wild und unberechenbar, wie in der Freiheit. - 1 Sein Blick ist vom Vorübergehn der Stäbe - 2 so müd geworden, daß er nichts mehr hält. - 3 Ihm ist, als ob es tausend Stäbe gäbe - 4 und hinter tausend Stäben keine Welt. - 5 Der weiche Gang geschmeidig starker Schritte, - 6 der sich im allerkleinsten Kreise dreht, - 7 ist wie ein Tanz von Kraft um eine Mitte, - 8 in der betäubt ein großer Wille steht. - 9 Nur manchmal schiebt der Vorhang der Pupille - 10 sich lautlos auf –. Dann geht ein Bild hinein, - 11 geht durch der Glieder angespannte Stille – - 12 und hört im Herzen auf zu sein. - „Dann geht ein Bild hinein“ (V. 10) - „ist wie ein Tanz von Kraft um eine Mitte“ (V. 7) - „in der betäubt ein großer Wille steht“ (V. 8) → Lösung: - „Dann geht ein Bild hinein“ (V. 10) → sagt nichts dazu - „ist wie ein Tanz von Kraft um eine Mitte“ (V. 7) → widerspricht - „in der betäubt ein großer Wille steht“ (V. 8) → widerspricht - verwerfen
   - Nr. 9: Was sagen die Belege zur Hypothese? Entscheide dann. Im Panther steckt noch viel Kraft und Lebenslust. - 1 Sein Blick ist vom Vorübergehn der Stäbe - 2 so müd geworden, daß er nichts mehr hält. - 3 Ihm ist, als ob es tausend Stäbe gäbe - 4 und hinter tausend Stäben keine Welt. - 5 Der weiche Gang geschmeidig starker Schritte, - 6 der sich im allerkleinsten Kreise dreht, - 7 ist wie ein Tanz von Kraft um eine Mitte, - 8 in der betäubt ein großer Wille steht. - 9 Nur manchmal schiebt der Vorhang der Pupille - 10 sich lautlos auf –. Dann geht ein Bild hinein, - 11 geht durch der Glieder angespannte Stille – - 12 und hört im Herzen auf zu sein. - „in der betäubt ein großer Wille steht“ (V. 8) - „ist wie ein Tanz von Kraft um eine Mitte“ (V. 7) - „so müd geworden, daß er nichts mehr hält“ (V. 2) → Lösung: - „in der betäubt ein großer Wille steht“ (V. 8) → widerspricht - „ist wie ein Tanz von Kraft um eine Mitte“ (V. 7) → stützt - „so müd geworden, daß er nichts mehr hält“ (V. 2) → widerspricht - ändern
-  - Nr. 10: Was sagen die Belege zur Hypothese? Entscheide dann. Die Gefangenschaft lässt die Welt für den Panther immer weiter verschwinden. - 1 Sein Blick ist vom Vorübergehn der Stäbe - 2 so müd geworden, daß er nichts mehr hält. - 3 Ihm ist, als ob es tausend Stäbe gäbe - 4 und hinter tausend Stäben keine Welt. - 5 Der weiche Gang geschmeidig starker Schritte, - 6 der sich im allerkleinsten Kreise dreht, - 7 ist wie ein Tanz von Kraft um eine Mitte, - 8 in der betäubt ein großer Wille steht. - 9 Nur manchmal schiebt der Vorhang der Pupille - 10 sich lautlos auf –. Dann geht ein Bild hinein, - 11 geht durch der Glieder angespannte Stille – - 12 und hört im Herzen auf zu sein. - „so müd geworden, daß er nichts mehr hält“ (V. 2) - „und hört im Herzen auf zu sein“ (V. 12) - „als ob es tausend Stäbe gäbe“ (V. 3) → Lösung: - „so müd geworden, daß er nichts mehr hält“ (V. 2) → stützt - „und hört im Herzen auf zu sein“ (V. 12) → stützt - „als ob es tausend Stäbe gäbe“ (V. 3) → stützt - halten
-- Hier stehen die Nummern 1 bis 10 von 24. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 9 von 24. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe eigene-kette
 
-- Aufgabe: Schreib zur zweiten Strophe von „Der Panther“ eine eigene Kette: eine Beobachtung an Form, Klang oder Bild, den Beleg mit Vers und deine Deutung.
+- Aufgabe: Deine Mitschülerin Sofia hält morgen ein Referat zum „Panther“ und schickt dir ihre Folie zur dritten Strophe. Schreib ihr, was daran nicht trägt, und gib ihr eine bessere Kette: eine Beobachtung, einen Beleg mit Vers und eine Deutung.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Beobachtung benennt etwas, das man im Gedicht sieht oder hört. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
-  - P2 (Inhalt) Der Beleg ist ein wörtliches Zitat mit Versnummer. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
-  - P3 (Inhalt) Die Deutung sagt, was die Beobachtung bedeutet, und erzählt nicht nach. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: **Beobachtung:** In der zweiten Strophe häufen sich Wörter für weiche, kreisende Bewegung. **Beleg:** „Der weiche Gang geschmeidig starker Schritte“ (V. 5) und „im allerkleinsten Kreise“ (V. 6). **Deutung:** Der Panther hat noch Kraft, aber sie findet nur Platz zum Kreisen, weil der Käfig so eng ist.
+  - P1 (Inhalt) „Neugierig hinaus“ passt nicht: Ein Bild geht hinein, kein Blick hinaus, und es „hört im Herzen auf zu sein“ (V. 12). Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
+  - P2 (Inhalt) Sofias Beleg bricht zu früh ab: Der Satz geht weiter bis „und hört im Herzen auf zu sein“ (V. 10–12). Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
+  - P3 (Inhalt) Meine Beobachtung nennt etwas, das man an Form, Klang oder Bild zeigen kann, mein Zitat hat die Versnummer, und meine Deutung folgt daraus. Quelle: [/gedicht/treppe/#regel](../../../gedicht/treppe/#regel)
+  - P4 (Inhalt) „Sehr schön“ ist ein Urteil und keine Deutung. Ich habe es durch eine Aussage über den Panther ersetzt. Quelle: [/gedicht/treppe/#einstieg](../../../gedicht/treppe/#einstieg)
+- Musterantwort: „Neugierig hinaus“ stimmt nicht: Das Bild geht hinein, und du hörst mitten im Satz auf. Besser so: **Beobachtung:** Der letzte Vers ist kürzer als die anderen. **Beleg:** „und hört im Herzen auf zu sein“ (V. 12). **Deutung:** Was der Panther sieht, erreicht ihn nicht mehr; es erlischt, so plötzlich wie der Vers endet. „Sehr schön“ lässt du weg.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-kette](../?via=tutor#eigene-kette)

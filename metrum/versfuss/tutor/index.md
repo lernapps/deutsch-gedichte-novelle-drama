@@ -43,54 +43,47 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Betonte Silben hören und das Versmaß bestimmen.
 
-### Hör genau hin
+Du kennst Vers, Strophe und Reim. Jetzt schaust du in den Vers hinein. Manche Zeilen in Songs, Sprechchören oder
+Gedichten kannst du sofort mitklatschen, andere stolpern. Wenn du weißt, woran das liegt, kannst du zum Beispiel
+einen Spruch für eine Feier so bauen, dass alle im selben Takt mitsprechen.
 
-- Aufgabe `banane` (unten)
+### Zwei Zeilen zum Mitklatschen
 
-### Betont und unbetont
+- Aufgabe `zwei-zeilen` (unten)
 
-Ich kann das Versmaß eines Gedichts bestimmen.
+### Warum die eine Zeile stolpert
 
-Beim Sprechen tragen manche Silben den Ton. Wir schreiben **X** für eine **betonte** und **x** für eine
-**unbetonte** Silbe. Meist ist die Sache klar:
+Beim Sprechen bekommt in jedem Wort mit mehreren Silben eine Silbe mehr Kraft: A-bend, spa-ZIE-ren. Diese Silbe ist
+**betont** (wir schreiben **X**), die anderen sind **unbetont** (**x**). Kleine Wörter wie „am“, „der“ oder „und“
+bleiben meist unbetont. Einsilbige Wörter, die eine Sache, ein Tun oder eine Eigenschaft nennen (**HUND**, **GEHT**),
+sind meist betont. Im Zweifel sprichst du das Wort allein und legst den Ton einmal falsch: Klingt es seltsam, war es
+die falsche Silbe.
 
-- In einem Wort mit mehreren Silben sprichst du eine lauter: GUR-ke, Pa-PIER.
-- Ein Nomen oder Verb mit einer Silbe ist meist betont: **HUND**, **SINGT**.
-- Auch Adjektive und Adverbien wie „still“ oder „gern“ tragen meist den Ton.
-- Ein Artikel, eine Präposition, „und“, „es“ oder ein Hilfsverb wie „ist“ ist oft unbetont: die, in, und.
-
-Lange Wörter haben manchmal noch einen schwächeren Nebenton. Markiere nur die stärkste Silbe.
-
-**Die Probe:** Sprich ein Wort mit mehreren Silben allein und lege den Ton einmal falsch. Klingt es seltsam, war
-es die falsche Silbe. Bei kleinen Wörtern sprichst du den ganzen Vers und klopfst bei jedem starken Ton. Diese
-Schläge machen den **Takt** des Verses.
+In Zeile A wechseln x und X regelmäßig ab. So eine kleine Gruppe, die sich wiederholt, ist der Versfuß, und das
+Muster des ganzen Verses ist sein Versmaß. In Zeile B liegen mal eine, mal zwei unbetonte Silben dazwischen. Darum
+stolpert sie.
 
 - **Versfuß**: Eine kleine Gruppe aus betonten und unbetonten Silben, die sich im Vers wiederholt.
 
 - **Versmaß**: Das Muster des ganzen Verses. Es heißt wie der Versfuß, der sich wiederholt.
 
-Die vier Versfüße. Die betonten Silben sind groß geschrieben, „|“ trennt die Versfüße.:
+Welche vier Versfüße gibt es? In der Tabelle sind die betonten Silben groß geschrieben, „|“ trennt die Versfüße.
+
+Die vier Versfüße mit je einem echten Vers.:
 - Versfuß | Echter Vers
 - **Jambus** x X | der MOND | ist AUF | ge-GAN | gen (Claudius)
 - **Trochäus** X x | FREU-de, | SCHÖ-ner | GÖT-ter | FUN-ken (Schiller)
 - **Daktylus** X x x | EH-ret die | FRAU-en! Sie | FLECH-ten und | WE-ben (Schiller)
 - **Anapäst** x x X | und es WAL | let und SIE | det und BRAU | set und ZISCHT (Schiller)
 
-**Beispiel: So gehst du vor**
+Der letzte Versfuß darf unvollständig sein, oder eine unbetonte Silbe steht über, wie bei „ge-GAN-gen“. Setze nie
+einfach abwechselnd x und X, ohne zu sprechen: Dann übersiehst du die zwei unbetonten Silben beim Daktylus und beim
+Anapäst.
 
-Vers: „Mein Opa backt ein Brot.“
+Ein Versfuß hat keine feste Stimmung: Wie er wirkt, sagst du immer mit den Wörtern zusammen.
 
-1. Silben: Mein·O·pa·backt·ein·Brot
-2. Betonung: x X x X x X
-3. Gruppen: x X | x X | x X. Immer unbetont, dann betont: ein **Jambus**.
-
-Der letzte Versfuß darf unvollständig sein, oder eine unbetonte Silbe steht über. In „Ehret die Frauen! Sie
-flechten und weben“ fehlt am Ende eine unbetonte Silbe. Trotzdem ist es ein Daktylus.
-
-**Merke: Der typische Fehler**
-
-Wer einfach abwechselnd x X x X setzt, ohne zu sprechen, liegt oft daneben. Beim Daktylus liegen **zwei**
-unbetonte Silben zwischen zwei betonten.
+**Merke:** Sprich den Vers normal. Zähle dann, wie viele unbetonte Silben zwischen zwei betonten liegen und womit er
+beginnt.
 
 ### Übung
 
@@ -112,17 +105,17 @@ Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
 
 - Aufgabe `takt-wirkt` (unten)
 
-### Aufgabe banane
+### Aufgabe zwei-zeilen
 
-- Aufgabe: Sprich „Banane“ laut. Welche Silbe klingt am lautesten und längsten?
+- Aufgabe: Sprich beide Zeilen und klatsche bei jeder lauten Silbe: A) „Am Abend geht der Mond spazieren.“ B) „Am Abend geht spazieren der Mond.“ Wo liegt zwischen zwei Klatschern immer gleich viel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ba – Sag einmal BA-nane. Das klingt fremd. Ganz normal sprichst du Ba-NA-ne.
-  - ✓ na – Ba-NA-ne. Diese Silbe ist betont, die anderen sind unbetont.
-  - ✗ ne – Sag einmal Bana-NE. So spricht niemand. Das lauteste Stück ist in der Mitte.
-- Lösung: na
-- Erklärung: In jedem Wort mit mehreren Silben klingt eine am stärksten. Aus diesen Tönen entsteht beim Sprechen der Takt eines Verses.
-- Link: [../?via=tutor#banane](../?via=tutor#banane)
+  - ✓ Nur in Zeile A. – am A-bend GEHT der MOND spa-ZIE-ren: Zwischen zwei lauten Silben liegt immer genau eine leise.
+  - ✗ Nur in Zeile B. – In B liegt zwischen „A“ und „geht“ eine leise Silbe, zwischen „zie“ und „Mond“ aber zwei.
+  - ✗ In beiden Zeilen. – Klatsche B noch einmal: am A-bend GEHT spa-ZIE-ren der MOND. Vor „Mond“ liegen zwei leise Silben.
+- Lösung: Nur in Zeile A.
+- Erklärung: Gleiche Abstände zwischen den lauten Silben machen den Takt, den du mitklatschen kannst.
+- Link: [../?via=tutor#zwei-zeilen](../?via=tutor#zwei-zeilen)
 
 ### Aufgabe wort-betonen
 
@@ -160,9 +153,9 @@ Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
 - Aufgabe: Ein Vers hat das Muster X x x X x x X x x X. Welcher Versfuß ist das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Daktylus – X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Der letzte Versfuß ist unvollständig: Ihm fehlen zwei Silben.
   - ✗ Jambus – Beim Jambus wechselt x X. Hier stehen zwei unbetonte Silben zwischen den X.
   - ✗ Anapäst – Der Anapäst beginnt mit zwei x: x x X. Dieser Vers beginnt mit X.
-  - ✓ Daktylus – X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Der letzte Versfuß ist unvollständig: Ihm fehlen zwei Silben.
   - ✗ Trochäus – Beim Trochäus steht nur eine unbetonte Silbe zwischen zwei X.
 - Lösung: Daktylus
 - Erklärung: Teile die Silben in Gruppen und zähle, wie viele unbetonte Silben zu einem X gehören und wo der Vers beginnt.
@@ -276,9 +269,9 @@ Zum Schluss echte Verse aus Gedichten. Danach fragst du, was ein Takt bewirkt.
 - Aufgabe: In „Würde der Frauen“ steht „Himmlische Rosen ins irdische Leben“ (Daktylus), später „Schweift des Mannes wilde Kraft“. Welche Deutung passt zum Takt der zweiten Zeile?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen. – SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter.
   - ✗ Der Trochäus klingt in jedem Gedicht traurig, deshalb ist die zweite Zeile ganz klar als Klagelied gemeint. – Ein Versfuß hat keine feste Stimmung. Die Wirkung entsteht erst mit den Wörtern zusammen.
   - ✗ Der Takt bleibt gleich wie vorher, deshalb ändert sich an der Wirkung nichts. – Sprich beide Zeilen und klopf mit: Erst liegen zwei unbetonte Silben zwischen den Schlägen, dann nur eine.
+  - ✓ Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen. – SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter.
 - Lösung: Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen.
 - Erklärung: Der Dichter wechselt den Takt. Die Wirkung erklärt man immer mit Takt und Wortsinn zusammen.
 - Link: [../?via=tutor#takt-wirkt](../?via=tutor#takt-wirkt)

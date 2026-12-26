@@ -43,37 +43,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Versmaß umbauen und sehen, was ein Vers bewirkt, der aus dem Takt fällt.
 
-### Stell die Wörter um
+Auf der letzten Seite hast du Verse bestimmt, die im Takt bleiben. Schreibst du selbst einen Spruch, holpert aber
+schnell eine Zeile. Und manchmal fällt ein Dichter mit Absicht aus dem Takt. Wenn du beides unterscheiden kannst,
+reparierst du den Holperer und lässt den gewollten Bruch stehen.
 
-- Aufgabe `anfang-betont` (unten)
+### Und dann: nichts
 
-### Takt bauen und brechen
+Sprich diese drei Zeilen und klatsche mit:
 
-Ich kann einen Vers in ein anderes Versmaß umbauen und eine Abweichung vom Takt erklären.
+es tickt die Uhr im stillen Haus,\
+es tickt die Uhr im leeren Saal,\
+dann nichts.
 
-**Umbauen:** Stell Wörter um, streich sie oder tausch sie gegen Wörter mit mehr oder weniger Silben. Dann
-sprich den Vers und klopf mit.
+- Aufgabe `uhr-bruch` (unten)
 
-- Jambus: „Der Regen klopft ans Dach.“ (x X | x X | x X)
-- Trochäus: „Regen klopft ans alte Dach.“ (X x | X x | X x | X)
+### Umbauen und brechen
 
-**Brechen:** Eine Strophe hat meist ein Muster: gleicher Versfuß, ähnlich viele Silben. Ein Vers, der davon
-**abweicht**, fällt auf: Er ist zum Beispiel kürzer oder setzt den Ton anders.
+Die Uhr in den ersten Zeilen tickt regelmäßig, so wie der Takt. Dann bricht der Vers ab, und auch in der Zeile ist
+plötzlich „nichts“ mehr. Form und Inhalt passen zusammen. Eine solche Abweichung heißt **Bruch**.
 
-**Beispiel: So gehst du vor**
+Umgekehrt kannst du einen holpernden Vers reparieren: Stell Wörter um, streiche sie oder tausche sie gegen Wörter mit
+mehr oder weniger Silben. Aus dem Jambus „Der Regen klopft ans Dach“ wird zum Beispiel der Trochäus „Regen klopft ans
+alte Dach“, weil er jetzt ohne die unbetonte Silbe beginnt.
 
-1. Versmaß der Strophe bestimmen.
-2. Silben jedes Verses zählen.
-3. Abweichenden Vers suchen.
-4. Fragen: Was steht in diesem Vers? Passt die Abweichung zum Inhalt?
+Um einen Bruch zu finden, bestimme zuerst das Versmaß der Strophe und zähle die Silben. Dann frag beim abweichenden
+Vers, was darin steht.
 
-Beispiel: Alle Verse haben acht Silben, einer hat nur fünf. Nach ihm entsteht eine Pause. Sagt der Vers
-etwas vom Warten oder Stocken, passt die Pause dazu.
-
-**Merke: Der typische Fehler**
-
-„Der Vers ist kürzer, also ist er wichtig“ reicht nicht. Sag, **was** die Abweichung an dieser Stelle zum
-Sinn beiträgt.
+**Merke:** Eine Abweichung deutest du immer mit dem, was der Vers sagt. Passt sie zu nichts im Inhalt, ist sie wohl
+nur ein Holperer.
 
 ### Übung
 
@@ -100,17 +97,17 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 
 - Aufgabe `eigener-vers` (unten)
 
-### Aufgabe anfang-betont
+### Aufgabe uhr-bruch
 
-- Aufgabe: Sprich alle drei Sätze. Welcher beginnt mit einer betonten Silbe?
+- Aufgabe: Was passiert in der letzten Zeile?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Am Morgen kräht der Hahn. – am MOR-gen: Der Satz beginnt mit dem kleinen Wort „am“, der Ton kommt erst danach.
-  - ✓ Morgens kräht der Hahn. – MOR-gens: Die erste Silbe trägt den Ton. Ein Wort weniger am Anfang, und der Takt ist ein anderer.
-  - ✗ Der Hahn kräht am Morgen. – der HAHN: Der Artikel ist unbetont, der Ton kommt auf der zweiten Silbe.
-- Lösung: Morgens kräht der Hahn.
-- Erklärung: Schon ein umgestelltes oder gestrichenes Wort ändert, ob ein Vers betont oder unbetont beginnt.
-- Link: [../?via=tutor#anfang-betont](../?via=tutor#anfang-betont)
+  - ✗ Der Takt wird schneller. – Schneller wird nichts: Die Zeile ist nach zwei Silben zu Ende.
+  - ✗ Der Takt bleibt ganz gleich. – Zähle die Silben: Die ersten beiden Zeilen haben acht, die letzte zwei.
+  - ✓ Der Vers hört früh auf. – Acht Silben, acht Silben, dann nur zwei. Nach „nichts“ entsteht eine Pause.
+- Lösung: Der Vers hört früh auf.
+- Erklärung: Wo eine Zeile vom Muster abweicht, stockst du beim Sprechen. Genau dort schaut man hin.
+- Link: [../?via=tutor#uhr-bruch](../?via=tutor#uhr-bruch)
 
 ### Aufgabe versmass-umbau
 
@@ -192,14 +189,14 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 
 ### Aufgabe umbau-schritt
 
-- Aufgabe: „Die Katze läuft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?
+- Aufgabe: „Der Vater schläft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Katzen laufen gern im Garten. – KAT-zen LAU-fen GERN im GAR-ten.
-  - ✗ Die Katze läuft durch den Garten. – „Die“ bleibt unbetont.
-  - ✗ Am Abend läuft die Katze im Garten. – „Am“ ist unbetont.
-  - ✗ Und wieder läuft die Katze im Garten. – „Und“ ist unbetont.
-- Lösung: Katzen laufen gern im Garten.
+  - ✓ Väter schlafen gern im Garten. – VÄ-ter SCHLA-fen GERN im GAR-ten.
+  - ✗ Der Vater schläft in seinem Garten. – „Der“ bleibt unbetont.
+  - ✗ Am Abend schläft der Vater im Garten. – „Am“ ist unbetont.
+  - ✗ Und wieder schläft der Vater im Garten. – „Und“ ist unbetont.
+- Lösung: Väter schlafen gern im Garten.
 - Erklärung: Ohne die unbetonte erste Silbe beginnt der Vers mit X.
 - Link: [../?via=tutor#umbau-schritt](../?via=tutor#umbau-schritt)
 
@@ -210,8 +207,8 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Trochäus – Sprich „sich LAUT-los AUF“: Der Vers beginnt unbetont.
   - ✗ Daktylus – Zwischen zwei Tönen liegt hier nur eine unbetonte Silbe.
-  - ✓ Jambus – sich LAUT | los AUF | dann GEHT | ein BILD | hin-EIN: immer x X.
   - ✗ Anapäst – Zwischen zwei Tönen liegt hier nur eine unbetonte Silbe.
+  - ✓ Jambus – sich LAUT | los AUF | dann GEHT | ein BILD | hin-EIN: immer x X.
 - Lösung: Jambus
 - Erklärung: Teile den Vers in Gruppen. Wiederholt sich x X, ist es ein Jambus.
 - Link: [../?via=tutor#panther-mass](../?via=tutor#panther-mass)
@@ -221,8 +218,8 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 - Aufgabe: Zähle genau: Wie viele Silben hat der vierte Vers der Strophe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ acht – Die anderen Verse haben zehn oder elf.
   - ✗ neun – Zähle jede Silbe mit den Fingern.
+  - ✓ acht – Die anderen Verse haben zehn oder elf.
   - ✗ zehn – So lang ist der zweite Vers.
   - ✗ elf – So lang sind Vers eins und drei.
 - Lösung: acht
@@ -234,8 +231,8 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 - Aufgabe: Was trägt der kurze letzte Vers zum Sinn der Strophe bei?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause. – Der Vers endet, bevor du es erwartest, und er sagt, dass etwas aufhört. Takt und Sinn passen zusammen.
   - ✗ Er wird plötzlich schneller und zeigt damit, dass der Panther am Ende wild aus dem Käfig losspringt. – Von einem Sprung steht nichts da. Der Vers sagt: Das Bild „hört auf zu sein“.
+  - ✓ Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause. – Der Vers endet, bevor du es erwartest, und er sagt, dass etwas aufhört. Takt und Sinn passen zusammen.
   - ✗ Er wechselt zum Daktylus und klingt deshalb fröhlich wie ein Tanz. – Klopf mit: „und HÖRT im HER-zen AUF zu SEIN“ bleibt ein Jambus.
   - ✗ Er ist kürzer, damit sich die Strophe am Ende reimt. – Der Reim „hinein – sein“ entsteht durch die Wörter am Ende, nicht durch die Zahl der Silben.
 - Lösung: Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause.
@@ -244,13 +241,15 @@ Jetzt die dritte Strophe aus „Der Panther“. Ein Panther läuft im Käfig ein
 
 ### Aufgabe eigener-vers
 
-- Aufgabe: Schreib zwei Verse über etwas, das du heute gesehen hast. Der erste soll ein klares Versmaß haben. Der zweite soll an einer Stelle davon abweichen. Markiere x und X und sag in einem Satz, was die Abweichung bewirkt.
+- Aufgabe: Deine Freundin Nele schreibt einen Spruch, den ihr am letzten Tag vor den Ferien gemeinsam sprechen wollt. Sie fragt: „Zeile 3 und Zeile 4 holpern beide. Soll ich beide ändern?“ Antworte ihr: Was änderst du, was nicht, und warum? Schreib für jede Zeile, die du änderst, einen neuen Vers.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du hast jede Silbe mit x oder X markiert und das Versmaß benannt. Quelle: [/metrum/versfuss/#regel](../../../metrum/versfuss/#regel)
-  - P2 (Inhalt) Die Betonung entspricht der, mit der du die Wörter normal sprichst. Quelle: [/metrum/versfuss/#regel](../../../metrum/versfuss/#regel)
-  - P3 (Inhalt) Der zweite Vers weicht an einer erkennbaren Stelle vom ersten ab. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
-  - P4 (Inhalt) Dein Satz sagt, was die Abweichung zum Inhalt beiträgt. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
-- Musterantwort: Eine mögliche Lösung, beides über den Bus: 1. „Der Bus kommt jeden Morgen an.“ x X | x X | x X | x X: ein Jambus. 2. „Heute nicht.“ X x X: Der Vers beginnt betont und ist viel kürzer. Wirkung: Der regelmäßige Takt passt zur Gewohnheit. Der kurze Vers bricht ab, so wie das Warten.
+  - P1 (Inhalt) Zeile 1 und 2 sind Jamben mit acht Silben. Sie geben den Takt vor. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
+  - P2 (Inhalt) Zeile 3 hält keinen Takt: Zwischen den betonten Silben liegen mal eine, mal mehr unbetonte, und der Inhalt braucht das nicht. Sie muss geändert werden. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
+  - P3 (Inhalt) Mein neuer Vers beginnt unbetont und wechselt x X, etwa „Kein Wecker klingelt morgens mehr“. Quelle: [/metrum/versfuss/#regel](../../../metrum/versfuss/#regel)
+  - P4 (Inhalt) Zeile 4 „Stille.“ bleibt: Der kurze Vers macht eine Pause, und das passt zu dem, was er sagt. Quelle: [/metrum/umbauen-und-brechen/#regel](../../../metrum/umbauen-und-brechen/#regel)
+- Musterantwort: Ändere nur Zeile 3. Die ersten beiden Zeilen sind Jamben: x X x X x X x X. Zeile 3 gerät aus dem Takt, etwa bei „dann nie mehr der Wecker“, ohne dass der Inhalt das verlangt. Neu: „Kein Wecker klingelt morgens mehr.“ Zeile 4 bleibt, wie sie ist: „Stille.“ ist mit Absicht kurz, danach wird es still, so wie das Wort sagt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-vers](../?via=tutor#eigener-vers)

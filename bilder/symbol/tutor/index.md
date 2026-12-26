@@ -43,27 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Symbol von einer Metapher unterscheiden und in einem Gedicht finden.
 
+Bei den Figuren ging es um den Bau von Sätzen. Manchmal trägt aber ein einzelnes Ding die Bedeutung. In Filmen kennst
+du das: Jemand nimmt einen Ring ab, und du weißt, dass etwas zu Ende geht, ohne dass es jemand sagt. Wenn du solche Dinge erkennst, verstehst du, was eine Geschichte meint, aber nicht ausspricht.
+
 ### Mehr als ein Ding
 
 - Aufgabe `tor` (unten)
 
-### Symbol und Metapher
+### Da sein und mehr bedeuten
 
-Ich kann ein Symbol in einem Text finden und von einer Metapher unterscheiden.
+Das Tor ist wirklich da: Die Frau steht davor. Weil sie so lange davorsteht und dann geht, sagt es noch mehr. So ein
+Ding ist ein **Symbol**. Anders bei „Ihre Wangen sind zwei Rosen“: Dort liegt keine Rose herum, „Rosen“ ist nur ein
+Bild für die Farbe. Das ist eine **Metapher**.
 
-**Die Probe:** Ist das Ding in der Szene wirklich da?
+Nicht jedes Ding, das vorkommt, ist ein Symbol. Eine Rose, die bloß auf dem Tisch steht, ist erst einmal eine Rose.
+Du brauchst ein Zeichen im Text, dass sie für mehr steht: Sie wird lange angesehen, immer wieder genannt oder mit
+Gefühlen verbunden.
+
+**Merke:** Frag zuerst, ob das Ding in der Szene wirklich da ist, und dann, welche Stellen zeigen, dass es für mehr
+steht.
 
 - **Symbol**: Ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht, etwa eine Taube für Frieden.
-
-Die Probe an zwei Sätzen.:
-- Satz | Ist das Ding da? | Was ist es?
-- Sie pflückt eine Rose und gibt sie ihm. | Ja | Symbol, etwa für Liebe
-- Ihre Wangen sind zwei Rosen. | Nein, keine Blumen | Metapher
-
-**Merke: Der typische Fehler**
-
-Jedes Bild „Symbol“ nennen. Ohne Ding in der Szene ist es eine Metapher. Und: Die Bedeutung muss zum Text
-passen. Belege sie mit zwei Stellen.
 
 ### Übung
 
@@ -79,8 +79,6 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 
 - Aufgabe `segel-deutung` (unten)
 
-- Aufgabe `segel-erklaeren` (unten)
-
 - Aufgabe `eigenes-symbol` (unten)
 
 ### Aufgabe tor
@@ -92,7 +90,7 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
   - ✗ Für die Müdigkeit, die sie am Abend spürt – Von Müdigkeit steht nichts da. Auffällig ist, dass sie lange vor dem Tor steht.
   - ✗ Für das Haus dahinter, in dem sie wohnt – Manchmal ja. Hier bleibt sie aber lange davor stehen, das macht es bedeutsam.
 - Lösung: Für einen Weg, der ihr versperrt ist
-- Erklärung: Ein Ding, das auffällig oft oder lange vorkommt, kann für mehr stehen.
+- Erklärung: Ein Ding, das auffällig lange oder oft vorkommt, kann für mehr stehen.
 - Link: [../?via=tutor#tor](../?via=tutor#tor)
 
 ### Aufgabe symbol-oder-metapher
@@ -151,17 +149,18 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
   - Nr. 45: Bei jedem Satz geht es um etwas, das mehr bedeutet als das Wort. Frag dich: Ist das Ding in der Szene wirklich da? Symbol · Metapher - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. - Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist. - Er steht vor dem Gartentor seiner Kindheit. Es ist verschlossen, und er hat keinen Schlüssel mehr. - Vor der Tür hängt ein welker Kranz. - Sie gibt den Schlüssel zurück. - Mein Onkel ist ein alter Fuchs. → Lösung: - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. → Symbol - Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist. → Symbol - Er steht vor dem Gartentor seiner Kindheit. Es ist verschlossen, und er hat keinen Schlüssel mehr. → Symbol - Vor der Tür hängt ein welker Kranz. → Symbol - Sie gibt den Schlüssel zurück. → Symbol - Mein Onkel ist ein alter Fuchs. → Metapher
   - Nr. 46: Bei jedem Satz geht es um etwas, das mehr bedeutet als das Wort. Frag dich: Ist das Ding in der Szene wirklich da? Symbol · Metapher - Mein Onkel ist ein alter Fuchs. - Am Abend zieht sie den Ring ab und legt ihn in die Schublade. - Er zerreißt das Foto. - Sie gibt den Schlüssel zurück. - Zwischen uns steht eine Mauer. - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. → Lösung: - Mein Onkel ist ein alter Fuchs. → Metapher - Am Abend zieht sie den Ring ab und legt ihn in die Schublade. → Symbol - Er zerreißt das Foto. → Symbol - Sie gibt den Schlüssel zurück. → Symbol - Zwischen uns steht eine Mauer. → Metapher - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. → Symbol
   - Nr. 47: Bei jedem Satz geht es um etwas, das mehr bedeutet als das Wort. Frag dich: Ist das Ding in der Szene wirklich da? Symbol · Metapher - Sie gibt den Schlüssel zurück. - Mein Onkel ist ein alter Fuchs. - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. - Erst beim gemeinsamen Kochen am Abend brach zwischen den beiden das Eis. - Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist. - Vor der Tür hängt ein welker Kranz. → Lösung: - Sie gibt den Schlüssel zurück. → Symbol - Mein Onkel ist ein alter Fuchs. → Metapher - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. → Symbol - Erst beim gemeinsamen Kochen am Abend brach zwischen den beiden das Eis. → Metapher - Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist. → Symbol - Vor der Tür hängt ein welker Kranz. → Symbol
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 48: Bei jedem Satz geht es um etwas, das mehr bedeutet als das Wort. Frag dich: Ist das Ding in der Szene wirklich da? Symbol · Metapher - Erst beim gemeinsamen Kochen am Abend brach zwischen den beiden das Eis. - Vor der Tür hängt ein welker Kranz. - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. - Als der Streit endet, geht er ans Fenster und zieht die Vorhänge auf. - Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist. - Zwischen uns steht eine Mauer. → Lösung: - Erst beim gemeinsamen Kochen am Abend brach zwischen den beiden das Eis. → Metapher - Vor der Tür hängt ein welker Kranz. → Symbol - Auf dem leeren Stuhl der Oma liegt seit ihrem Tod eine Rose. → Symbol - Als der Streit endet, geht er ans Fenster und zieht die Vorhänge auf. → Symbol - Am Fenster brennt die ganze Nacht eine Kerze für den Bruder, der noch nicht zurück ist. → Symbol - Zwischen uns steht eine Mauer. → Metapher
+- Hier stehen die Nummern 1 bis 48 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe segel-ding
 
 - Aufgabe: Lies das Gedicht unten. Woran merkt man, dass die Segel mehr sein könnten als Stoff am Mast?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ihnen werden Wünsche und Gefühle zugeschrieben. – „Begehrt“, „verlangt“, „Empfinden“: So spricht man von Menschen.
+  - ✓ Ihnen werden Wünsche und Gefühle zugeschrieben. – Achte auf die zweite und dritte Strophe: So spricht man sonst von Menschen.
   - ✗ Sie werden vor einer blauen Bucht gesehen. – Ein Hintergrund allein gibt einem Ding keine weitere Bedeutung.
   - ✗ Sie werden vom Wind gefüllt und gewölbt. – Das tut jedes Segel. Das ist noch nichts Besonderes.
-  - ✗ Sie kommen in jeder Strophe vor. – Wie oft etwas vorkommt, sagt noch nicht, wofür es steht.
+  - ✗ Die Verse über sie reimen sich. – Reime haben viele Gedichte. Das sagt noch nichts über die Segel.
 - Lösung: Ihnen werden Wünsche und Gefühle zugeschrieben.
 - Erklärung: Fällt ein Ding so auf, prüfe, ob es für mehr steht.
 - Link: [../?via=tutor#segel-ding](../?via=tutor#segel-ding)
@@ -176,7 +175,7 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?segel-markieren=n&via=tutor#segel-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 9: „Begehrt eins zu hasten,“ - Z. 11: „Verlangt eins zu rasten,“
+  - Nr. 1: Markiere die beiden Verse, in denen ein Segel etwas will wie ein Mensch. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 9: „Begehrt eins zu hasten,“ - Z. 11: „Verlangt eins zu rasten,“
   - Nr. 2: Markiere das Nomen, das von Gefühlen spricht. Zwei Segel erhellend Die tiefblaue Bucht! Zwei Segel sich schwellend Zu ruhiger Flucht! Wie eins in den Winden Sich wölbt und bewegt, Wird auch das Empfinden Des andern erregt. Begehrt eins zu hasten, Das andre geht schnell, Verlangt eins zu rasten, Ruht auch sein Gesell. → Lösung: - Z. 7: „Empfinden“
 
 ### Aufgabe segel-da
@@ -184,9 +183,9 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 - Aufgabe: Sind die Segel in dem Gedicht wirklich da?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, zwei Segel fahren auf der Bucht. – „Zwei Segel erhellend die tiefblaue Bucht“: Sie sind da. Dann erst steht etwas Größeres dahinter.
   - ✗ Nein, „Segel“ steht nur für zwei Herzen. – Die erste Strophe beschreibt eine Bucht mit zwei Segeln. Sie sind sichtbar.
   - ✗ Nein, „Segel“ ist ein Vergleich mit „wie“. – „Wie eins in den Winden sich wölbt“ vergleicht das zweite Segel nicht mit etwas anderem, es sagt nur: So wie das eine, so das andere.
+  - ✓ Ja, zwei Segel fahren auf der Bucht. – „Zwei Segel erhellend die tiefblaue Bucht“: Sie sind da. Dann erst steht etwas Größeres dahinter.
   - ✗ Ja, aber sie bedeuten nichts weiter. – Dann bliebe offen, warum sie „Empfinden“ haben und etwas verlangen.
 - Lösung: Ja, zwei Segel fahren auf der Bucht.
 - Erklärung: Die Segel sind da und stehen zugleich für mehr. Das macht sie zum Symbol.
@@ -197,36 +196,24 @@ Jetzt ein Gedicht von Conrad Ferdinand Meyer. *Erhellend* heißt hier, die Segel
 - Aufgabe: Wofür stehen die beiden Segel am ehesten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Für zwei Menschen, die sich im Gleichklang bewegen – Was eins will, will das andere: hasten und rasten. Und „Empfinden“ spricht von Gefühlen.
   - ✗ Für zwei Boote, die um die Wette fahren – Vom Wettkampf steht nichts da. Die Boote bewegen sich gemeinsam.
   - ✗ Für einen Sturm, der die Bucht gefährdet – Die Fahrt ist „ruhig“.
   - ✗ Für einen Menschen, der sich nicht entscheiden kann – Es sind zwei, und sie tun dasselbe.
+  - ✓ Für zwei Menschen, die sich im Gleichklang bewegen – Was eins will, will das andere: hasten und rasten. Und „Empfinden“ spricht von Gefühlen.
 - Lösung: Für zwei Menschen, die sich im Gleichklang bewegen
 - Erklärung: Die Deutung stützt sich auf zwei Stellen. „Empfinden“ und „Gesell“ sprechen von Menschen.
 - Link: [../?via=tutor#segel-deutung](../?via=tutor#segel-deutung)
 
-### Aufgabe segel-erklaeren
-
-- Aufgabe: Erkläre in drei Sätzen, wofür die beiden Segel stehen. Belege mit zwei Versen.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du sagst, dass die Segel im Gedicht wirklich da sind. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-  - P2 (Inhalt) Du sagst, wofür sie außerdem stehen. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-  - P3 (Inhalt) Zwei Verse sind wörtlich zitiert und passen zu deiner Deutung. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: Die Segel fahren wirklich auf der Bucht. Sie stehen außerdem für zwei Menschen, die sich aufeinander einstimmen, weil das eine „begehrt“ und „verlangt“, was auch das andere tut: „Begehrt eins zu hasten“ und „Verlangt eins zu rasten“. Das Wort „Gesell“ zeigt, dass sie zusammengehören.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#segel-erklaeren](../?via=tutor#segel-erklaeren)
-
 ### Aufgabe eigenes-symbol
 
-- Aufgabe: Schreib drei bis fünf Sätze über einen Abschied. Ein Gegenstand kommt wirklich vor und steht zugleich für mehr. Schreib darunter in zwei Sätzen, wofür er steht und welche Stellen das zeigen.
+- Aufgabe: Deine Freundin Mira hat eine Filmszene geschrieben und fragt: „Ich habe drei Symbole eingebaut: die Klingel, die Kartons und die leere Seite. Stimmt das?“ Antworte ihr zu jedem der drei in ein bis zwei Sätzen.
+- Material:
+
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Gegenstand ist in deiner Szene wirklich da. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-  - P2 (Inhalt) Du sagst, wofür er steht. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-  - P3 (Inhalt) Zwei Stellen in deiner Szene zeigen diese Bedeutung. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
-  - P4 (Form) Ganze Sätze mit einer Begründung (weil …).
-- Musterantwort: Eine mögliche Lösung: „Am Bahnsteig hält er ihren alten Hausschlüssel noch in der Hand. Sie hat ihn nicht zurückverlangt. Als der Zug anfährt, schließt er die Faust um ihn.“ Der Schlüssel steht für das gemeinsame Zuhause, das er noch nicht loslassen will. Das zeigen die Stellen „noch in der Hand“ und „schließt er die Faust“.
+  - P1 (Inhalt) Klingel: Sie ist da und steht für mehr, etwa für den Opa. Zwei Stellen zeigen das: Jana legt sie aufs Fensterbrett und läutet sie abends leise. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
+  - P2 (Inhalt) „Leere Seite“: Das ist eine Metapher. In der Szene gibt es keine Seite, gemeint ist die kahle Wand oder ein Neuanfang. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
+  - P3 (Inhalt) Kartons: Sie sind da, aber keine Stelle zeigt, dass sie für mehr stehen. Wer sie trotzdem Symbol nennt, muss eine solche Stelle zeigen. Quelle: [/bilder/symbol/#regel](../../../bilder/symbol/#regel)
+- Musterantwort: Die Klingel ist ein Symbol: Sie liegt wirklich im Zimmer, und weil Jana sie aufs Fensterbrett legt und abends in der Stille läutet, steht sie für die Erinnerung an den Opa. Die „leere Seite“ ist eine Metapher, denn es gibt keine Seite; die Mutter meint die kahle Wand. Die Kartons sind nur Kartons: Jana räumt sie weg, mehr sagt die Szene nicht.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-symbol](../?via=tutor#eigenes-symbol)
