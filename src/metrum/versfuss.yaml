@@ -20,12 +20,12 @@ blocks:
         id: zwei-zeilen
         text: "Sprich beide Zeilen und klatsche bei jeder lauten Silbe: A) „Am Abend geht der Mond spazieren.“ B) „Am Abend spaziert dann der Mond.“ Wo liegt zwischen zwei Klatschern immer gleich viel?"
         options:
-          - text: "Nur in Zeile B."
-            correct: false
-            info: "In B liegt zwischen „A“ und „ziert“ eine leise Silbe mehr als zwischen „A“ und „Am“: A-bend spa-ZIERT."
           - text: "Nur in Zeile A."
             correct: true
             info: "am A-bend GEHT der MOND spa-ZIE-ren: Zwischen zwei lauten Silben liegt immer genau eine leise."
+          - text: "Nur in Zeile B."
+            correct: false
+            info: "In B liegt zwischen „A“ und „ziert“ eine leise Silbe mehr als zwischen „A“ und „Am“: A-bend spa-ZIERT."
           - text: "In beiden Zeilen."
             correct: false
             info: "Klatsche B noch einmal: a-BEND spa-ZIERT dann der MOND. Die Abstände sind nicht überall gleich."
@@ -100,15 +100,15 @@ blocks:
         id: fuss-muster
         text: "Ein Vers hat das Muster X x x X x x X x x X. Welcher Versfuß ist das?"
         options:
+          - text: Daktylus
+            correct: true
+            info: "X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Der letzte Versfuß ist unvollständig: Ihm fehlen zwei Silben."
           - text: Jambus
             correct: false
             info: "Beim Jambus wechselt x X. Hier stehen zwei unbetonte Silben zwischen den X."
           - text: Anapäst
             correct: false
             info: "Der Anapäst beginnt mit zwei x: x x X. Dieser Vers beginnt mit X."
-          - text: Daktylus
-            correct: true
-            info: "X x x | X x x | X x x | X: eine betonte, dann zwei unbetonte Silben. Der letzte Versfuß ist unvollständig: Ihm fehlen zwei Silben."
           - text: Trochäus
             correct: false
             info: "Beim Trochäus steht nur eine unbetonte Silbe zwischen zwei X."
@@ -153,13 +153,13 @@ blocks:
           In „Würde der Frauen“ steht „Himmlische Rosen ins irdische Leben“ (Daktylus), später „Schweift des Mannes wilde Kraft“.
           Welche Deutung passt zum Takt der zweiten Zeile?
         options:
-          - text: Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen.
-            correct: true
-            info: "SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter."
           - text: Der Trochäus klingt in jedem Gedicht traurig, deshalb ist die zweite Zeile ganz klar als Klagelied gemeint.
             correct: false
             info: "Ein Versfuß hat keine feste Stimmung. Die Wirkung entsteht erst mit den Wörtern zusammen."
           - text: Der Takt bleibt gleich wie vorher, deshalb ändert sich an der Wirkung nichts.
             correct: false
             info: "Sprich beide Zeilen und klopf mit: Erst liegen zwei unbetonte Silben zwischen den Schlägen, dann nur eine."
+          - text: Der Trochäus ist knapper und drängt vorwärts, das passt zum ruhelosen Schweifen.
+            correct: true
+            info: "SCHWEIFT des MAN-nes WIL-de KRAFT: Zwischen zwei Tönen liegt nur eine Silbe. Der Takt wird härter."
         explanation: Der Dichter wechselt den Takt. Die Wirkung erklärt man immer mit Takt und Wortsinn zusammen.

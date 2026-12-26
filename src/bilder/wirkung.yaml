@@ -94,15 +94,15 @@ blocks:
         id: ohne-gruss
         text: "„Er ging ohne Gruß, ohne Jacke, ohne Blick zurück.“ Was bewirkt die Anapher?"
         options:
-          - text: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
-            correct: true
-            info: "Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt."
           - text: "Sie zeigt, dass er sich alles genau überlegt hat und bald zurückkommt."
             correct: false
             info: "Davon steht nichts im Satz."
           - text: Sie zeigt, dass der Abschied gründlich vorbereitet war.
             correct: false
             info: "Wer alles vorbereitet, lässt nicht Gruß, Jacke und Blick weg."
+          - text: Sie betont, wie viel ihm fehlt oder wie überstürzt er geht.
+            correct: true
+            info: "Dreimal „ohne“ zeigt: Er lässt alles weg. Der Abschied wirkt hastig oder kalt."
           - text: Sie steigert die drei Teile von wenig zu viel.
             correct: false
             info: "Die Wiederholung von „ohne“ ist die Anapher. Ob es stärker wird, ist eine andere Figur."
@@ -111,12 +111,12 @@ blocks:
         id: gestern-heute
         text: "„Gestern noch reich, heute bettelarm.“ Was bewirkt die Antithese?"
         options:
-          - text: "Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr."
-            correct: false
-            info: "Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber."
           - text: Sie stellt früher und jetzt nebeneinander und zeigt, wie tief der Fall ist.
             correct: true
             info: "gestern – heute, reich – bettelarm: Der Sprung ist groß und geschieht an einem Tag."
+          - text: "Sie zählt nacheinander auf, was jemand früher alles besessen hat und heute nicht mehr."
+            correct: false
+            info: "Aufgezählt wird nichts. Zwei Zustände stehen sich gegenüber."
           - text: Sie macht die Aussage unsicher.
             correct: false
             info: "Der Satz ist sehr bestimmt."
@@ -131,26 +131,26 @@ blocks:
           - text: "Er will wirklich wissen, mit wem Marinelli gerade scherzt."
             correct: false
             info: "Er erwartet keine Auskunft."
-          - text: "Er sagt spöttisch: Mit dir würde ich niemals scherzen."
-            correct: true
-            info: "Die Antwort ist klar „Nein“. So weist er Marinelli ab."
           - text: "Er bittet Marinelli freundlich, noch einen Witz zu erzählen."
             correct: false
             info: "Der Ton ist scharf, von Witzen keine Rede."
           - text: "Er zeigt, dass er Marinellis Worte nicht verstanden hat."
             correct: false
             info: "Er hat verstanden und weist es zurück."
+          - text: "Er sagt spöttisch: Mit dir würde ich niemals scherzen."
+            correct: true
+            info: "Die Antwort ist klar „Nein“. So weist er Marinelli ab."
         explanation: "Die Frage sagt in Wahrheit: Mit Ihnen scherze ich nicht."
       - type: single-choice
         id: klimax-wirkung
         text: "„Erst rief er, dann schrie er, schließlich brüllte er.“ Was bewirkt die Klimax?"
         options:
-          - text: "Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst."
-            correct: true
-            info: "Jedes Wort ist lauter als das davor."
           - text: "Sie betont die Gegensätze zwischen seinen drei Stimmungen."
             correct: false
             info: "Die Wörter sind keine Gegensätze."
+          - text: "Sie lässt spüren, wie seine Erregung Schritt für Schritt wächst."
+            correct: true
+            info: "Jedes Wort ist lauter als das davor."
           - text: "Sie macht den Satz ruhig, weil alles der Reihe nach geschieht."
             correct: false
             info: "Es wird immer heftiger."
@@ -162,12 +162,12 @@ blocks:
         id: alliteration-wirkung
         text: "„Wilde Wellen wiegen weiße Wracks.“ Was kann die Alliteration hier bewirken?"
         options:
-          - text: "Die vielen W binden die Wörter zusammen und lassen den Satz wogen."
-            correct: true
-            info: "Ein weicher Anlaut wie Welle auf Welle."
           - text: "Die vielen W zeigen, dass der Sturm gleich vorbei ist."
             correct: false
             info: "Davon steht nichts da."
+          - text: "Die vielen W binden die Wörter zusammen und lassen den Satz wogen."
+            correct: true
+            info: "Ein weicher Anlaut wie Welle auf Welle."
           - text: "Die vielen W stellen zwei Dinge als Gegensatz gegenüber."
             correct: false
             info: "Gegensätze gibt es hier nicht."

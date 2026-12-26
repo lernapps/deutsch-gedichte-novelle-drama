@@ -20,12 +20,12 @@ blocks:
         id: auffaellt
         text: "„Der Regen kommt. Der Regen bleibt. Der Regen nervt.“ Was fällt an den Sätzen auf?"
         options:
-          - text: "Sie reimen sich am Ende."
-            correct: false
-            info: "kommt, bleibt, nervt: Die Enden klingen verschieden."
           - text: "Alle beginnen mit denselben Wörtern."
             correct: true
             info: "„Der Regen“ steht dreimal am Anfang."
+          - text: "Sie reimen sich am Ende."
+            correct: false
+            info: "kommt, bleibt, nervt: Die Enden klingen verschieden."
           - text: "Jeder Satz enthält einen Vergleich."
             correct: false
             info: "Ein Vergleich braucht „wie“ oder „als ob“. Das fehlt hier."
@@ -72,12 +72,12 @@ blocks:
           - text: Anapher
             correct: false
             info: "Bei der Anapher stehen dieselben Wörter am Anfang von Satzteilen. Hier ist es ein einziger Satz."
-          - text: Alliteration
-            correct: true
-            info: "Hoch, Hügeln, hängt, heller, Himmel: derselbe Anlaut H bei verschiedenen Wörtern."
           - text: Antithese
             correct: false
             info: "Hier stehen sich keine Gegensätze gegenüber."
+          - text: Alliteration
+            correct: true
+            info: "Hoch, Hügeln, hängt, heller, Himmel: derselbe Anlaut H bei verschiedenen Wörtern."
           - text: Klimax
             correct: false
             info: "Nichts wird von Wort zu Wort stärker."

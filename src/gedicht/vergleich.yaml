@@ -25,12 +25,12 @@ blocks:
           - text: "Beide auf die Menschen, die in der Stadt wohnen"
             correct: false
             info: "Menschen kommen in diesen Versen noch nicht vor."
-          - text: "Der eine auf die Lage am Meer, der andere auf die Häuser"
-            correct: true
-            info: "Storm schaut von außen auf Strand und Meer, Wolfenstein dicht auf die Fenster."
           - text: "Beide auf den Nebel, der über der Stadt liegt"
             correct: false
             info: "Nebel kommt erst später bei Storm vor, bei Wolfenstein gar nicht."
+          - text: "Der eine auf die Lage am Meer, der andere auf die Häuser"
+            correct: true
+            info: "Storm schaut von außen auf Strand und Meer, Wolfenstein dicht auf die Fenster."
         explanation: "Dasselbe Thema, ein anderer Blick: Genau solche Unterschiede suchst du."
   - type: section
     id: regel

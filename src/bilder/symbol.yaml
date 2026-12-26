@@ -122,15 +122,15 @@ blocks:
         id: segel-da
         text: Sind die Segel in dem Gedicht wirklich da?
         options:
-          - text: Ja, zwei Segel fahren auf der Bucht.
-            correct: true
-            info: "„Zwei Segel erhellend die tiefblaue Bucht“: Sie sind da. Dann erst steht etwas Größeres dahinter."
           - text: Nein, „Segel“ steht nur für zwei Herzen.
             correct: false
             info: "Die erste Strophe beschreibt eine Bucht mit zwei Segeln. Sie sind sichtbar."
           - text: Nein, „Segel“ ist ein Vergleich mit „wie“.
             correct: false
             info: "„Wie eins in den Winden sich wölbt“ vergleicht das zweite Segel nicht mit etwas anderem, es sagt nur: So wie das eine, so das andere."
+          - text: Ja, zwei Segel fahren auf der Bucht.
+            correct: true
+            info: "„Zwei Segel erhellend die tiefblaue Bucht“: Sie sind da. Dann erst steht etwas Größeres dahinter."
           - text: Ja, aber sie bedeuten nichts weiter.
             correct: false
             info: "Dann bliebe offen, warum sie „Empfinden“ haben und etwas verlangen."
@@ -139,9 +139,6 @@ blocks:
         id: segel-deutung
         text: Wofür stehen die beiden Segel am ehesten?
         options:
-          - text: Für zwei Menschen, die sich im Gleichklang bewegen
-            correct: true
-            info: "Was eins will, will das andere: hasten und rasten. Und „Empfinden“ spricht von Gefühlen."
           - text: Für zwei Boote, die um die Wette fahren
             correct: false
             info: "Vom Wettkampf steht nichts da. Die Boote bewegen sich gemeinsam."
@@ -151,6 +148,9 @@ blocks:
           - text: Für einen Menschen, der sich nicht entscheiden kann
             correct: false
             info: "Es sind zwei, und sie tun dasselbe."
+          - text: Für zwei Menschen, die sich im Gleichklang bewegen
+            correct: true
+            info: "Was eins will, will das andere: hasten und rasten. Und „Empfinden“ spricht von Gefühlen."
         explanation: Die Deutung stützt sich auf zwei Stellen. „Empfinden“ und „Gesell“ sprechen von Menschen.
       - type: open-task
         id: eigenes-symbol

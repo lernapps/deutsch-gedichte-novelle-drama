@@ -105,12 +105,12 @@ blocks:
         id: wendepunkt-beide
         text: "Lea sagt: „Die Geschichte hat einen Wendepunkt, also ist sie eine Novelle.“ Was stimmt?"
         options:
-          - text: "Der Schluss ist richtig, denn der Wendepunkt ist ihr Hauptmerkmal."
-            correct: false
-            info: "Ein Merkmal, das zwei Gattungen teilen, entscheidet nicht."
           - text: "Der Schluss ist voreilig, ein Wendepunkt kommt auch anderswo vor."
             correct: true
             info: "Auch Kurzgeschichten haben oft einen. Frag nach Begebenheit, Aufbau und Umfang."
+          - text: "Der Schluss ist richtig, denn der Wendepunkt ist ihr Hauptmerkmal."
+            correct: false
+            info: "Ein Merkmal, das zwei Gattungen teilen, entscheidet nicht."
           - text: "Der Schluss ist falsch, denn Wendepunkte gibt es im Drama."
             correct: false
             info: "Dass das Drama auch eine Wende kennt, schließt die Novelle nicht aus."

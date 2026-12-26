@@ -29,12 +29,12 @@ blocks:
         id: zwei-saetze
         text: "Drei Sätze über diese Strophe. Bei welchem kann man nachprüfen, woher die Deutung kommt?"
         options:
-          - text: "Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4)."
-            correct: false
-            info: "Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt."
           - text: "Die Wiederholung von „Stäbe“ (V. 1, 3, 4) macht deutlich, wie eng der Raum ist."
             correct: true
             info: "Beobachtung (Wiederholung), Beleg (V. 1, 3, 4) und Deutung (eng) stehen zusammen."
+          - text: "Das Gedicht wirkt sehr traurig, besonders in der ersten Strophe (V. 1–4)."
+            correct: false
+            info: "Eine Strophe zu nennen reicht nicht: Kein Wort sagt, woran man die Trauer merkt."
           - text: "Das Gedicht ist gelungen, weil sich „Stäbe“ und „gäbe“ so schön reimen (V. 1, 3)."
             correct: false
             info: "Ein Urteil über die Qualität ist keine Deutung."

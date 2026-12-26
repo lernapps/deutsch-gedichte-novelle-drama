@@ -18,15 +18,15 @@ blocks:
         id: absicht-einstieg
         text: "Jemand sagt zu dir: „Du bist doch die Einzige, der ich das zutraue.“ Kurz danach sollst du etwas für die Person tun. Was will der Satz?"
         options:
-          - text: "Er soll dich dazu bringen, ja zu sagen."
-            correct: true
-            info: "Lob vor einer Bitte macht das Nein schwerer."
           - text: "Er soll dir nur zeigen, dass man dich mag."
             correct: false
             info: "Ein Satz, der nur nett sein will, braucht keine Bitte danach."
           - text: "Er soll dich prüfen, ob du ehrlich bist."
             correct: false
             info: "Er klingt freundlich und kündigt nichts Schlimmes an."
+          - text: "Er soll dich dazu bringen, ja zu sagen."
+            correct: true
+            info: "Lob vor einer Bitte macht das Nein schwerer."
         explanation: "Sätze sagen etwas und wollen etwas. Beides kann verschieden sein."
   - type: section
     id: regel
@@ -133,15 +133,15 @@ blocks:
           - text: "Bei „Ich kann heute nicht abreisen“."
             correct: false
             info: "Hier entsteht der Konflikt, der Ton bleibt noch höflich."
-          - text: "Bei „Sie sind … ein ganzer Affe!“."
-            correct: true
-            info: "Mit der Beleidigung ist die Höflichkeit vorbei. Danach folgt nur noch die Forderung."
           - text: "Bei „Graf, ich fodere Genugthuung.“"
             correct: false
             info: "Das ist das Ergebnis. Gewendet hat sich das Gespräch schon vorher."
           - text: "Bei „Ich bin stolz, der Ueberbringer …“."
             correct: false
             info: "So beginnt Marinelli. Da ist noch nichts gewendet."
+          - text: "Bei „Sie sind … ein ganzer Affe!“."
+            correct: true
+            info: "Mit der Beleidigung ist die Höflichkeit vorbei. Danach folgt nur noch die Forderung."
         explanation: "Die lauteste Stelle ist nicht immer die Wende. Frag, ab wann es kein Zurück gibt."
       - type: vue-component
         id: absicht-marinelli
@@ -189,15 +189,15 @@ blocks:
         id: verbergen
         text: Marinelli tut, als sei der Auftrag eine Ehre. Was verbirgt er?
         options:
-          - text: Dass der Auftrag die Hochzeit verhindern soll.
-            correct: true
-            info: "Genau das hat er mit dem Prinzen geplant. Appiani soll nichts davon merken."
           - text: "Dass er die Reise eigentlich selbst machen möchte."
             correct: false
             info: "Er will, dass Appiani reist, nicht er selbst."
           - text: "Dass er Appiani wirklich eine Freude machen will."
             correct: false
             info: "Er drängt, die Hochzeit zu verschieben. Eine Freude ist das nicht."
+          - text: Dass der Auftrag die Hochzeit verhindern soll.
+            correct: true
+            info: "Genau das hat er mit dem Prinzen geplant. Appiani soll nichts davon merken."
           - text: "Dass er den Prinzen heimlich nicht leiden kann."
             correct: false
             info: "Er handelt als sein Kammerherr in seinem Auftrag."

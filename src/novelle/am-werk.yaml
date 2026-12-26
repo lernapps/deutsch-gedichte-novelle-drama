@@ -106,12 +106,12 @@ blocks:
           - text: "Ein offenes Ende, weil der Satz abbricht"
             correct: false
             info: "Der Satz steht am Anfang."
-          - text: Eine weitere Erzählebene, also einen Rahmen
-            correct: true
-            info: "Jetzt spricht nicht mehr der erste, sondern ein anderer Erzähler."
           - text: "Ein Dingsymbol, nämlich den Deich"
             correct: false
             info: "Ob der Deich wiederkehrt, zeigt der Einschub nicht. Er sagt, wer spricht."
+          - text: Eine weitere Erzählebene, also einen Rahmen
+            correct: true
+            info: "Jetzt spricht nicht mehr der erste, sondern ein anderer Erzähler."
           - text: "Eine Klimax, weil das Wetter von Wort zu Wort schlimmer wird"
             correct: false
             info: "Hier steigert sich nichts."

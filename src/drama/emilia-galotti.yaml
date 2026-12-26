@@ -19,12 +19,12 @@ blocks:
         id: macht
         text: "Ein Fürst will eine Frau, die einen anderen heiraten soll. Niemand darf ihm widersprechen. Was ist der Konflikt?"
         options:
-          - text: "Macht und Willkür stehen gegen das Recht und die Selbstbestimmung."
-            correct: true
-            info: "Willkür heißt: handeln, wie es einem passt. Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren."
           - text: "Zwei Familien kämpfen um die Ehre und das Erbe ihrer Kinder."
             correct: false
             info: "Hier handelt ein Einzelner mit Macht, keine zweite Familie."
+          - text: "Macht und Willkür stehen gegen das Recht und die Selbstbestimmung."
+            correct: true
+            info: "Willkür heißt: handeln, wie es einem passt. Er kann handeln, ohne zu fragen. Sie kann sich kaum wehren."
           - text: "Liebe und Pflicht streiten im Herzen der Frau gegeneinander."
             correct: false
             info: "Die Frau wählt nicht zwischen zweien. Jemand mit Macht will über sie bestimmen."
@@ -161,15 +161,15 @@ blocks:
         id: katastrophe-wozu
         text: Das Stück endet damit, dass Emilia durch die Hand ihres Vaters stirbt. Welche Funktion hat dieses Ende?
         options:
-          - text: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
-            correct: true
-            info: "Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an."
           - text: "Es zeigt, dass der Prinz am Ende bekommt, was er wollte, und dafür sogar gelobt wird."
             correct: false
             info: "Der Prinz verliert Emilia. Das Stück stellt ihn bloß."
           - text: "Es zeigt, dass Emilia und ihr Vater sich nie verstanden haben."
             correct: false
             info: "Vater und Tochter sind sich am Ende einig. Gerade das macht es so schlimm."
+          - text: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
+            correct: true
+            info: "Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an."
           - text: "Es zeigt, dass Väter über ihre Töchter entscheiden sollen."
             correct: false
             info: "Das Ende wird als Unglück gezeigt, nicht als Vorbild."

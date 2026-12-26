@@ -21,12 +21,12 @@ blocks:
           - text: "Als der Junge zum ersten Mal erzählt, er sei Profi."
             correct: false
             info: "Da beginnt die Lüge. Die Lage wird erst spannend."
-          - text: "Als der Trainer seinen Namen sagt."
-            correct: true
-            info: "Jetzt ist alles anders, die Lüge ist offen."
           - text: "Als die anderen ihm zum ersten Mal glauben."
             correct: false
             info: "Sie glauben ihm noch, nichts kippt."
+          - text: "Als der Trainer seinen Namen sagt."
+            correct: true
+            info: "Jetzt ist alles anders, die Lüge ist offen."
         explanation: "Am Wendepunkt ändert sich die Richtung der Handlung auf einen Schlag."
   - type: section
     id: regel
@@ -197,10 +197,10 @@ blocks:
           - text: Weil sich erst dort zeigt, dass eine Verlobung der beiden überhaupt möglich wäre.
             correct: false
             info: "Verlobt sind sie schon vorher."
-          - text: Weil die Verwechslung auffliegt und von da an alles anders läuft.
-            correct: true
-            info: "Vorher trägt die Verwechslung, danach muss er sich als Schneider behaupten."
           - text: "Weil dort die Geschichte zu ihrem Ende kommt."
             correct: false
             info: "Danach geht die Handlung noch weiter."
+          - text: Weil die Verwechslung auffliegt und von da an alles anders läuft.
+            correct: true
+            info: "Vorher trägt die Verwechslung, danach muss er sich als Schneider behaupten."
         explanation: Am Wendepunkt kippt, was vorher galt.

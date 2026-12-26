@@ -29,12 +29,12 @@ blocks:
           - text: "Der Takt wird schneller."
             correct: false
             info: "Schneller wird nichts: Die Zeile ist nach zwei Silben zu Ende."
-          - text: "Der Vers hört früh auf."
-            correct: true
-            info: "Acht Silben, acht Silben, dann nur zwei. Nach „nichts“ entsteht eine Pause."
           - text: "Der Takt bleibt ganz gleich."
             correct: false
             info: "Zähle die Silben: Die ersten beiden Zeilen haben acht, die letzte zwei."
+          - text: "Der Vers hört früh auf."
+            correct: true
+            info: "Acht Silben, acht Silben, dann nur zwei. Nach „nichts“ entsteht eine Pause."
         explanation: "Wo eine Zeile vom Muster abweicht, stockst du beim Sprechen. Genau dort schaut man hin."
   - type: section
     id: regel
@@ -108,23 +108,23 @@ blocks:
           - text: Daktylus
             correct: false
             info: "Zwischen zwei Tönen liegt hier nur eine unbetonte Silbe."
-          - text: Jambus
-            correct: true
-            info: "sich LAUT | los AUF | dann GEHT | ein BILD | hin-EIN: immer x X."
           - text: Anapäst
             correct: false
             info: "Zwischen zwei Tönen liegt hier nur eine unbetonte Silbe."
+          - text: Jambus
+            correct: true
+            info: "sich LAUT | los AUF | dann GEHT | ein BILD | hin-EIN: immer x X."
         explanation: Teile den Vers in Gruppen. Wiederholt sich x X, ist es ein Jambus.
       - type: single-choice
         id: panther-bruch
         text: "Zähle genau: Wie viele Silben hat der vierte Vers der Strophe?"
         options:
-          - text: "acht"
-            correct: true
-            info: "Die anderen Verse haben zehn oder elf."
           - text: "neun"
             correct: false
             info: "Zähle jede Silbe mit den Fingern."
+          - text: "acht"
+            correct: true
+            info: "Die anderen Verse haben zehn oder elf."
           - text: "zehn"
             correct: false
             info: "So lang ist der zweite Vers."
@@ -136,12 +136,12 @@ blocks:
         id: panther-wirkung
         text: Was trägt der kurze letzte Vers zum Sinn der Strophe bei?
         options:
-          - text: Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause.
-            correct: true
-            info: "Der Vers endet, bevor du es erwartest, und er sagt, dass etwas aufhört. Takt und Sinn passen zusammen."
           - text: Er wird plötzlich schneller und zeigt damit, dass der Panther am Ende wild aus dem Käfig losspringt.
             correct: false
             info: "Von einem Sprung steht nichts da. Der Vers sagt: Das Bild „hört auf zu sein“."
+          - text: Er bricht früh ab, wie das Bild, das im Panther verschwindet. Danach bleibt eine Pause.
+            correct: true
+            info: "Der Vers endet, bevor du es erwartest, und er sagt, dass etwas aufhört. Takt und Sinn passen zusammen."
           - text: Er wechselt zum Daktylus und klingt deshalb fröhlich wie ein Tanz.
             correct: false
             info: "Klopf mit: „und HÖRT im HER-zen AUF zu SEIN“ bleibt ein Jambus."

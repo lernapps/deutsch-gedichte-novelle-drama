@@ -18,12 +18,12 @@ blocks:
         id: fuehren
         text: "In einem Gespräch wählt nur eine Person das Thema, die andere antwortet. Was zeigt das?"
         options:
-          - text: "Die erste Person lenkt das Gespräch, zumindest am Anfang."
-            correct: true
-            info: "Wer das Thema setzt, führt."
           - text: "Beide sind gleich beteiligt, weil auch Antworten zum Gespräch gehören."
             correct: false
             info: "Nur eine Person bestimmt, worüber man redet."
+          - text: "Die erste Person lenkt das Gespräch, zumindest am Anfang."
+            correct: true
+            info: "Wer das Thema setzt, führt."
           - text: "Die zweite Person ist stärker, weil sie nichts von sich preisgibt."
             correct: false
             info: "Das lässt sich aus dem Thema allein nicht ablesen."
@@ -67,9 +67,6 @@ blocks:
         id: redeanteil
         text: "Am Anfang (bis Zeile 6) redet Marinelli lang, Appiani kurz. Was zeigt das am ehesten?"
         options:
-          - text: "Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache."
-            correct: true
-            info: "„Ohne weitere Vorrede“ bestätigt es."
           - text: "Appiani ist eingeschüchtert und traut sich nicht, viel zu sagen."
             correct: false
             info: "Seine Sätze sind knapp, aber bestimmt: „wenn ich bitten darf“."
@@ -79,6 +76,9 @@ blocks:
           - text: "Appiani interessiert sich nicht für den Prinzen."
             correct: false
             info: "Er fragt sofort, was zu seinem Befehle sei."
+          - text: "Marinelli wirbt und schmückt aus, Appiani hält Abstand und will zur Sache."
+            correct: true
+            info: "„Ohne weitere Vorrede“ bestätigt es."
         explanation: "Der Redeanteil allein sagt wenig. Erst mit dem Ton wird er ein Beleg."
       - type: single-choice
         id: themenwechsel
