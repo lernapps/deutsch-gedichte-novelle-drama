@@ -6,59 +6,54 @@ scope: |
   Ein Gedanke lässt sich in verschiedene Versmaße bringen, wenn man Wörter umstellt oder tauscht. Weicht ein Vers
   vom Muster der Strophe ab, etwa weil er kürzer ist, fällt er auf. Die Wirkung erklärt man mit dem Wortsinn zusammen.
 blocks:
+  - type: text
+    text: |
+      Auf der letzten Seite hast du Verse bestimmt, die im Takt bleiben. Schreibst du selbst einen Spruch, holpert aber
+      schnell eine Zeile. Und manchmal fällt ein Dichter mit Absicht aus dem Takt. Wenn du beides unterscheiden kannst,
+      reparierst du den Holperer und lässt den gewollten Bruch stehen.
   - type: section
     id: einstieg
-    title: Stell die Wörter um
-    blocks:
-      - type: single-choice
-        id: anfang-betont
-        text: Sprich alle drei Sätze. Welcher beginnt mit einer betonten Silbe?
-        options:
-          - text: Am Morgen kräht der Hahn.
-            correct: false
-            info: "am MOR-gen: Der Satz beginnt mit dem kleinen Wort „am“, der Ton kommt erst danach."
-          - text: Morgens kräht der Hahn.
-            correct: true
-            info: "MOR-gens: Die erste Silbe trägt den Ton. Ein Wort weniger am Anfang, und der Takt ist ein anderer."
-          - text: Der Hahn kräht am Morgen.
-            correct: false
-            info: "der HAHN: Der Artikel ist unbetont, der Ton kommt auf der zweiten Silbe."
-        explanation: Schon ein umgestelltes oder gestrichenes Wort ändert, ob ein Vers betont oder unbetont beginnt.
-  - type: section
-    id: regel
-    title: Takt bauen und brechen
+    title: "Und dann: nichts"
     blocks:
       - type: text
         text: |
-          Ich kann einen Vers in ein anderes Versmaß umbauen und eine Abweichung vom Takt erklären.
+          Sprich diese drei Zeilen und klatsche mit:
 
-          **Umbauen:** Stell Wörter um, streich sie oder tausch sie gegen Wörter mit mehr oder weniger Silben. Dann
-          sprich den Vers und klopf mit.
+          es tickt die Uhr im stillen Haus,\
+          es tickt die Uhr im leeren Saal,\
+          dann nichts.
+      - type: single-choice
+        id: uhr-bruch
+        text: "Was passiert in der letzten Zeile?"
+        options:
+          - text: "Der Takt wird schneller."
+            correct: false
+            info: "Schneller wird nichts: Die Zeile ist nach zwei Silben zu Ende."
+          - text: "Der Vers hört früh auf."
+            correct: true
+            info: "Acht Silben, acht Silben, dann nur zwei. Nach „nichts“ entsteht eine Pause."
+          - text: "Der Takt bleibt ganz gleich."
+            correct: false
+            info: "Zähle die Silben: Die ersten beiden Zeilen haben acht, die letzte zwei."
+        explanation: "Wo eine Zeile vom Muster abweicht, stockst du beim Sprechen. Genau dort schaut man hin."
+  - type: section
+    id: regel
+    title: "Umbauen und brechen"
+    blocks:
+      - type: text
+        text: |
+          Die Uhr in den ersten Zeilen tickt regelmäßig, so wie der Takt. Dann bricht der Vers ab, und auch in der Zeile ist
+          plötzlich „nichts“ mehr. Form und Inhalt passen zusammen. Eine solche Abweichung heißt **Bruch**.
 
-          - Jambus: „Der Regen klopft ans Dach.“ (x X | x X | x X)
-          - Trochäus: „Regen klopft ans alte Dach.“ (X x | X x | X x | X)
+          Umgekehrt kannst du einen holpernden Vers reparieren: Stell Wörter um, streiche sie oder tausche sie gegen Wörter mit
+          mehr oder weniger Silben. Aus dem Jambus „Der Regen klopft ans Dach“ wird zum Beispiel der Trochäus „Regen klopft ans
+          alte Dach“, weil er jetzt ohne die unbetonte Silbe beginnt.
 
-          **Brechen:** Eine Strophe hat meist ein Muster: gleicher Versfuß, ähnlich viele Silben. Ein Vers, der davon
-          **abweicht**, fällt auf: Er ist zum Beispiel kürzer oder setzt den Ton anders.
-      - type: example
-        title: So gehst du vor
-        blocks:
-          - type: text
-            text: |
-              1. Versmaß der Strophe bestimmen.
-              2. Silben jedes Verses zählen.
-              3. Abweichenden Vers suchen.
-              4. Fragen: Was steht in diesem Vers? Passt die Abweichung zum Inhalt?
+          Um einen Bruch zu finden, bestimme zuerst das Versmaß der Strophe und zähle die Silben. Dann frag beim abweichenden
+          Vers, was darin steht.
 
-              Beispiel: Alle Verse haben acht Silben, einer hat nur fünf. Nach ihm entsteht eine Pause. Sagt der Vers
-              etwas vom Warten oder Stocken, passt die Pause dazu.
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Der Vers ist kürzer, also ist er wichtig“ reicht nicht. Sag, **was** die Abweichung an dieser Stelle zum
-              Sinn beiträgt.
+          **Merke:** Eine Abweichung deutest du immer mit dem, was der Vers sagt. Passt sie zu nichts im Inhalt, ist sie wohl
+          nur ein Holperer.
   - type: section
     id: uebung
     title: Übung
@@ -157,26 +152,26 @@ blocks:
       - type: open-task
         id: eigener-vers
         task: |
-          Schreib zwei Verse über etwas, das du heute gesehen hast. Der erste soll ein klares Versmaß haben. Der zweite
-          soll an einer Stelle davon abweichen. Markiere x und X und sag in einem Satz, was die Abweichung bewirkt.
+          Deine Freundin Nele schreibt einen Spruch, den ihr am letzten Tag vor den Ferien gemeinsam sprechen wollt. Sie fragt:
+          „Zeile 3 und Zeile 4 holpern beide. Soll ich beide ändern?“ Antworte ihr: Was änderst du, was nicht, und warum?
+          Schreib für jede Zeile, die du änderst, einen neuen Vers.
+        material:
+          - type: text
+            text: |
+              Wir packen unsre Taschen ein,\
+              wir räumen alle Fächer leer.\
+              Morgens klingelt uns kein Wecker mehr.\
+              Stille.
         points:
-          - { text: Du hast jede Silbe mit x oder X markiert und das Versmaß benannt., source: /metrum/versfuss/#regel }
-          - {
-              text: "Die Betonung entspricht der, mit der du die Wörter normal sprichst.",
-              source: /metrum/versfuss/#regel,
-            }
-          - {
-              text: Der zweite Vers weicht an einer erkennbaren Stelle vom ersten ab.,
-              source: /metrum/umbauen-und-brechen/#regel,
-            }
-          - {
-              text: "Dein Satz sagt, was die Abweichung zum Inhalt beiträgt.",
-              source: /metrum/umbauen-und-brechen/#regel,
-            }
+          - text: "Zeile 1 und 2 sind Jamben mit acht Silben. Sie geben den Takt vor."
+            source: /metrum/umbauen-und-brechen/#regel
+          - text: "Zeile 3 beginnt betont (MOR-gens) und stolpert, obwohl ihr Inhalt dort keinen Bruch braucht. Sie muss geändert werden."
+            source: /metrum/umbauen-und-brechen/#regel
+          - text: "Mein neuer Vers beginnt unbetont und wechselt x X, etwa „Kein Wecker klingelt morgens mehr“."
+            source: /metrum/versfuss/#regel
+          - text: "Zeile 4 „Stille.“ bleibt: Der kurze Vers macht eine Pause, und das passt zu dem, was er sagt."
+            source: /metrum/umbauen-und-brechen/#regel
         solution: |
-          Eine mögliche Lösung, beides über den Bus:
-
-          1. „Der Bus kommt jeden Morgen an.“ x X | x X | x X | x X: ein Jambus.
-          2. „Heute nicht.“ X x X: Der Vers beginnt betont und ist viel kürzer.
-
-          Wirkung: Der regelmäßige Takt passt zur Gewohnheit. Der kurze Vers bricht ab, so wie das Warten.
+          Ändere nur Zeile 3. Die ersten beiden Zeilen sind Jamben: x X x X x X x X. Zeile 3 beginnt mit MOR-gens betont, man
+          stolpert, ohne dass der Inhalt das verlangt. Neu: „Kein Wecker klingelt morgens mehr.“ Zeile 4 bleibt, wie sie ist:
+          „Stille.“ ist mit Absicht kurz, danach wird es still, so wie das Wort sagt.
