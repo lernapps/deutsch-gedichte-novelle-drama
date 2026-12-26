@@ -6,9 +6,14 @@ scope: |
   Ein geschlossenes Drama hat oft fünf Teile: Exposition, steigende Handlung, Höhepunkt, fallende Handlung mit
   retardierendem Moment, Katastrophe. Das retardierende Moment zögert das Ende hinaus.
 blocks:
+  - type: text
+    text: |
+      Nach der Novelle kommt das Drama, die Gattung für die Bühne. Du kennst das aus Filmen: Kurz vor Schluss hoffst du noch
+      einmal, obwohl du ahnst, wie es endet. Theaterstücke arbeiten seit Jahrhunderten mit solchen Stellen. Wenn du die
+      Teile kennst, merkst du beim Zuschauen, wo ein Stück gerade steht.
   - type: section
     id: einstieg
-    title: Spannung, die noch einmal hofft
+    title: "Spannung, die noch einmal hofft"
     blocks:
       - type: single-choice
         id: hoffnung
@@ -17,43 +22,28 @@ blocks:
           - text: "Es löst den Konflikt endgültig auf und nimmt dem Ende jede Spannung."
             correct: false
             info: "Danach geht es weiter."
-          - text: Es zögert das Ende hinaus und erhöht die Spannung.
+          - text: "Es zögert das Ende hinaus und erhöht die Spannung."
             correct: true
             info: "Die Hoffnung macht das Ende nachher umso schärfer."
           - text: "Es stellt noch einmal vor, wer die Figuren sind."
             correct: false
             info: "Das geschieht am Anfang."
-        explanation: Eine letzte Hoffnung verzögert den Ausgang. Im Drama heißt das retardierendes Moment.
+        explanation: "Eine letzte Hoffnung verzögert den Ausgang. Im Drama heißt das retardierendes Moment."
   - type: section
     id: regel
-    title: Die fünf Teile
+    title: "Fünf Teile"
     blocks:
       - type: text
         text: |
-          Ich kann die fünf Teile eines geschlossenen Dramas benennen und das retardierende Moment erkennen.
-          „Geschlossen“ heißt: eine Handlung, die auf ein Ende zuläuft.
-      - type: table
-        caption: Die fünf Teile eines geschlossenen Dramas.
-        header: [Teil, Was geschieht]
-        rows:
-          - ["1 **Exposition**", "Figuren und Lage werden vorgestellt."]
-          - ["2 **Steigende Handlung**", "Der Konflikt wird größer."]
-          - ["3 **Höhepunkt**", "Die Handlung wendet sich."]
-          - ["4 **Fallende Handlung**", "Die Folgen laufen ab. Mit **retardierendem Moment**: kurze Hoffnung."]
-          - ["5 **Katastrophe**", "Das Ende, meist unglücklich."]
-      - type: example
-        title: Höhepunkt oder retardierendes Moment?
-        blocks:
-          - type: text
-            text: |
-              **Höhepunkt:** Er **wendet** die Handlung. Danach läuft alles anders.
+          Die Chance im Film ändert nichts mehr am Ausgang, sie hält ihn nur auf. Wo so eine Stelle hingehört, zeigt der Bau
+          des **geschlossenen Dramas**. „Geschlossen“ heißt: eine Handlung, die auf ein Ende zuläuft, oft in fünf Teilen.
 
-              **Retardierendes Moment:** Es **verzögert** nur. Die Richtung bleibt, das Ende kommt trotzdem.
-      - type: note
-        title: Der typische Fehler
-        blocks:
-          - type: text
-            text: Die letzte Hoffnung für einen zweiten Höhepunkt halten.
+          Zuerst stellt die **Exposition** Figuren und Lage vor. In der **steigenden Handlung** wird der Konflikt größer, bis
+          sich am **Höhepunkt** die Handlung wendet. Danach laufen in der **fallenden Handlung** die Folgen ab. Darin liegt oft
+          das **retardierende Moment**, eine kurze Hoffnung, die das Ende verzögert. Zum Schluss kommt die **Katastrophe**, meist
+          ein unglückliches Ende.
+
+          **Merke:** Der Höhepunkt wendet die Handlung, das retardierende Moment hält sie nur auf.
   - type: section
     id: uebung
     title: Übung
