@@ -18,17 +18,17 @@ blocks:
     blocks:
       - type: single-choice
         id: zwei-zeilen
-        text: "Sprich beide Zeilen und klatsche bei jeder lauten Silbe: A) „Am Abend geht der Mond spazieren.“ B) „Am Abend spaziert dann der Mond.“ Wo liegt zwischen zwei Klatschern immer gleich viel?"
+        text: "Sprich beide Zeilen und klatsche bei jeder lauten Silbe: A) „Am Abend geht der Mond spazieren.“ B) „Am Abend geht spazieren der Mond.“ Wo liegt zwischen zwei Klatschern immer gleich viel?"
         options:
           - text: "Nur in Zeile A."
             correct: true
             info: "am A-bend GEHT der MOND spa-ZIE-ren: Zwischen zwei lauten Silben liegt immer genau eine leise."
           - text: "Nur in Zeile B."
             correct: false
-            info: "In B liegt zwischen „A“ und „ziert“ eine leise Silbe mehr als zwischen „A“ und „Am“: A-bend spa-ZIERT."
+            info: "In B liegt zwischen „A“ und „geht“ eine leise Silbe, zwischen „zie“ und „Mond“ aber zwei."
           - text: "In beiden Zeilen."
             correct: false
-            info: "Klatsche B noch einmal: a-BEND spa-ZIERT dann der MOND. Die Abstände sind nicht überall gleich."
+            info: "Klatsche B noch einmal: am A-bend GEHT spa-ZIE-ren der MOND. Vor „Mond“ liegen zwei leise Silben."
         explanation: "Gleiche Abstände zwischen den lauten Silben machen den Takt, den du mitklatschen kannst."
   - type: section
     id: regel
@@ -67,6 +67,8 @@ blocks:
           Der letzte Versfuß darf unvollständig sein, oder eine unbetonte Silbe steht über, wie bei „ge-GAN-gen“. Setze nie
           einfach abwechselnd x und X, ohne zu sprechen: Dann übersiehst du die zwei unbetonten Silben beim Daktylus und beim
           Anapäst.
+
+          Ein Versfuß hat keine feste Stimmung: Wie er wirkt, sagst du immer mit den Wörtern zusammen.
 
           **Merke:** Sprich den Vers normal. Zähle dann, wie viele unbetonte Silben zwischen zwei betonten liegen und womit er
           beginnt.

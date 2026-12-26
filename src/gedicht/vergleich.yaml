@@ -22,9 +22,9 @@ blocks:
         id: zwei-staedte
         text: "Worauf schauen die beiden Anfänge zuerst?"
         options:
-          - text: "Beide auf die Menschen, die in der Stadt wohnen"
+          - text: "Der eine auf die Menschen, der andere auf das Wetter"
             correct: false
-            info: "Menschen kommen in diesen Versen noch nicht vor."
+            info: "Von Menschen und Wetter steht in diesen Versen noch nichts."
           - text: "Beide auf den Nebel, der über der Stadt liegt"
             correct: false
             info: "Nebel kommt erst später bei Storm vor, bei Wolfenstein gar nicht."
@@ -251,7 +251,7 @@ blocks:
         id: vergleichssatz
         task: |
           Für eine Ausstellung im Schulflur hängt neben den beiden Gedichten eine Erklärtafel. Jemand aus deinem Kurs hat sie
-          entworfen. Schreib die Tafel für die Besucher neu, in vier bis sechs Sätzen, und berichtige, was nicht stimmt.
+          entworfen. Schreib die Tafel für die Besucher neu, in vier bis sechs Sätzen, und berichtige, was nicht stimmt. Beide Gedichte kannst du oben aufklappen.
         material:
           - type: text
             text: |

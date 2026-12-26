@@ -113,37 +113,8 @@ blocks:
               },
             ]
       - type: text
-        text: Jetzt Theodor Storms „Der Schimmelreiter“. Er hat einen Rahmen. Sortiere zuerst Zitate, dann baue beide Treppen.
-      - type: vue-component
-        id: rahmen-oder-binnen
-        component: Sortieren
-        props:
-          runden: { data: sortieren-rahmen }
-          anzahl: 6
-          texte:
-            karte: Rahmen oder Binnenhandlung?
-            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
-            unbeantwortet: Ordne jeden Satz zu.
-            grenzfall: Gut gelöst. Dieser Satz war knifflig
-        examples:
-          accepted:
-            - seed: 1
-              answer:
-                sonne: binnen
-                ritt: rahmen
-                schulm: rahmen
-                deich: binnen
-                augen: rahmen
-                ruft: binnen
-          rejected:
-            - seed: 1
-              answer:
-                sonne: rahmen
-                ritt: rahmen
-                schulm: rahmen
-                deich: binnen
-                augen: rahmen
-                ruft: binnen
+        text: |
+          Jetzt Theodor Storms „Der Schimmelreiter“. Er hat zwei Rahmen: Jemand erinnert sich an ein Heft. Darin erzählt ein Reisender von seinem Ritt und einem Wirtshaus. Erst dort erzählt der Schulmeister die Binnenhandlung von Hauke Haien und seiner Frau Elke. Baue zuerst beide Treppen, dann sortiere die Zitate.
       - type: vue-component
         id: treppe-rahmen
         component: Handlungstreppe
@@ -187,6 +158,36 @@ blocks:
         examples:
           accepted: [{ seed: 1, answer: { "folge": ["b1", "b2", "b3", "b4"] } }]
           rejected: [{ seed: 1, answer: { "folge": ["b2", "b1", "b3", "b4"] } }]
+      - type: vue-component
+        id: rahmen-oder-binnen
+        component: Sortieren
+        props:
+          runden: { data: sortieren-rahmen }
+          anzahl: 6
+          texte:
+            karte: Rahmen oder Binnenhandlung?
+            falsch: "Falsch zugeordnet: {n}. Sieh dir zuerst diesen Satz an: {karte}. „{gewaehlt}“ passt hier nicht. {hinweis}"
+            unbeantwortet: Ordne jeden Satz zu.
+            grenzfall: Gut gelöst. Dieser Satz war knifflig
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                sonne: binnen
+                ritt: rahmen
+                schulm: rahmen
+                deich: binnen
+                augen: rahmen
+                ruft: binnen
+          rejected:
+            - seed: 1
+              answer:
+                sonne: rahmen
+                ritt: rahmen
+                schulm: rahmen
+                deich: binnen
+                augen: rahmen
+                ruft: binnen
       - type: single-choice
         id: wende-keller
         text: Warum ist die Schlittenfahrt der Wendepunkt in „Kleider machen Leute“?

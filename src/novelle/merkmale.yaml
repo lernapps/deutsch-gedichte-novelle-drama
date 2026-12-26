@@ -35,11 +35,11 @@ blocks:
       - type: text
         text: |
           Der Schneider, den alle für einen Grafen halten, erlebt etwas, das sonst niemandem passiert. Um so ein **unerhörtes
-          Ereignis** baut die **Novelle** ihre ganze Handlung. Sie läuft straff auf dieses Ereignis zu und hat einen deutlichen
+          Ereignis** baut die **Novelle** ihre ganze Handlung. Mit wenigen Figuren läuft sie straff auf dieses Ereignis zu und hat einen deutlichen
           **Wendepunkt**, an dem sich die Richtung ändert. Oft erzählt jemand in einem **Rahmen**, wie er an die Geschichte kam,
           und manchmal hält ein Gegenstand alles zusammen. Am Ende ist die Sache meist abgeschlossen.
 
-          Die Kurzgeschichte dagegen zeigt einen Ausschnitt aus dem Alltag. Sie beginnt plötzlich, endet offen und ist kurz. Ein
+          Die Kurzgeschichte dagegen zeigt einen Ausschnitt aus dem Alltag. Sie beginnt plötzlich, endet offen, hat wenige Figuren und ist kurz. Ein
           Wendepunkt kommt aber auch bei ihr oft vor.
 
           **Merke:** Erst mehrere Merkmale zusammen entscheiden, um welche Gattung es geht.
@@ -50,8 +50,6 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: text
-        text: Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
       - type: matching
         id: begriffe
         text: Ordne jedem Begriff die Erklärung zu.
@@ -61,6 +59,8 @@ blocks:
           - { left: Rahmen, right: Die äußere Erzählung um eine innere. }
         distractors: [Das offene Ende ohne Auflösung.]
         explanation: Das offene Ende ist typisch für die Kurzgeschichte.
+      - type: text
+        text: Sortiere die Merkmale. Was für beide gilt, kommt in die Mitte.
       - type: vue-component
         id: merkmale-sortieren
         component: Steckbrief

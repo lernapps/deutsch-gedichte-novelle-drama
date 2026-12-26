@@ -256,7 +256,7 @@ blocks:
         material:
           - type: text
             text: |
-              **Klara:** Ich habe die Folien fertig, du musst nur noch …\
+              **Klara:** Ich habe die Folien fertig, du musst nur noch drüberschauen.\
               **Felix:** Super. Dann mache ich den Anfang, du den Rest.\
               **Klara:** Den Rest? Ich wollte eigentlich –\
               **Felix:** Du kannst das doch am besten! Niemand erklärt so gut wie du.\

@@ -9,7 +9,7 @@ blocks:
   - type: text
     text: |
       Bei den Figuren ging es um den Bau von Sätzen. Manchmal trägt aber ein einzelnes Ding die Bedeutung. In Filmen kennst
-      du das: Jemand nimmt einen Ring ab, und du weißt, dass etwas zu Ende geht, ohne dass es jemand sagt.
+      du das: Jemand nimmt einen Ring ab, und du weißt, dass etwas zu Ende geht, ohne dass es jemand sagt. Wenn du solche Dinge erkennst, verstehst du, was eine Geschichte meint, aber nicht ausspricht.
   - type: section
     id: einstieg
     title: "Mehr als ein Ding"
@@ -32,9 +32,6 @@ blocks:
     id: regel
     title: "Da sein und mehr bedeuten"
     blocks:
-      - type: definition
-        term: Symbol
-        explanation: "Ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht, etwa eine Taube für Frieden."
       - type: text
         text: |
           Das Tor ist wirklich da: Die Frau steht davor. Weil sie so lange davorsteht und dann geht, sagt es noch mehr. So ein
@@ -47,6 +44,9 @@ blocks:
 
           **Merke:** Frag zuerst, ob das Ding in der Szene wirklich da ist, und dann, welche Stellen zeigen, dass es für mehr
           steht.
+      - type: definition
+        term: Symbol
+        explanation: "Ein Ding, das im Text wirklich vorkommt und zugleich für etwas Größeres steht, etwa eine Taube für Frieden."
   - type: section
     id: uebung
     title: Übung
@@ -89,16 +89,16 @@ blocks:
         options:
           - text: "Ihnen werden Wünsche und Gefühle zugeschrieben."
             correct: true
-            info: "„Begehrt“, „verlangt“, „Empfinden“: So spricht man von Menschen."
+            info: "Achte auf die zweite und dritte Strophe: So spricht man sonst von Menschen."
           - text: "Sie werden vor einer blauen Bucht gesehen."
             correct: false
             info: "Ein Hintergrund allein gibt einem Ding keine weitere Bedeutung."
           - text: "Sie werden vom Wind gefüllt und gewölbt."
             correct: false
             info: "Das tut jedes Segel. Das ist noch nichts Besonderes."
-          - text: "Sie kommen in jeder Strophe vor."
+          - text: "Die Verse über sie reimen sich."
             correct: false
-            info: "Wie oft etwas vorkommt, sagt noch nicht, wofür es steht."
+            info: "Reime haben viele Gedichte. Das sagt noch nichts über die Segel."
         explanation: "Fällt ein Ding so auf, prüfe, ob es für mehr steht."
       - type: vue-component
         id: segel-markieren
@@ -107,7 +107,7 @@ blocks:
           text: { file: zwei-segel }
           credit: { file: zwei-segel, as: credit }
           tasks:
-            - task: "Die Segel wollen etwas wie Menschen. Markiere beide Verse, in denen ein Segel etwas begehrt oder verlangt."
+            - task: "Markiere die beiden Verse, in denen ein Segel etwas will wie ein Mensch."
               category: Beleg
               passages: ["Begehrt eins zu hasten", "Verlangt eins zu rasten"]
               share: 0.5
@@ -164,13 +164,13 @@ blocks:
               Fensterbrett. Dann faltet sie die leeren Kartons zusammen und stellt sie in den Flur. Ihre Mutter schaut auf die kahle
               Wand und sagt: „Eine leere Seite!“ Am Abend, als alles still ist, läutet Jana leise die Klingel.
         points:
-          - text: "Klingel: Sie ist da und steht für mehr, etwa für den Opa. Zwei Stellen zeigen das: Jana stellt sie aufs Fensterbrett und läutet sie abends leise."
+          - text: "Klingel: Sie ist da und steht für mehr, etwa für den Opa. Zwei Stellen zeigen das: Jana legt sie aufs Fensterbrett und läutet sie abends leise."
             source: /bilder/symbol/#regel
           - text: "„Leere Seite“: Das ist eine Metapher. In der Szene gibt es keine Seite, gemeint ist die kahle Wand oder ein Neuanfang."
             source: /bilder/symbol/#regel
           - text: "Kartons: Sie sind da, aber keine Stelle zeigt, dass sie für mehr stehen. Wer sie trotzdem Symbol nennt, muss eine solche Stelle zeigen."
             source: /bilder/symbol/#regel
         solution: |
-          Die Klingel ist ein Symbol: Sie liegt wirklich im Zimmer, und weil Jana sie aufstellt und abends in der Stille läutet,
+          Die Klingel ist ein Symbol: Sie liegt wirklich im Zimmer, und weil Jana sie aufs Fensterbrett legt und abends in der Stille läutet,
           steht sie für die Erinnerung an den Opa. Die „leere Seite“ ist eine Metapher, denn es gibt keine Seite; die Mutter
           meint die kahle Wand. Die Kartons sind nur Kartons: Jana räumt sie weg, mehr sagt die Szene nicht.

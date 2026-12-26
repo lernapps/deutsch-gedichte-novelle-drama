@@ -67,7 +67,7 @@ blocks:
         explanation: Die Exposition legt den Grund für alles, was folgt.
       - type: matching
         id: teile-zuordnen
-        text: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander.
+        text: Ordne jeder Szene eines Stücks den Teil des Dramas zu. Die Szenen stehen durcheinander. Das retardierende Moment gehört zur fallenden Handlung, hier bekommt es ein eigenes Feld.
         pairs:
           - {
               left: "Ein Brief verspricht Rettung: Die Liebenden könnten doch noch fliehen.",

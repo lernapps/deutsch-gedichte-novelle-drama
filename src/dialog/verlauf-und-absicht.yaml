@@ -187,18 +187,18 @@ blocks:
               answer: drohen
       - type: single-choice
         id: verbergen
-        text: Marinelli tut, als sei der Auftrag eine Ehre. Was verbirgt er?
+        text: Marinelli tut, als bringe er nur eine Ehre. Woran im Gespräch merkt man, dass er mehr will?
         options:
-          - text: "Dass er die Reise eigentlich selbst machen möchte."
+          - text: "Er sagt, er komme von des Prinzen Durchlaucht."
             correct: false
-            info: "Er will, dass Appiani reist, nicht er selbst."
-          - text: "Dass er Appiani wirklich eine Freude machen will."
+            info: "So stellt sich ein Bote vor. Das allein verrät nichts."
+          - text: "Er redet Appiani mit „Herr Graf“ an."
             correct: false
-            info: "Er drängt, die Hochzeit zu verschieben. Eine Freude ist das nicht."
-          - text: Dass der Auftrag die Hochzeit verhindern soll.
+            info: "Das ist die übliche höfliche Anrede."
+          - text: "Er drängt: Die Abreise soll noch in dieser Stunde sein."
             correct: true
-            info: "Genau das hat er mit dem Prinzen geplant. Appiani soll nichts davon merken."
-          - text: "Dass er den Prinzen heimlich nicht leiden kann."
+            info: "So eilt nur, wem es um diesen Tag geht: Appiani soll vor der Hochzeit weg."
+          - text: "Er nennt die Vermählung des Prinzen."
             correct: false
-            info: "Er handelt als sein Kammerherr in seinem Auftrag."
+            info: "Damit begründet er den Auftrag. Auffällig ist erst die Eile."
         explanation: Was eine Figur sagt und was sie will, kann auseinanderfallen.

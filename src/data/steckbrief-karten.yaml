@@ -208,8 +208,15 @@
 - {
     "id": "n-mantel",
     "eigen": true,
-    "text": "Ein weiter Radmantel fällt am Anfang auf und macht die Verwechslung erst möglich.",
-    "zeigt": [{ "gattung": "novelle", "merkmal": "aufbau", "grund": "Der „Radmantel“ hält die Handlung zusammen." }],
+    "text": "Der Radmantel fällt schon am Anfang auf, und auf dem Fest trägt die Figur, die den Schneider spielt, wieder einen dunklen Mantel.",
+    "zeigt":
+      [
+        {
+          "gattung": "novelle",
+          "merkmal": "aufbau",
+          "grund": "Ein wiederkehrender Mantel hält die Handlung zusammen.",
+        },
+      ],
   }
 - {
     "id": "n-lang",

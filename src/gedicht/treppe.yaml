@@ -74,7 +74,7 @@ blocks:
         explanation: "Sehen oder hören, zitieren, deuten, dann das Ganze erklären."
       - type: single-choice
         id: form-inhalt
-        text: "Die ersten beiden Strophen haben gleichmäßige Jamben und Kreuzreim. Zu welcher Hypothese passt diese Form?"
+        text: "Die ersten beiden Strophen von „Der Panther“ haben gleichmäßige Jamben, und die Reime wechseln sich ab (Kreuzreim). Zu welcher Hypothese passt diese Form?"
         options:
           - text: "Der Panther kreist immer gleich, ohne einen Ausweg."
             correct: true
@@ -87,7 +87,7 @@ blocks:
             info: "Von früher steht nichts da, und das Gleichmaß klingt nach Wiederholung, nicht nach Traum."
           - text: "Der Panther bricht am Ende aus seinem Käfig aus."
             correct: false
-            info: "Die Form bleibt bis zum letzten Vers streng, und am Ende erlischt etwas."
+            info: "In diesen Strophen bleibt der Takt streng, nichts bricht aus. Am Ende des Gedichts erlischt etwas."
         explanation: "Eine Form stützt eine Hypothese, wenn beide dasselbe zeigen. Gleichmaß kann Gleichförmigkeit tragen."
       - type: vue-component
         id: eine-kette
@@ -244,29 +244,28 @@ blocks:
       - type: open-task
         id: eigene-kette
         task: |
-          Deine Mitschülerin Sofia hält morgen ein Referat zum „Panther“ und schickt dir ihre Folie zur zweiten Strophe. Schreib
+          Deine Mitschülerin Sofia hält morgen ein Referat zum „Panther“ und schickt dir ihre Folie zur dritten Strophe. Schreib
           ihr, was daran nicht trägt, und gib ihr eine bessere Kette: eine Beobachtung, einen Beleg mit Vers und eine Deutung.
         material:
           - type: text
             text: |
-              **Folie:** Strophe 2: Der Panther tanzt fröhlich. Beleg: „wie ein Tanz“. Die Strophe ist sehr schön.
+              **Folie:** Strophe 3: Der Panther schaut neugierig hinaus. Beleg: „geht ein Bild hinein“. Die Strophe ist sehr schön.
 
-              **Strophe 2:**\
-              Der weiche Gang geschmeidig starker Schritte,\
-              der sich im allerkleinsten Kreise dreht,\
-              ist wie ein Tanz von Kraft um eine Mitte,\
-              in der betäubt ein großer Wille steht.
+              **Strophe 3 (V. 9–12):**\
+              Nur manchmal schiebt der Vorhang der Pupille\
+              sich lautlos auf –. Dann geht ein Bild hinein,\
+              geht durch der Glieder angespannte Stille –\
+              und hört im Herzen auf zu sein.
         points:
-          - text: "„Fröhlich“ steht in keinem Vers. „betäubt“ (V. 8) oder „im allerkleinsten Kreise“ (V. 6) spricht dagegen."
+          - text: "„Neugierig hinaus“ passt nicht: Ein Bild geht hinein, kein Blick hinaus, und es „hört im Herzen auf zu sein“ (V. 12)."
             source: /gedicht/treppe/#regel
-          - text: "Sofias Beleg bricht zu früh ab: Der Vergleich geht weiter mit „von Kraft um eine Mitte, in der betäubt ein großer Wille steht“ (V. 7–8)."
+          - text: "Sofias Beleg bricht zu früh ab: Der Satz geht weiter bis „und hört im Herzen auf zu sein“ (V. 10–12)."
             source: /gedicht/treppe/#regel
           - text: "Meine Beobachtung nennt etwas, das man an Form, Klang oder Bild zeigen kann, mein Zitat hat die Versnummer, und meine Deutung folgt daraus."
             source: /gedicht/treppe/#regel
           - text: "„Sehr schön“ ist ein Urteil und keine Deutung. Ich habe es durch eine Aussage über den Panther ersetzt."
             source: /gedicht/treppe/#einstieg
         solution: |
-          „Fröhlich“ steht nirgends, und „betäubt“ (V. 8) passt nicht dazu. Du hast außerdem mitten im Vergleich aufgehört.
-          Besser so: **Beobachtung:** Der Gang wird mit einem Tanz um eine Mitte verglichen. **Beleg:** „im allerkleinsten
-          Kreise“ (V. 6), „betäubt ein großer Wille“ (V. 8). **Deutung:** Der Panther hat noch Kraft, aber sie kann nur im Kreis
-          gehen, weil sein Wille gelähmt ist. „Sehr schön“ lässt du weg, das sagt nichts über den Panther.
+          „Neugierig hinaus“ stimmt nicht: Das Bild geht hinein, und du hörst mitten im Satz auf. Besser so: **Beobachtung:**
+          Der letzte Vers ist kürzer als die anderen. **Beleg:** „und hört im Herzen auf zu sein“ (V. 12). **Deutung:** Was der
+          Panther sieht, erreicht ihn nicht mehr; es erlischt, so plötzlich wie der Vers endet. „Sehr schön“ lässt du weg.

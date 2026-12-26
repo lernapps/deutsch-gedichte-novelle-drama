@@ -101,21 +101,21 @@ blocks:
           rejected: [{ seed: 1, answer: [{ quote: "auf einem nordfriesischen Deich" }] }]
       - type: single-choice
         id: merkmal-zu-zitat
-        text: "Storm schreibt: „– so begann der damalige Erzähler – als ich bei starkem Unwetter auf einem nordfriesischen Deich entlang ritt.“ Welches Merkmal zeigt der Einschub?"
+        text: "Später sagt bei Storm ein Gast im Wirtshaus: „Unser Schulmeister […] wird von uns hier Ihnen das am besten erzählen können.“ Welches Merkmal kündigt sich an?"
         options:
           - text: "Ein offenes Ende, weil der Satz abbricht"
             correct: false
-            info: "Der Satz steht am Anfang."
-          - text: "Ein Dingsymbol, nämlich den Deich"
+            info: "Der Satz beginnt etwas, er lässt nichts offen."
+          - text: "Ein Dingsymbol, nämlich den Schulmeister"
             correct: false
-            info: "Ob der Deich wiederkehrt, zeigt der Einschub nicht. Er sagt, wer spricht."
+            info: "Ein Dingsymbol ist ein Gegenstand, der wiederkehrt. Hier wird ein Erzähler genannt."
           - text: Eine weitere Erzählebene, also einen Rahmen
             correct: true
-            info: "Jetzt spricht nicht mehr der erste, sondern ein anderer Erzähler."
-          - text: "Eine Klimax, weil das Wetter von Wort zu Wort schlimmer wird"
+            info: "Gleich erzählt jemand anderes eine Geschichte in der Geschichte."
+          - text: "Eine Klimax, weil der Gast den Schulmeister immer mehr lobt"
             correct: false
             info: "Hier steigert sich nichts."
-        explanation: Der Einschub markiert den Wechsel des Erzählers.
+        explanation: Wer einen neuen Erzähler ankündigt, öffnet eine neue Ebene.
       - type: vue-component
         id: zitate-merkmale
         component: Steckbrief

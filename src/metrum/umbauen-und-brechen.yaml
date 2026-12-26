@@ -71,18 +71,18 @@ blocks:
           rejected: [{ seed: 1, answer: { wahl: 0 } }]
       - type: single-choice
         id: umbau-schritt
-        text: "„Die Katze läuft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?"
+        text: "„Der Vater schläft im Garten“ ist ein Jambus. Mit welcher Änderung wird daraus ein Trochäus (X x)?"
         options:
-          - text: "Katzen laufen gern im Garten."
+          - text: "Väter schlafen gern im Garten."
             correct: true
-            info: "KAT-zen LAU-fen GERN im GAR-ten."
-          - text: "Die Katze läuft durch den Garten."
+            info: "VÄ-ter SCHLA-fen GERN im GAR-ten."
+          - text: "Der Vater schläft in seinem Garten."
             correct: false
-            info: "„Die“ bleibt unbetont."
-          - text: "Am Abend läuft die Katze im Garten."
+            info: "„Der“ bleibt unbetont."
+          - text: "Am Abend schläft der Vater im Garten."
             correct: false
             info: "„Am“ ist unbetont."
-          - text: "Und wieder läuft die Katze im Garten."
+          - text: "Und wieder schläft der Vater im Garten."
             correct: false
             info: "„Und“ ist unbetont."
         explanation: "Ohne die unbetonte erste Silbe beginnt der Vers mit X."
@@ -160,18 +160,17 @@ blocks:
             text: |
               Wir packen unsre Taschen ein,\
               wir räumen alle Fächer leer.\
-              Morgens klingelt uns kein Wecker mehr.\
+              Am Morgen klingelt uns dann nie mehr der Wecker.\
               Stille.
         points:
           - text: "Zeile 1 und 2 sind Jamben mit acht Silben. Sie geben den Takt vor."
             source: /metrum/umbauen-und-brechen/#regel
-          - text: "Zeile 3 beginnt betont (MOR-gens) und stolpert, obwohl ihr Inhalt dort keinen Bruch braucht. Sie muss geändert werden."
+          - text: "Zeile 3 hält keinen Takt: Zwischen den betonten Silben liegen mal eine, mal mehr unbetonte, und der Inhalt braucht das nicht. Sie muss geändert werden."
             source: /metrum/umbauen-und-brechen/#regel
           - text: "Mein neuer Vers beginnt unbetont und wechselt x X, etwa „Kein Wecker klingelt morgens mehr“."
             source: /metrum/versfuss/#regel
           - text: "Zeile 4 „Stille.“ bleibt: Der kurze Vers macht eine Pause, und das passt zu dem, was er sagt."
             source: /metrum/umbauen-und-brechen/#regel
         solution: |
-          Ändere nur Zeile 3. Die ersten beiden Zeilen sind Jamben: x X x X x X x X. Zeile 3 beginnt mit MOR-gens betont, man
-          stolpert, ohne dass der Inhalt das verlangt. Neu: „Kein Wecker klingelt morgens mehr.“ Zeile 4 bleibt, wie sie ist:
+          Ändere nur Zeile 3. Die ersten beiden Zeilen sind Jamben: x X x X x X x X. Zeile 3 gerät aus dem Takt, etwa bei „dann nie mehr der Wecker“, ohne dass der Inhalt das verlangt. Neu: „Kein Wecker klingelt morgens mehr.“ Zeile 4 bleibt, wie sie ist:
           „Stille.“ ist mit Absicht kurz, danach wird es still, so wie das Wort sagt.

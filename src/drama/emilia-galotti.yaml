@@ -167,7 +167,7 @@ blocks:
           - text: "Es zeigt, dass Emilia und ihr Vater sich nie verstanden haben."
             correct: false
             info: "Vater und Tochter sind sich am Ende einig. Gerade das macht es so schlimm."
-          - text: Es macht die Willkür des Hofes sichtbar, vor der Tugend keinen Schutz findet.
+          - text: Es zeigt, dass die Familie sich gegen den Fürsten nicht anders zu schützen weiß.
             correct: true
             info: "Die Familie sieht keinen anderen Weg. Das Ende klagt die Macht des Prinzen an."
           - text: "Es zeigt, dass Väter über ihre Töchter entscheiden sollen."
@@ -193,6 +193,5 @@ blocks:
             source: /drama/emilia-galotti/#regel
         solution: |
           In „Emilia Galotti“ will ein Prinz mit seiner Macht über eine Frau bestimmen, die einen anderen heiraten soll. Ihre
-          Familie kann sich nur auf ihre Tugend berufen. Nach dem Überfall auf den Brautzug, bei dem Appiani stirbt, ist nichts
-          mehr wie geplant. Als Odoardo Emilia ins Kloster bringen will, hofft man noch einmal. Das Stück ist geschlossen gebaut:
+          Familie kann sich nur auf ihre Tugend berufen. Der Höhepunkt ist der Überfall auf den Brautzug: Appiani stirbt, und nichts ist mehr wie geplant. Als Odoardo Emilia ins Kloster bringen will, hofft man noch einmal (retardierendes Moment). Das Stück ist geschlossen gebaut:
           Eine Handlung läuft an einem Tag und an wenigen Orten in fünf Akten auf ihr Ende zu.

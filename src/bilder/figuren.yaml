@@ -81,7 +81,7 @@ blocks:
           - text: Klimax
             correct: false
             info: "Nichts wird von Wort zu Wort stärker."
-        explanation: Alliteration ist gleicher Anlaut, Anapher ist gleicher Wortanfang ganzer Satzteile.
+        explanation: Bei der Alliteration ist nur der Anlaut gleich. Bei der Anapher stehen dieselben Wörter am Anfang mehrerer Satzteile.
       - type: single-choice
         id: klimax-oder-liste
         text: Welcher Satz ist eine Klimax?
@@ -103,7 +103,7 @@ blocks:
         id: figur-zu-satz
         text: Ordne jedem Satz seine Figur zu.
         pairs:
-          - { left: "Kein Ende, kein Anfang, kein Weg.", right: Anapher }
+          - { left: "Kein Brief, kein Anruf, kein Gruß.", right: Anapher }
           - { left: "Sie flüsterte, rief, brüllte.", right: Klimax }
           - { left: "Kalt das Haus, warm die Stimmen.", right: Antithese }
           - { left: "Soll das etwa gerecht sein?", right: rhetorische Frage }
